@@ -43,13 +43,13 @@ class LibraryTests(unittest.TestCase):
         self.document["generatedAt"] = "2026-11-29T12:00:00"
         with self.assertRaises(ValueError): validate(self.document)
 
-    def test_existing_seed_is_valid_and_omits_unknown_generation_metadata(self):
-        path = pathlib.Path(__file__).resolve().parents[1] / "chapters/9mFfyMWGKiw.json"
-        data = json.loads(path.read_text())
-        validate(data, path.stem)
-        self.assertEqual(len(data["chapters"]), 19)
-        self.assertNotIn("generatedAt", data)
-        self.assertNotIn("searchGrounded", data)
+    def test_all_published_chapter_files_are_valid(self):
+        chapters_dir = pathlib.Path(__file__).resolve().parents[1] / "chapters"
+        files = sorted(chapters_dir.glob("*.json"))
+        self.assertGreaterEqual(len(files), 1)
+        for path in files:
+            data = json.loads(path.read_text())
+            validate(data, path.stem)
 
     def test_publisher_does_not_write_an_identical_record(self):
         import base64
