@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "videoId": "TK225fTjM_c",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Sauron vs. The Shakespearean Balrog"
+    },
+    {
+      "startSeconds": 65,
+      "title": "Modern Middle-Earth and the Lord of the Flies"
+    },
+    {
+      "startSeconds": 92,
+      "title": "Gandalf vs. Sauron: Talk Over Action"
+    },
+    {
+      "startSeconds": 127,
+      "title": "Harfoot Ambush Turns Into Mortal Kombat"
+    },
+    {
+      "startSeconds": 162,
+      "title": "Battle Interrupted and John Travolta Gandalf"
+    },
+    {
+      "startSeconds": 200,
+      "title": "Rings of Power Slip Off Way Too Easily"
+    },
+    {
+      "startSeconds": 221,
+      "title": "The Istari vs. The Made-Up Nazgnagol"
+    },
+    {
+      "startSeconds": 237,
+      "title": "Dark Wizard's Freddy Krueger Nightmare"
+    },
+    {
+      "startSeconds": 289,
+      "title": "Middle-Earth Plot Armor Finally Wears Off"
+    },
+    {
+      "startSeconds": 314,
+      "title": "War on Numenor and Sidelining Galadriel"
+    },
+    {
+      "startSeconds": 340,
+      "title": "Theo as the Helmetless Nazgûl"
+    },
+    {
+      "startSeconds": 375,
+      "title": "Numenor Armies and Hivemind Elves"
+    },
+    {
+      "startSeconds": 421,
+      "title": "King Pharazon Falls for Sauron the Deceiver"
+    },
+    {
+      "startSeconds": 471,
+      "title": "Galadriel and Celeborn Frozen in Place"
+    },
+    {
+      "startSeconds": 496,
+      "title": "Sauron Smirks and Breaks the Fourth Wall"
+    }
+  ],
+  "generatedAt": "2026-11-29T19:40:44Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true
+}
