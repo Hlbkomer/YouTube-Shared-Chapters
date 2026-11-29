@@ -1,0 +1,63 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://hlbkomer.github.io/YouTube-Shared-Chapters/schema.json",
+  "title": "Shared YouTube chapters",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "videoId",
+    "chapters"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": 1
+    },
+    "videoId": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9_-]{11}$"
+    },
+    "chapters": {
+      "type": "array",
+      "minItems": 2,
+      "maxItems": 300,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "startSeconds",
+          "title"
+        ],
+        "properties": {
+          "startSeconds": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 359999
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 300
+          }
+        }
+      }
+    },
+    "generatedAt": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "model": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 200
+    },
+    "searchGrounded": {
+      "type": "boolean"
+    },
+    "sourceCommentId": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 200
+    }
+  }
+}
