@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "videoId": "x_iGXvD04KM",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Finding Out Blade Runner 2099 Exists"
+    },
+    {
+      "startSeconds": 59,
+      "title": "Why 80s Sci-Fi Philosophy Clashes With Modern Writing"
+    },
+    {
+      "startSeconds": 142,
+      "title": "Critical Drinker on Blade Runner 2099's Boring Pacing"
+    },
+    {
+      "startSeconds": 174,
+      "title": "The Death of Ambiguity in Modern Storytelling"
+    },
+    {
+      "startSeconds": 244,
+      "title": "The Inverted Human vs Replicant Premise"
+    },
+    {
+      "startSeconds": 267,
+      "title": "Heavy-Handed Allegories Ruin Modern Sci-Fi"
+    },
+    {
+      "startSeconds": 392,
+      "title": "Infiltrating Blade Runner HQ Plot Hole"
+    },
+    {
+      "startSeconds": 428,
+      "title": "Meta Casting Irony & Tropic Thunder"
+    },
+    {
+      "startSeconds": 473,
+      "title": "Cliché Buddy Cop Tropes & Michelle Yeoh"
+    },
+    {
+      "startSeconds": 558,
+      "title": "Why Inverting the Power Dynamic Destroys Moral Ambiguity"
+    },
+    {
+      "startSeconds": 707,
+      "title": "Zero Emotional Pathos for Biomechanical Robots"
+    },
+    {
+      "startSeconds": 774,
+      "title": "Hunter Schafer and Michelle Yeoh Chemistry Clash"
+    },
+    {
+      "startSeconds": 839,
+      "title": "The Epidemic of Glacial Pacing in Modern Media"
+    },
+    {
+      "startSeconds": 940,
+      "title": "Game of Thrones Day One Stakes vs Gacha Filler Slop"
+    },
+    {
+      "startSeconds": 1055,
+      "title": "Prestige TV Dialogue Spelling Out Every Thought"
+    },
+    {
+      "startSeconds": 1088,
+      "title": "High-Budget Visuals That Look AI Generated"
+    },
+    {
+      "startSeconds": 1121,
+      "title": "1980s Retro Tech in 2099 vs Dune's Worldbuilding"
+    },
+    {
+      "startSeconds": 1186,
+      "title": "Empty Visuals Cannot Save Soulless Writing"
+    }
+  ],
+  "generatedAt": "2026-11-29T19:05:41Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true
+}
