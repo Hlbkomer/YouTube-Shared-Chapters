@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "videoId": "-FdDPFt5VMM",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Úvod a nová epizoda na Herohero"
+    },
+    {
+      "startSeconds": 25,
+      "title": "Narození Jana Ámose Komenského a odkaz učitele národů"
+    },
+    {
+      "startSeconds": 108,
+      "title": "Původ rodiny, přepadení Strážnice a studia v Německu"
+    },
+    {
+      "startSeconds": 201,
+      "title": "Působení ve Fulneku a první manželství"
+    },
+    {
+      "startSeconds": 222,
+      "title": "Dopady Bílé hory, morová rána a Labyrint světa a ráj srdce"
+    },
+    {
+      "startSeconds": 304,
+      "title": "Obnovené zřízení zemské a nucený odchod do exilu"
+    },
+    {
+      "startSeconds": 365,
+      "title": "Útočiště v polském Lešně a Velká didaktika"
+    },
+    {
+      "startSeconds": 403,
+      "title": "Přednášky v Anglii, Švédsku a koncept pansofie"
+    },
+    {
+      "startSeconds": 461,
+      "title": "Vestfálský mír a konec nadějí na návrat do vlasti"
+    },
+    {
+      "startSeconds": 500,
+      "title": "Reformy v Blatném potoce a škola hrou"
+    },
+    {
+      "startSeconds": 559,
+      "title": "Čtyři stupně vzdělávacího systému podle Komenského"
+    },
+    {
+      "startSeconds": 604,
+      "title": "Požár Lešna a ztráta Pokladu jazyka českého"
+    },
+    {
+      "startSeconds": 633,
+      "title": "Klidné stáří v Amsterodamu a odkaz učitele národů"
+    }
+  ],
+  "generatedAt": "2026-11-29T19:26:11Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true
+}
