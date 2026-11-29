@@ -42,6 +42,10 @@ subprocess.run([
 ], check=True)
 ```
 
+## Import existing results
+
+Backfill the bot's saved chapter output so previously generated videos are available through the library too. Do not regenerate just to move storage. If the only copy is in an existing comment, import that text once outside the extension. Use the publisher when the original model and generation time are known. If provenance is unknown, prepare the minimal JSON below with only the three required fields (optionally `sourceCommentId`), validate it and commit it directly to `chapters/<videoId>.json`. Omit unknown metadata rather than substituting the current model, date or a guessed grounding claim.
+
 ## Record format
 
 ```json
