@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "videoId": "cjQcWdEnx_U",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Thanksgiving on The Uncrowned Beat"
+    },
+    {
+      "startSeconds": 120,
+      "title": "Dan Canobbio on Boxing Culture and Fierce Debates"
+    },
+    {
+      "startSeconds": 215,
+      "title": "Solomonster on Wrestlers Grinding on the Road"
+    },
+    {
+      "startSeconds": 316,
+      "title": "Petesy Carroll on Finding an Honest Home at Uncrowned"
+    },
+    {
+      "startSeconds": 456,
+      "title": "Dealing With Tribal Fans and Swerve Strickland Online"
+    },
+    {
+      "startSeconds": 676,
+      "title": "Petesy on Salahdine Parnasse Marching to His Own Drum"
+    },
+    {
+      "startSeconds": 882,
+      "title": "Solomonster on Bret Hart and Mike Santana's Resurgence"
+    },
+    {
+      "startSeconds": 1074,
+      "title": "Dan on Naoya Inoue and the 7 AM Fight Mystique"
+    },
+    {
+      "startSeconds": 1326,
+      "title": "Solomonster on Chad Gable vs Ludwig Kaiser in AAA"
+    },
+    {
+      "startSeconds": 1521,
+      "title": "Survivor Series 1996: The Rock Debut and Shawn vs Sid"
+    },
+    {
+      "startSeconds": 1700,
+      "title": "Dan on Daniel Dubois vs Fabio Wardley 1"
+    },
+    {
+      "startSeconds": 1819,
+      "title": "Petesy on Stephen Thompson Knocking Out Charles Radtke"
+    },
+    {
+      "startSeconds": 1936,
+      "title": "Dan on Dana White vs Eddie Hearn and the Ali Revival Act"
+    },
+    {
+      "startSeconds": 2185,
+      "title": "Petesy on Dana White Clashing With UK Boxing Media"
+    },
+    {
+      "startSeconds": 2349,
+      "title": "Solomonster on Demolition and The New Day Rejecting Pay Cuts"
+    },
+    {
+      "startSeconds": 2571,
+      "title": "Festivus Airing of Combat Sports Grievances"
+    },
+    {
+      "startSeconds": 2626,
+      "title": "Dan's Grievance: Top Boxers Refusing to Fight"
+    },
+    {
+      "startSeconds": 2792,
+      "title": "Solomonster's Grievance: WWE Ads and AEW In-Ring Excess"
+    },
+    {
+      "startSeconds": 2914,
+      "title": "Petesy's Grievance: How DWCS Damaged the Regional Scene"
+    },
+    {
+      "startSeconds": 3091,
+      "title": "Solomonster's Wish: Reviving WWE Tag Teams and Better PLE Pacing"
+    },
+    {
+      "startSeconds": 3246,
+      "title": "Dan's Wish: Usyk vs Benavidez and Boxing on TNT"
+    },
+    {
+      "startSeconds": 3377,
+      "title": "Petesy's Wish: Tom Aspinall's Return and PFL MVP Pushing UFC"
+    },
+    {
+      "startSeconds": 3475,
+      "title": "Ariel Helwani Salutes the Panel and Wraps Up"
+    }
+  ],
+  "generatedAt": "2026-11-29T22:25:54Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true
+}
