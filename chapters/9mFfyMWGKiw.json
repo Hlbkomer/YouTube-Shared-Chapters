@@ -79,5 +79,8 @@
       "title": "Luke Riley vs Gabriel Santos"
     }
   ],
+  "generatedAt": "2026-11-29T17:26:31Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true,
   "sourceCommentId": "UgxKZH5VlsVPkTJ9RNh4AaABAg"
 }
