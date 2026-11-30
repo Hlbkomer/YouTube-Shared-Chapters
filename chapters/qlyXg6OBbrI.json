@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "videoId": "qlyXg6OBbrI",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Why Safe Societies Breed Idiocy"
+    },
+    {
+      "startSeconds": 24,
+      "title": "The Leftward Ratchet Effect and Overton Window"
+    },
+    {
+      "startSeconds": 142,
+      "title": "Redefining Normalcy in Two-Party Systems"
+    },
+    {
+      "startSeconds": 195,
+      "title": "Asmongold on Why Universal Suffrage Fails"
+    },
+    {
+      "startSeconds": 211,
+      "title": "The Game Theory of Radicalization Loops"
+    },
+    {
+      "startSeconds": 289,
+      "title": "Revolutions Require Destroying Material Conditions"
+    },
+    {
+      "startSeconds": 374,
+      "title": "Why Dualistic Democracies Penalize Rational Voters"
+    },
+    {
+      "startSeconds": 416,
+      "title": "Rebuilding Civilization Sponsor Break"
+    },
+    {
+      "startSeconds": 462,
+      "title": "How Trump Weaponized Low-Information Voters"
+    },
+    {
+      "startSeconds": 520,
+      "title": "Blind Faith in Experts vs Hard Science"
+    },
+    {
+      "startSeconds": 595,
+      "title": "The Right Abandoning Institutional Propaganda"
+    },
+    {
+      "startSeconds": 672,
+      "title": "Circus Rules: Outcomes over Moral Superiority"
+    },
+    {
+      "startSeconds": 755,
+      "title": "Chat Backlash and Naive Principles"
+    },
+    {
+      "startSeconds": 802,
+      "title": "Why Dogma Defeats Nuance in Mass Politics"
+    },
+    {
+      "startSeconds": 885,
+      "title": "The Founding Fathers and the Limits of Democracy"
+    },
+    {
+      "startSeconds": 958,
+      "title": "Responding to Chat Echo Chamber Accusations"
+    }
+  ],
+  "generatedAt": "2026-11-30T19:57:15Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true
+}
