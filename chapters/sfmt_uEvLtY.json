@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "videoId": "sfmt_uEvLtY",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Valkyrae, Hasan, and Asmongold Drama Breakdown"
+    },
+    {
+      "startSeconds": 100,
+      "title": "Valkyrae Does Damage Control After Nick Eh 30 Outrage"
+    },
+    {
+      "startSeconds": 369,
+      "title": "Valkyrae Addresses Her Relationship With HasanAbi"
+    },
+    {
+      "startSeconds": 576,
+      "title": "Kxy Tells Asmongold Why She Only Wants Daughters"
+    },
+    {
+      "startSeconds": 750,
+      "title": "Hasan Crashes Out Over Gamers Starting Families"
+    },
+    {
+      "startSeconds": 920,
+      "title": "Asmongold and Kxy Fail at Cooking a Thanksgiving Turkey"
+    },
+    {
+      "startSeconds": 1147,
+      "title": "Hasan Claims He Does Real Journalism While Asmon Reads Twitter"
+    },
+    {
+      "startSeconds": 1321,
+      "title": "Asmongold Exposes Hasan's Failed Political Record"
+    },
+    {
+      "startSeconds": 1518,
+      "title": "Asmongold Breaks Down Hasan's Psychosexual Obsession"
+    },
+    {
+      "startSeconds": 1710,
+      "title": "Hasan Blames PR Firms for Anti-Black Allegations"
+    },
+    {
+      "startSeconds": 1856,
+      "title": "Hasan Targets Hila Klein With Nazi Jokes and Accents"
+    }
+  ],
+  "generatedAt": "2026-11-30T15:54:49Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true
+}
