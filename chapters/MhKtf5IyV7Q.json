@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "videoId": "MhKtf5IyV7Q",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "UFC v Saúdské Arábii a soutěž s UFC parfémy"
+    },
+    {
+      "startSeconds": 111,
+      "title": "Israel Adesanya vs. Shara Magomedov"
+    },
+    {
+      "startSeconds": 354,
+      "title": "Kurzy a sázkařské tipy na Adesanyu"
+    },
+    {
+      "startSeconds": 474,
+      "title": "Analýza stylu a slabin Shary Bulleta"
+    },
+    {
+      "startSeconds": 615,
+      "title": "Hrozí Adesanyovi konec kariéry v UFC?"
+    },
+    {
+      "startSeconds": 676,
+      "title": "Ian Machado Garry vs. Yaroslav Amosov"
+    },
+    {
+      "startSeconds": 833,
+      "title": "Amosovův válečný příběh a návrat do klece"
+    },
+    {
+      "startSeconds": 980,
+      "title": "Kontroverze a osobní život Iana Garryho"
+    },
+    {
+      "startSeconds": 1035,
+      "title": "Amosovův wrestling a hrozba pro Makhacheva"
+    },
+    {
+      "startSeconds": 1138,
+      "title": "Luke Riley vs. Gabriel Santos"
+    },
+    {
+      "startSeconds": 1182,
+      "title": "Islam Dulatov vs. Levan Chokheli"
+    },
+    {
+      "startSeconds": 1335,
+      "title": "Robert Bryczek vs. Anvarbek Daniyalbekov"
+    },
+    {
+      "startSeconds": 1523,
+      "title": "Přehled prelims: Cutelaba, Rębecki vs. Brener a Park"
+    },
+    {
+      "startSeconds": 1662,
+      "title": "Společný tiket na turnaj s kurzem 10"
+    }
+  ],
+  "generatedAt": "2026-12-01T16:38:41Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true
+}
