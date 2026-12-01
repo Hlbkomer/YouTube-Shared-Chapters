@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "videoId": "goWvs7GeCyo",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Petesy Carroll on Eugene Bareman Blocking the Ulberg vs Stirling Fight"
+    },
+    {
+      "startSeconds": 122,
+      "title": "Should a Coach Decide If a Fighter Can Chase UFC Gold?"
+    },
+    {
+      "startSeconds": 201,
+      "title": "Is Navajo Stirling Choosing to Obey or Forced to Stay at CKB?"
+    },
+    {
+      "startSeconds": 302,
+      "title": "Why This Is Different from Merab-Aljo, Cain-DC, and Khabib-Islam"
+    },
+    {
+      "startSeconds": 427,
+      "title": "Is Eugene Bareman Taking the Bullets to Protect Them from Dana White?"
+    },
+    {
+      "startSeconds": 580,
+      "title": "Reading the Tea Leaves: Carlos Ulberg Moving Up to Heavyweight?"
+    },
+    {
+      "startSeconds": 648,
+      "title": "Reacting to Eugene Bareman's CKB Press Conference"
+    },
+    {
+      "startSeconds": 730,
+      "title": "Addressing CKB's Narrative That Fans Dislike New Zealand Fighters"
+    },
+    {
+      "startSeconds": 792,
+      "title": "Eugene Bareman Explains the Origin of City Kickboxing's Honor Code"
+    },
+    {
+      "startSeconds": 894,
+      "title": "Why One Fighter Always Has to Change Divisions"
+    },
+    {
+      "startSeconds": 1008,
+      "title": "What If the UFC Offers Navajo Stirling Big Money to Leave the Gym?"
+    },
+    {
+      "startSeconds": 1117,
+      "title": "Are Carlos Ulberg and Navajo Stirling Actually Best Friends?"
+    },
+    {
+      "startSeconds": 1162,
+      "title": "Predictions: Will Carlos Ulberg vs Navajo Stirling Ever Happen?"
+    }
+  ],
+  "generatedAt": "2026-12-01T01:46:08Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true
+}
