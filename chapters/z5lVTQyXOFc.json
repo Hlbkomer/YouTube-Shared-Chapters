@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "videoId": "z5lVTQyXOFc",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "The Tragic Passing of Bronson Reed"
+    },
+    {
+      "startSeconds": 102,
+      "title": "WWE Precedent and Survivor Series Reactions"
+    },
+    {
+      "startSeconds": 232,
+      "title": "Why Monday Night Raw on Netflix Expected a Tribute Show"
+    },
+    {
+      "startSeconds": 345,
+      "title": "Total Silence on Raw and the Off-Air Otis Moment"
+    },
+    {
+      "startSeconds": 435,
+      "title": "Debunking Lawsuit Rumors and Checking on Oba Femi"
+    },
+    {
+      "startSeconds": 545,
+      "title": "What WWE Officials Told Ariel Helwani Behind the Scenes"
+    },
+    {
+      "startSeconds": 615,
+      "title": "Comparing Past Tributes from Owen Hart to Bray Wyatt"
+    },
+    {
+      "startSeconds": 732,
+      "title": "Why Skipping a Tribute Video on the Flagship Show Fails"
+    },
+    {
+      "startSeconds": 804,
+      "title": "Locker Room Grief and the Missing Roster 10-Bell Salute"
+    },
+    {
+      "startSeconds": 948,
+      "title": "Struggling to Comprehend WWE's Total Silence on Broadcast"
+    },
+    {
+      "startSeconds": 1006,
+      "title": "Why Pro Wrestling Fans Feel a Unique Kinship with Talent"
+    },
+    {
+      "startSeconds": 1104,
+      "title": "Demanding Answers on What Happened in Saudi Arabia"
+    }
+  ],
+  "generatedAt": "2026-12-02T00:17:28Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true
+}
