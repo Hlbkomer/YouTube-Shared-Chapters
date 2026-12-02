@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "videoId": "v6zFvIpgaio",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Breaking His Wrist vs Patricio Pitbull and 2-Year Layoff"
+    },
+    {
+      "startSeconds": 156,
+      "title": "Withdrawing from the Jean Silva Fight at Noche UFC"
+    },
+    {
+      "startSeconds": 261,
+      "title": "Fighter Safety and Why Fighting Injured Is Not Worth the Risk"
+    },
+    {
+      "startSeconds": 377,
+      "title": "How the Steve Garcia Matchup Came Together"
+    },
+    {
+      "startSeconds": 467,
+      "title": "Wanting Diego Lopes, Jean Silva Rematch, or Lightweight Move"
+    },
+    {
+      "startSeconds": 513,
+      "title": "UFC Meta Rankings vs Title Ambitions and Moving to 155"
+    },
+    {
+      "startSeconds": 604,
+      "title": "Why the Diego Lopes Fight Is Personal and Must Happen"
+    },
+    {
+      "startSeconds": 724,
+      "title": "Responding to Fans Calling Him Inactive"
+    },
+    {
+      "startSeconds": 878,
+      "title": "Reacting to Brian Ortega Retiring and Fighting Without Hate"
+    },
+    {
+      "startSeconds": 1021,
+      "title": "Training at UFC PI Mexico City and Finishing Camp in Chicago"
+    },
+    {
+      "startSeconds": 1080,
+      "title": "Catching a 500-Pound Black Marlin in Puerto Vallarta"
+    },
+    {
+      "startSeconds": 1250,
+      "title": "Hanging with WWE's Penta and Rey Mysterio at Estadio Azteca"
+    },
+    {
+      "startSeconds": 1305,
+      "title": "Debunking Basketball Trick Shots and Lifelong Love of Soccer"
+    },
+    {
+      "startSeconds": 1405,
+      "title": "Steve Garcia Matchup Breakdown and Fighting in Dallas"
+    },
+    {
+      "startSeconds": 1451,
+      "title": "Alexander Volkanovski as Featherweight GOAT and Rematch Talk"
+    },
+    {
+      "startSeconds": 1542,
+      "title": "Ariel on Why Yair Rodriguez vs Diego Lopes Needs to Happen"
+    }
+  ],
+  "generatedAt": "2026-12-02T22:46:16Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true
+}
