@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "videoId": "X06bUsabmVI",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Gas Prices Drop and 2028 Arizona GOP Primary Polls"
+    },
+    {
+      "startSeconds": 97,
+      "title": "Alex Jones and Tucker Carlson Claim Trump Will Nuke Iran"
+    },
+    {
+      "startSeconds": 243,
+      "title": "Iranian President Pezeshkian and the Energy Crisis Sanctions"
+    },
+    {
+      "startSeconds": 354,
+      "title": "NYC Jewish Deli Altercation and Brooklyn Rideshare Incident"
+    },
+    {
+      "startSeconds": 445,
+      "title": "Zohran Mamdani and the Delayed Macy's Thanksgiving Parade"
+    },
+    {
+      "startSeconds": 666,
+      "title": "Breaking Down Donald Trump's Unhinged Thanksgiving Rant"
+    },
+    {
+      "startSeconds": 888,
+      "title": "Making Money Playing Mobile Games with CashKick"
+    },
+    {
+      "startSeconds": 960,
+      "title": "Jesse Watters on Fox News Echoes Nux Taku's Cultural Takes"
+    },
+    {
+      "startSeconds": 1114,
+      "title": "Ro Khanna Roasted for Suspected AI Football Game Photo"
+    },
+    {
+      "startSeconds": 1186,
+      "title": "Sneako Gets Publicly Heckled After Afghanistan Trip"
+    },
+    {
+      "startSeconds": 1262,
+      "title": "Flight Door Disturbance and Taliban Human Rights Abuses"
+    },
+    {
+      "startSeconds": 1483,
+      "title": "UN Free & Equal Statement vs JK Rowling on Afghan Women"
+    },
+    {
+      "startSeconds": 1550,
+      "title": "Tragic Human Rights Headlines from Iran"
+    },
+    {
+      "startSeconds": 1626,
+      "title": "Florida Halal Slaughterhouse Livestock Investigation"
+    },
+    {
+      "startSeconds": 1648,
+      "title": "Mainstream Media Finally Repeating Online Discourse"
+    },
+    {
+      "startSeconds": 1702,
+      "title": "Support Uncensored Content on Locals and Channel Outro"
+    }
+  ],
+  "generatedAt": "2026-12-02T21:16:12Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true
+}
