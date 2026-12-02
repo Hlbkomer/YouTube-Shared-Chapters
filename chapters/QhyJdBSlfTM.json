@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "videoId": "QhyJdBSlfTM",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Spor Lenky Zlámalové a Zdislavy Pokorné o úniky ze spisů"
+    },
+    {
+      "startSeconds": 137,
+      "title": "Dva tábory na internetu a novinářský byznys"
+    },
+    {
+      "startSeconds": 209,
+      "title": "Kauza prověrky šéfa ÚOHS Petra Mlsny a nařčení z užitečného idiota"
+    },
+    {
+      "startSeconds": 335,
+      "title": "Jak obrovskou moc má v Česku předseda antimonopolního úřadu"
+    },
+    {
+      "startSeconds": 455,
+      "title": "Střet argumentů: Veřejný zájem versus zákulisní manipulace"
+    },
+    {
+      "startSeconds": 557,
+      "title": "Vynášení utajovaných důvodů z živého řízení"
+    },
+    {
+      "startSeconds": 657,
+      "title": "Právo na ochranu soukromí během vyšetřování"
+    },
+    {
+      "startSeconds": 755,
+      "title": "Historické precedenty úniků: Odposlechy Nečase a Nagyové"
+    },
+    {
+      "startSeconds": 898,
+      "title": "Co je veřejný zájem a protichůdné rozsudky soudu ve Štrasburku"
+    },
+    {
+      "startSeconds": 1062,
+      "title": "Kubiceho zpráva jako ukázka cíleného načasování před volbami"
+    },
+    {
+      "startSeconds": 1130,
+      "title": "Titulky Deníku N a čachry kolem nového výběrového řízení"
+    },
+    {
+      "startSeconds": 1234,
+      "title": "Spekulace Zlámalové o vlivu Hradu a tajných služeb"
+    },
+    {
+      "startSeconds": 1293,
+      "title": "Kdo informaci vynesl a jaký měl skutečný zájem?"
+    },
+    {
+      "startSeconds": 1386,
+      "title": "Konec mandátu versus odebraná prověrka v mediálním narativu"
+    },
+    {
+      "startSeconds": 1448,
+      "title": "Hodnocení přestřelky na síti X a pozvánka na celý podcast"
+    }
+  ],
+  "generatedAt": "2026-12-02T12:09:11Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true
+}
