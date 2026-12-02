@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "videoId": "_BF0dqcOWzw",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Dan Clancy announces his resignation as Twitch CEO"
+    },
+    {
+      "startSeconds": 237,
+      "title": "That time Dan Clancy bought Asmongold dinner at a steakhouse"
+    },
+    {
+      "startSeconds": 438,
+      "title": "Will a new CEO finally unban Destiny or ban Hasan?"
+    },
+    {
+      "startSeconds": 648,
+      "title": "Twitch TOS absurdity: accidental nudity vs streaming while running red lights"
+    },
+    {
+      "startSeconds": 924,
+      "title": "Why Twitch won't change: Amazon is the king and viewership has stagnated"
+    },
+    {
+      "startSeconds": 1062,
+      "title": "Destiny argues Hasan destroyed cross-community mingling on Twitch"
+    },
+    {
+      "startSeconds": 1241,
+      "title": "The COVID boom turned streamers spineless and audience captured"
+    },
+    {
+      "startSeconds": 1370,
+      "title": "Why Asmon stopped collabing: OTK burnout and the Mizkif-Train drama fallout"
+    },
+    {
+      "startSeconds": 1580,
+      "title": "Destiny calls out Twitch double standards over Hasan mocking OhnePixel"
+    },
+    {
+      "startSeconds": 1810,
+      "title": "Hasan smiling after Destiny unban clip and Dan Clancy singing Happy Birthday"
+    },
+    {
+      "startSeconds": 1968,
+      "title": "Cohh Carnage on Twitch losing its identity and Dan plugging his own stream"
+    },
+    {
+      "startSeconds": 2090,
+      "title": "Twitch's biggest blunders: TwitchCon security failures and the foam ball pit"
+    },
+    {
+      "startSeconds": 2195,
+      "title": "Asmongold puts on a suit jacket and applies to become Twitch CEO"
+    }
+  ],
+  "generatedAt": "2026-12-02T21:46:10Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true
+}
