@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "videoId": "uef2wLMFuY4",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Konec PPV a přesun Oktagonu na platformu Prima+"
+    },
+    {
+      "startSeconds": 88,
+      "title": "Proč změna platí jen pro Česko a co čeká Slovensko"
+    },
+    {
+      "startSeconds": 145,
+      "title": "Oktagon 99 zdarma na Prima Sport vs. Oktagon 100 za paywallem"
+    },
+    {
+      "startSeconds": 248,
+      "title": "Kolik bude stát předplatné Prima+ a balíček s Oktagonem"
+    },
+    {
+      "startSeconds": 325,
+      "title": "Seriálové odbočky: Od Zrádců a Naked Attraction po Mobland"
+    },
+    {
+      "startSeconds": 415,
+      "title": "Co roční předplatitelé bundle balíčků a kompenzace od Primy"
+    },
+    {
+      "startSeconds": 515,
+      "title": "Sledování ze zahraničí a proč nedává smysl obcházet systém přes VPN"
+    },
+    {
+      "startSeconds": 579,
+      "title": "Historie televizních práv Oktagonu: Od O2 TV přes vlastní PPV až po RTL"
+    },
+    {
+      "startSeconds": 655,
+      "title": "Zákulisní info: Kolik Prima zaplatila za televizní práva"
+    },
+    {
+      "startSeconds": 732,
+      "title": "Proč prodeje PPV stagnovaly a dávalo smysl práva prodat"
+    },
+    {
+      "startSeconds": 815,
+      "title": "Úpadek zájmu o MMA a pochybnosti o sportovních přenosech Primy"
+    },
+    {
+      "startSeconds": 980,
+      "title": "Jak se změní přenos: Anglický komentář, Karlos Vémola a studio"
+    },
+    {
+      "startSeconds": 1118,
+      "title": "Přesycení fanoušků po Zápasu století a únavový syndrom z MMA turnajů"
+    },
+    {
+      "startSeconds": 1225,
+      "title": "Expanze do Německa a realita prodeje vstupenek na turnaje"
+    },
+    {
+      "startSeconds": 1370,
+      "title": "Rozčarování z oznámení zápasu Marc Doussis vs. Jakub Běle na Oktagon 100"
+    },
+    {
+      "startSeconds": 1417,
+      "title": "Budou kvůli Primě na německých kartách větší česká jména?"
+    },
+    {
+      "startSeconds": 1510,
+      "title": "Potřeba studiových medailonků pro méně známé zápasníky"
+    },
+    {
+      "startSeconds": 1560,
+      "title": "Riziko usnutí na vavřínech a srovnání s KSW na Viaplay či UFC"
+    },
+    {
+      "startSeconds": 1720,
+      "title": "Šance na novou renesanci MMA díky masovému diváckému zásahu Primy"
+    },
+    {
+      "startSeconds": 1860,
+      "title": "Hledání nového Zápasu století a dosah fenoménu Spicy Pie v O2 areně"
+    },
+    {
+      "startSeconds": 1990,
+      "title": "Propojování bojovníků do reality show: Josef Hála v Asia Express"
+    },
+    {
+      "startSeconds": 2134,
+      "title": "Konec turnajů na Tipsportu a co čekat na tiskovce Oktagon Time"
+    },
+    {
+      "startSeconds": 2245,
+      "title": "Vánoční soutěž na HeroHero a podpora podcastu BD Breakdown"
+    }
+  ],
+  "generatedAt": "2026-12-02T09:47:17Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true
+}
