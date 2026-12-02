@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "videoId": "LD8Anyb4jZU",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "James Fishbach Speech Shut Down at American University"
+    },
+    {
+      "startSeconds": 108,
+      "title": "DSA Mob Blocks Event Entrance and Forces Campus Police Shutdown"
+    },
+    {
+      "startSeconds": 194,
+      "title": "Why Conservative Speakers Are Still Being Silenced Under Trump"
+    },
+    {
+      "startSeconds": 282,
+      "title": "The Consequences of Zero Accountability for Political Violence"
+    },
+    {
+      "startSeconds": 346,
+      "title": "Why You Must Punish Individual Decision-Makers, Not Institutions"
+    },
+    {
+      "startSeconds": 458,
+      "title": "The Emboldened Radical Left and the Return of Heckler's Veto"
+    },
+    {
+      "startSeconds": 576,
+      "title": "Nick Fuentes, Accelerationism, and the Backlash Effect"
+    },
+    {
+      "startSeconds": 663,
+      "title": "The 2026 Blue Wave Wake-Up Call and the Stakes for 2028"
+    },
+    {
+      "startSeconds": 772,
+      "title": "The Myth of Civilian Gun Resistance Against the US Military"
+    },
+    {
+      "startSeconds": 855,
+      "title": "How Modern State Power Crushes Armed Civilian Rebellions"
+    }
+  ],
+  "generatedAt": "2026-12-02T13:46:46Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true
+}
