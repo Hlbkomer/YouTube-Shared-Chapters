@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "videoId": "YE31Cq91e_w",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Ben Shalom Joins Ariel Helwani from the Back of a Van"
+    },
+    {
+      "startSeconds": 79,
+      "title": "BOXXER's Fast Move to Secure BBC and DAZN Broadcast Deals"
+    },
+    {
+      "startSeconds": 168,
+      "title": "Sky Sports Legal Battle and Corporate Interference Allegations"
+    },
+    {
+      "startSeconds": 415,
+      "title": "Dismissing Eddie Hearn and Calling Zuffa Boxing Probellum 2.0"
+    },
+    {
+      "startSeconds": 584,
+      "title": "Martin Bakole Contract Drama and Deontay Wilder Fight Status"
+    },
+    {
+      "startSeconds": 900,
+      "title": "The Phone Call with TKO President Nick Khan"
+    },
+    {
+      "startSeconds": 958,
+      "title": "Ben Shalom on Going Toe-to-Toe with TKO and UFC Tactics"
+    },
+    {
+      "startSeconds": 1155,
+      "title": "Reacting to Rumors of Turki Alalshikh Stepping Back from Boxing"
+    },
+    {
+      "startSeconds": 1207,
+      "title": "Negotiating Lauren Price vs. Claressa Shields in Cardiff"
+    },
+    {
+      "startSeconds": 1311,
+      "title": "BOXXER's Women's Boxing Philosophy vs. MVP Roster Size"
+    },
+    {
+      "startSeconds": 1446,
+      "title": "Chris Eubank Jr.'s Return and Kell Brook Fight Negotiations"
+    },
+    {
+      "startSeconds": 1690,
+      "title": "Kell Brook's Comeback and Future Trilogy with Conor Benn"
+    },
+    {
+      "startSeconds": 1724,
+      "title": "Why Friday Night Fight Cards Work for Adam Azim"
+    },
+    {
+      "startSeconds": 1792,
+      "title": "Ariel Helwani's Take on Ben Shalom and UK Boxing Drama"
+    }
+  ],
+  "generatedAt": "2026-12-03T00:46:05Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true
+}
