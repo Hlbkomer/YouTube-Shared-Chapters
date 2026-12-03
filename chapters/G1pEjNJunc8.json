@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "videoId": "G1pEjNJunc8",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Vánoční soutěž s Ego Combat na Herohero"
+    },
+    {
+      "startSeconds": 36,
+      "title": "Ulberg vs. Sterling a duel kolegů: Šel by Robo s Fodorem?"
+    },
+    {
+      "startSeconds": 327,
+      "title": "Život měnící výplaty v MMA a Robovy finance po zranění"
+    },
+    {
+      "startSeconds": 609,
+      "title": "Adesanyův odchod z City Kickboxing a spor s trenérem Baremanem"
+    },
+    {
+      "startSeconds": 860,
+      "title": "Sivákova ztráta neporazitelnosti se Záděrou a milionová výplata"
+    },
+    {
+      "startSeconds": 1324,
+      "title": "PML: Tvrdé KO a zlomená čelist Matouše Kohouta"
+    },
+    {
+      "startSeconds": 1586,
+      "title": "Návrat legendy: Mirko Cro Cop v 52 letech proti Moilovi na FNC"
+    },
+    {
+      "startSeconds": 1907,
+      "title": "Tragické úmrtí po slamu v Rizinu a historie fatálních zranění"
+    },
+    {
+      "startSeconds": 2128,
+      "title": "Nové zápasy: Hošek vs. Mané a Kalašnik vs. Akipa"
+    },
+    {
+      "startSeconds": 2278,
+      "title": "Bizarní výzva: Deniz Ilbay chce Radka Roušala do Vídně"
+    },
+    {
+      "startSeconds": 2572,
+      "title": "Přesun OKTAGONu na Primu a co to znamená pro české a slovenské diváky"
+    },
+    {
+      "startSeconds": 2743,
+      "title": "Zhumagulov opouští Oktagon, šest manželek a vidina návratu do UFC"
+    },
+    {
+      "startSeconds": 2887,
+      "title": "Spekulace o odchodu Iona Surdua do FNC na zápas s Ilićem"
+    }
+  ],
+  "generatedAt": "2026-12-03T13:31:19Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true
+}
