@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "videoId": "2CmrycAERgY",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Standovo přiznání k virtuálním zločinům v GTA"
+    },
+    {
+      "startSeconds": 92,
+      "title": "Kauza Hot Coffee a zákaz od Hillary Clinton"
+    },
+    {
+      "startSeconds": 137,
+      "title": "Kdo je Lívia Pavlíková a co předvedla na streamu"
+    },
+    {
+      "startSeconds": 226,
+      "title": "Napjatá atmosféra kolem LGBT komunity na Slovensku"
+    },
+    {
+      "startSeconds": 314,
+      "title": "Má smysl soudit hráče za chování ve videohře?"
+    },
+    {
+      "startSeconds": 416,
+      "title": "Hyperrealistické násilí versus militantní konzervatismus"
+    },
+    {
+      "startSeconds": 552,
+      "title": "Herní cenzura, ustřelené hlavy a střílení do nohou"
+    },
+    {
+      "startSeconds": 675,
+      "title": "Hranice mezi hraním a nenávistným komentářem na streamu"
+    },
+    {
+      "startSeconds": 698,
+      "title": "Co říkají vědecké studie o vlivu videoher na agresi"
+    },
+    {
+      "startSeconds": 769,
+      "title": "Svoboda slova a verdikt Evropského soudu pro lidská práva"
+    },
+    {
+      "startSeconds": 862,
+      "title": "GTA jako hřích a projev europoslankyně na standashow.cz"
+    }
+  ],
+  "generatedAt": "2026-12-03T16:01:31Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true
+}
