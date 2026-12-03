@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "videoId": "fkjBgcI2JSc",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Rebooking Gabriel Bonfim Fight & Christmas Tree Tradition"
+    },
+    {
+      "startSeconds": 123,
+      "title": "Battling a Severe Knee Staph Infection & Apex Main Event"
+    },
+    {
+      "startSeconds": 265,
+      "title": "Missing the UFC Philly Card & Sitting Behind Michael Morales"
+    },
+    {
+      "startSeconds": 332,
+      "title": "How Knee Bursitis and a Small Cut Put Him in the Hospital"
+    },
+    {
+      "startSeconds": 430,
+      "title": "Navigating Training Camp and Diet Through Christmas"
+    },
+    {
+      "startSeconds": 527,
+      "title": "Reacting to Michael Morales vs Carlos Prates for the Interim Belt"
+    },
+    {
+      "startSeconds": 673,
+      "title": "Breaking Down Michael Morales' Massive Size Advantage at 170"
+    },
+    {
+      "startSeconds": 726,
+      "title": "Title Shot Regrets and Islam Makhachev's Welterweight Future"
+    },
+    {
+      "startSeconds": 824,
+      "title": "Why Yaroslav Amosov Submits Ian Machado Garry"
+    },
+    {
+      "startSeconds": 922,
+      "title": "Din Thomas Returns to Sean Brady's Corner"
+    },
+    {
+      "startSeconds": 954,
+      "title": "Wrestling Olympic Champion Jordan Burroughs at RAF"
+    },
+    {
+      "startSeconds": 1098,
+      "title": "Connecting with Jordan Burroughs to Train Across the Bridge"
+    },
+    {
+      "startSeconds": 1144,
+      "title": "Targeting Colby Covington for an RAF Wrestling Match"
+    },
+    {
+      "startSeconds": 1207,
+      "title": "Wearing a Singlet and Areas RAF Needs to Clean Up"
+    },
+    {
+      "startSeconds": 1265,
+      "title": "Joaquin Buckley's KO Loss to Mike Malott and Retirement Talk"
+    },
+    {
+      "startSeconds": 1343,
+      "title": "Mike Malott Matchup Interest and Fighting in Canada"
+    },
+    {
+      "startSeconds": 1374,
+      "title": "Frustrating Philadelphia Eagles Season and Lane Johnson's Retirement"
+    },
+    {
+      "startSeconds": 1448,
+      "title": "Jumping on the Philadelphia 76ers Bandwagon"
+    },
+    {
+      "startSeconds": 1503,
+      "title": "Ariel Helwani Show Sign-Off"
+    }
+  ],
+  "generatedAt": "2026-12-03T00:01:51Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true
+}
