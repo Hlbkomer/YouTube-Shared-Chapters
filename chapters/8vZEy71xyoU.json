@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "videoId": "8vZEy71xyoU",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Suspect Cuts Off Cop and Tries to Arrest Her"
+    },
+    {
+      "startSeconds": 67,
+      "title": "Eric Wallik Flees the Traffic Stop"
+    },
+    {
+      "startSeconds": 161,
+      "title": "Cops Arrest the 2024 Presidential Candidate at His House"
+    },
+    {
+      "startSeconds": 219,
+      "title": "Asmongold on 10-Time Arrest Punch Cards"
+    },
+    {
+      "startSeconds": 300,
+      "title": "Wallik Declares Himself a Prisoner of War"
+    },
+    {
+      "startSeconds": 424,
+      "title": "Cruiser Tirade Against Corrupt Cops and Judges"
+    },
+    {
+      "startSeconds": 552,
+      "title": "Eric Wallik's Million Dollar Police Hit List Revealed"
+    },
+    {
+      "startSeconds": 666,
+      "title": "Asmongold on Dealing with Deranged Criminals"
+    },
+    {
+      "startSeconds": 713,
+      "title": "High-Speed Chase: Minivan Driver Tries to Ram an Officer"
+    },
+    {
+      "startSeconds": 755,
+      "title": "Suspect Flees on Foot and Gets Tased"
+    },
+    {
+      "startSeconds": 875,
+      "title": "Cop Survives Car Ramming: That Was Me Baby"
+    },
+    {
+      "startSeconds": 970,
+      "title": "Asmongold on Suspect Excuses and Instant Justice"
+    }
+  ],
+  "generatedAt": "2026-12-03T16:16:18Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true
+}
