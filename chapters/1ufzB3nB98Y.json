@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "videoId": "1ufzB3nB98Y",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Sergeant Dixon on the Atlanta GTA 6 Pursuit"
+    },
+    {
+      "startSeconds": 78,
+      "title": "Calling Out Rookie Cop Mistakes in the Parking Lot"
+    },
+    {
+      "startSeconds": 159,
+      "title": "Air One Chopper Tracks the Stolen Vehicle"
+    },
+    {
+      "startSeconds": 255,
+      "title": "Violent Rollover Crash on Buford Highway"
+    },
+    {
+      "startSeconds": 314,
+      "title": "Foot Chase Behind the Goodwill Store"
+    },
+    {
+      "startSeconds": 480,
+      "title": "Tasing and Tackling the Running Suspect"
+    },
+    {
+      "startSeconds": 590,
+      "title": "Suspect in Cuffs and the Dropped Bag Mystery"
+    },
+    {
+      "startSeconds": 766,
+      "title": "Truck Driver Witness Recounts the Collision"
+    },
+    {
+      "startSeconds": 850,
+      "title": "Checking Taser Probe Marks and Box Breathing Advice"
+    },
+    {
+      "startSeconds": 972,
+      "title": "Blaming Blue Powerade for Turning Him into A-Train"
+    },
+    {
+      "startSeconds": 1035,
+      "title": "Member Super Thanks and Searching the Crime Scene"
+    },
+    {
+      "startSeconds": 1101,
+      "title": "Locating the Ditched Smith & Wesson Shield"
+    },
+    {
+      "startSeconds": 1160,
+      "title": "Why You Never Play GTA in Real Life"
+    }
+  ],
+  "generatedAt": "2026-12-03T19:31:20Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true
+}
