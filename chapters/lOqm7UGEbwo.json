@@ -1,0 +1,149 @@
+{
+  "schemaVersion": 1,
+  "videoId": "lOqm7UGEbwo",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Welcome Sri Kosuri and Octant Bio"
+    },
+    {
+      "startSeconds": 108,
+      "title": "The Problem with Collecting Biology Data at Scale"
+    },
+    {
+      "startSeconds": 165,
+      "title": "The Oracle Test for Virtual Cell Models"
+    },
+    {
+      "startSeconds": 266,
+      "title": "The Map-Territory Problem in Biological Modeling"
+    },
+    {
+      "startSeconds": 356,
+      "title": "Why Data Producers Must Build Their Own Models"
+    },
+    {
+      "startSeconds": 429,
+      "title": "Betting on Open Source AI Instead of In-House Algorithms"
+    },
+    {
+      "startSeconds": 548,
+      "title": "Defining Useful Physical and Computational Models"
+    },
+    {
+      "startSeconds": 692,
+      "title": "Why You Cannot Simulate Depression in a Dish"
+    },
+    {
+      "startSeconds": 747,
+      "title": "Why Biology Is More Complex Than Human Thought"
+    },
+    {
+      "startSeconds": 862,
+      "title": "Evolving FPGA Circuits and the Flawed City Metaphor for Cells"
+    },
+    {
+      "startSeconds": 1058,
+      "title": "Using Physical Biology as a Computing Substrate"
+    },
+    {
+      "startSeconds": 1125,
+      "title": "Refactoring the T7 Bacteriophage Genome"
+    },
+    {
+      "startSeconds": 1361,
+      "title": "OpenWetWare and the Friction of Tacit Wet Lab Knowledge"
+    },
+    {
+      "startSeconds": 1517,
+      "title": "How SwabSeq Scaled Quantitative RNA Testing for Cheap"
+    },
+    {
+      "startSeconds": 1824,
+      "title": "Replacing Luciferase and GFP Assays with Next-Gen Sequencing"
+    },
+    {
+      "startSeconds": 1966,
+      "title": "Molecular Multiplexing to Run a Million Experiments in Parallel"
+    },
+    {
+      "startSeconds": 2185,
+      "title": "Founding Octant and Why Small Molecules Trump Gene Editing"
+    },
+    {
+      "startSeconds": 2418,
+      "title": "The Brutal Economics of Life Science Tooling and Software"
+    },
+    {
+      "startSeconds": 2589,
+      "title": "How Enduring Biotech Companies Survive 95 Percent Attrition"
+    },
+    {
+      "startSeconds": 2779,
+      "title": "What Vertex and Regeneron Prove About Defensible Platforms"
+    },
+    {
+      "startSeconds": 2893,
+      "title": "The Pitfall of Flipping Drug Assets to Big Pharma"
+    },
+    {
+      "startSeconds": 3066,
+      "title": "Pursuing Non-Consensus Biology Over Crowded AI Races"
+    },
+    {
+      "startSeconds": 3315,
+      "title": "Building IKEA-Style Process Power Across Lab Silos"
+    },
+    {
+      "startSeconds": 3554,
+      "title": "Small Molecule Correctors for Rhodopsin Retinitis Pigmentosa"
+    },
+    {
+      "startSeconds": 3684,
+      "title": "Why In-Cell Deep Mutational Scanning Beats AlphaFold for Misfolding"
+    },
+    {
+      "startSeconds": 3804,
+      "title": "Iterative Nanoscale Chemistry Cycles vs Brute-Force Screening"
+    },
+    {
+      "startSeconds": 3952,
+      "title": "From Internal Chemistry Apps to Agentic Drug Hunting"
+    },
+    {
+      "startSeconds": 4125,
+      "title": "Applying Reinforcement Learning to Scientific Decision Loops"
+    },
+    {
+      "startSeconds": 4243,
+      "title": "Launching OpenADMET to Tackle Small Molecule Toxicity"
+    },
+    {
+      "startSeconds": 4344,
+      "title": "How CASP-Style Blinded Competitions Create AlphaFold Moments"
+    },
+    {
+      "startSeconds": 4485,
+      "title": "Solving the Data Commons Problem in Safety Profiling"
+    },
+    {
+      "startSeconds": 4684,
+      "title": "Why Anonymous Model Submissions Uncover True Frontiers"
+    },
+    {
+      "startSeconds": 4957,
+      "title": "Expansion Therapeutics and Real Program Time-Series Data"
+    },
+    {
+      "startSeconds": 5024,
+      "title": "Fixing How Capitalism Values Breakthrough Medicines"
+    },
+    {
+      "startSeconds": 5230,
+      "title": "Hiring Drug Hunters and Closing Reflections"
+    }
+  ],
+  "generatedAt": "2026-12-03T02:31:14Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true
+}
