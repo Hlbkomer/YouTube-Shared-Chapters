@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "videoId": "CEZuLUtU9Ag",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Shara Bullet Out, Roman Kopylov Steps In vs. Israel Adesanya"
+    },
+    {
+      "startSeconds": 66,
+      "title": "Why Kopylov Is a More Dangerous Matchup Than Shara Bullet"
+    },
+    {
+      "startSeconds": 112,
+      "title": "Respect to Kopylov for Making Middleweight on Short Notice"
+    },
+    {
+      "startSeconds": 167,
+      "title": "The Reality of Adesanya's Losing Streak and Stepping Back in Competition"
+    },
+    {
+      "startSeconds": 255,
+      "title": "Star Power vs. Actual Skill: Fans' Perception of Kopylov"
+    },
+    {
+      "startSeconds": 323,
+      "title": "Analyzing Izzy's Game Plans Against Pyfer, Imavov, and Du Plessis"
+    },
+    {
+      "startSeconds": 497,
+      "title": "Breaking Down Kopylov's KO Power, Grappling, and Paths to Victory"
+    },
+    {
+      "startSeconds": 628,
+      "title": "Does Adesanya Still Have the Hunger? Questioning Izzy's Motivation"
+    },
+    {
+      "startSeconds": 754,
+      "title": "Technique vs. Hunger: What Kopylov Has to Gain vs. Izzy"
+    },
+    {
+      "startSeconds": 876,
+      "title": "The Tony Ferguson Comparison: When the Excuses Run Out"
+    },
+    {
+      "startSeconds": 953,
+      "title": "Alexander Volkanovski's Obsessive Drive vs. Izzy's Current Phase"
+    },
+    {
+      "startSeconds": 1028,
+      "title": "Final Predictions for Adesanya vs. Kopylov"
+    }
+  ],
+  "generatedAt": "2026-12-03T19:01:31Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true
+}
