@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "videoId": "NyktjYEO2W8",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Dan Clancy Steps Down as Twitch CEO"
+    },
+    {
+      "startSeconds": 146,
+      "title": "Breaking Down Dan Clancy's Farewell Statement"
+    },
+    {
+      "startSeconds": 425,
+      "title": "Dan Clancy Personally Calls Pegasus"
+    },
+    {
+      "startSeconds": 467,
+      "title": "Asmongold Details Having Dinner With Dan Clancy"
+    },
+    {
+      "startSeconds": 582,
+      "title": "Why Asmongold Thinks a New CEO Won't Fix Twitch"
+    },
+    {
+      "startSeconds": 735,
+      "title": "Twitch TOS Double Standards and Driving on Stream"
+    },
+    {
+      "startSeconds": 895,
+      "title": "Hasan's Alleged Influence Over Destiny's Twitch Bans"
+    },
+    {
+      "startSeconds": 985,
+      "title": "Twitch's Worst Failures: The Foam Pit and Emiru Incidents"
+    },
+    {
+      "startSeconds": 1086,
+      "title": "Asmongold Officially Applies to Be Twitch CEO"
+    },
+    {
+      "startSeconds": 1189,
+      "title": "Asmongold's Twitch Rules: Ban Politics and Nuisance Streamers"
+    },
+    {
+      "startSeconds": 1373,
+      "title": "Hasan Panics Over Amazon Chatter Warning Him of a Ban"
+    },
+    {
+      "startSeconds": 1579,
+      "title": "Destiny Demands Twitch Trust and Safety Staff Face Prison"
+    },
+    {
+      "startSeconds": 1728,
+      "title": "Rumors Surface About Twitch's Next Gamer CEO"
+    },
+    {
+      "startSeconds": 1750,
+      "title": "Macaiyla Writes an Essay Crashing Out at Asmongold"
+    },
+    {
+      "startSeconds": 1827,
+      "title": "Hasan White Knights Macaiyla and Attacks Asmongold"
+    },
+    {
+      "startSeconds": 1989,
+      "title": "Calling Out Hasan's Hypocrisy and Deflection Tactics"
+    }
+  ],
+  "generatedAt": "2026-12-03T15:46:51Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true
+}
