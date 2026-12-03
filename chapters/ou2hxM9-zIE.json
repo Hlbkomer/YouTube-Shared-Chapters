@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "videoId": "ou2hxM9-zIE",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "HW News Recap & Weekly Topics"
+    },
+    {
+      "startSeconds": 81,
+      "title": "Sponsor: HAVN HS 360 PC Case"
+    },
+    {
+      "startSeconds": 134,
+      "title": "Cyber Dystopia CDs & GN Merch Shipping Update"
+    },
+    {
+      "startSeconds": 283,
+      "title": "S&P Calls NVIDIA Board Compromised & Flags Jensen Risk"
+    },
+    {
+      "startSeconds": 699,
+      "title": "How Mainstream Media Fumbled the Jensen Huang Story"
+    },
+    {
+      "startSeconds": 951,
+      "title": "CBS Uncovers NVIDIA Partners Tied to Chinese Military"
+    },
+    {
+      "startSeconds": 1048,
+      "title": "GeForce Supply Cut 20-30% & RTX 3060 Resurgence"
+    },
+    {
+      "startSeconds": 1172,
+      "title": "Valve Faces Steam Machine Shortages Over Memory Costs"
+    },
+    {
+      "startSeconds": 1319,
+      "title": "ASUS Claims 8GB RAM Is Enough to Cut Costs"
+    },
+    {
+      "startSeconds": 1476,
+      "title": "JEDEC Details DDR6 Specs & Shorter Modules for Data Centers"
+    },
+    {
+      "startSeconds": 1729,
+      "title": "Epic Drops Unreal Engine Blueprints for AI in UE6"
+    },
+    {
+      "startSeconds": 1895,
+      "title": "GTA 6 PC Leak, Emulation Progress & Take-Two DMCAs"
+    }
+  ],
+  "generatedAt": "2026-12-03T01:46:44Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true
+}
