@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "videoId": "o_GCLFAVk-Y",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Cancel Culture Is Running on Pure Fumes"
+    },
+    {
+      "startSeconds": 65,
+      "title": "Shane Gillis Gets Exposed by His 25-Year-Old Ex"
+    },
+    {
+      "startSeconds": 150,
+      "title": "Punching Bathroom Walls Over an Xbox Controller"
+    },
+    {
+      "startSeconds": 271,
+      "title": "Shane's Apology Matcha and the Breakup Fallout"
+    },
+    {
+      "startSeconds": 381,
+      "title": "HasanAbi and QTCinderella Moralize Nick Eh 30's GTA Gameplay"
+    },
+    {
+      "startSeconds": 514,
+      "title": "Ms. Rachel Defends Zohran Mamdani on Hasan Minhaj's Show"
+    },
+    {
+      "startSeconds": 690,
+      "title": "Trading on Polymarket Prediction Markets"
+    },
+    {
+      "startSeconds": 764,
+      "title": "Solo Female Traveler Claims She Doesn't Need Men"
+    },
+    {
+      "startSeconds": 908,
+      "title": "Touring Brazilian Favelas with a Personal Alarm"
+    },
+    {
+      "startSeconds": 1038,
+      "title": "Western Solo Traveler Hitchhikes in Oman"
+    },
+    {
+      "startSeconds": 1174,
+      "title": "Middle Eastern Commenters Turn on the Hitchhiker"
+    },
+    {
+      "startSeconds": 1300,
+      "title": "Calling Oman Her Favorite Country Right After the Incident"
+    },
+    {
+      "startSeconds": 1372,
+      "title": "Surpassing Ben Shapiro on Locals"
+    }
+  ],
+  "generatedAt": "2026-12-03T18:16:11Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true
+}
