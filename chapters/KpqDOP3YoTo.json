@@ -1,0 +1,153 @@
+{
+  "schemaVersion": 1,
+  "videoId": "KpqDOP3YoTo",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "The vision for a trillion-dollar AI services company"
+    },
+    {
+      "startSeconds": 35,
+      "title": "Welcome Eddie Siegel and Hugh Wimberly to Latent Space"
+    },
+    {
+      "startSeconds": 73,
+      "title": "The LiveRamp mafia and the origin of Fractional AI"
+    },
+    {
+      "startSeconds": 166,
+      "title": "Vertical vs horizontal AI: Why incumbents hold the rights to win"
+    },
+    {
+      "startSeconds": 349,
+      "title": "Hugh Wimberly on joining Fractional AI as engineer five"
+    },
+    {
+      "startSeconds": 445,
+      "title": "In-person engineering culture and Forward Deployed PMs"
+    },
+    {
+      "startSeconds": 572,
+      "title": "Case study: Automating compliance workflow onboarding"
+    },
+    {
+      "startSeconds": 822,
+      "title": "The change management trap of enterprise chatbots"
+    },
+    {
+      "startSeconds": 947,
+      "title": "Accelerating junior onboarding over replacing domain experts"
+    },
+    {
+      "startSeconds": 1014,
+      "title": "Uncovering billions in hospital revenue via medical coding"
+    },
+    {
+      "startSeconds": 1164,
+      "title": "Scoping timelines and mitigating project risk upfront"
+    },
+    {
+      "startSeconds": 1253,
+      "title": "The sudden race to back AI forward-deployed teams"
+    },
+    {
+      "startSeconds": 1410,
+      "title": "Breaking into private equity through boardroom word of mouth"
+    },
+    {
+      "startSeconds": 1500,
+      "title": "Replacing legacy consultancies delivering code in Word docs"
+    },
+    {
+      "startSeconds": 1650,
+      "title": "Outcome-based pricing, EBITDA incentives, and equity stakes"
+    },
+    {
+      "startSeconds": 1802,
+      "title": "Why Ode partners instead of buying companies like Bending Spoons"
+    },
+    {
+      "startSeconds": 1897,
+      "title": "The existential crisis for billable-hour legacy dev shops"
+    },
+    {
+      "startSeconds": 1990,
+      "title": "Inside the 1.5B dollar joint venture with Anthropic and Blackstone"
+    },
+    {
+      "startSeconds": 2112,
+      "title": "Anthropic's token pyramid and capturing downstream value"
+    },
+    {
+      "startSeconds": 2242,
+      "title": "Naming Ode and Claude Code adoption"
+    },
+    {
+      "startSeconds": 2372,
+      "title": "What makes an AI engineer different from a solutions architect"
+    },
+    {
+      "startSeconds": 2490,
+      "title": "Why half of Ode's team are former startup founders"
+    },
+    {
+      "startSeconds": 2670,
+      "title": "Jesse Zhang, Palantir FDEs, and eating pain to excrete product"
+    },
+    {
+      "startSeconds": 2772,
+      "title": "Anatomy of an engagement: Principals, tech leads, and pods"
+    },
+    {
+      "startSeconds": 3035,
+      "title": "The messy reality of at-risk value-based contracts"
+    },
+    {
+      "startSeconds": 3187,
+      "title": "Navigating scope expansion and compounding project value"
+    },
+    {
+      "startSeconds": 3285,
+      "title": "Pod scalability and the 6x growth bottleneck"
+    },
+    {
+      "startSeconds": 3394,
+      "title": "Why AI engineer will be the last job to automate"
+    },
+    {
+      "startSeconds": 3536,
+      "title": "Why Ode's custom voice framework expired in six months"
+    },
+    {
+      "startSeconds": 3675,
+      "title": "Transitioning from rigid pipelines to autonomous agent tool use"
+    },
+    {
+      "startSeconds": 3752,
+      "title": "Code is cheap: Why Ode refuses to build a SaaS platform"
+    },
+    {
+      "startSeconds": 3816,
+      "title": "Bad enterprise ideas: Kitchen-sink chatbots and data lake stalls"
+    },
+    {
+      "startSeconds": 3940,
+      "title": "The illusion of AI-driven legacy codebase modernization"
+    },
+    {
+      "startSeconds": 4190,
+      "title": "Scoping a 3B dollar legacy code modernization bet"
+    },
+    {
+      "startSeconds": 4237,
+      "title": "Deploying the war chest and acquiring Casper Studios"
+    },
+    {
+      "startSeconds": 4385,
+      "title": "The applied AI engineer profile Ode is hiring"
+    }
+  ],
+  "generatedAt": "2026-12-04T18:01:55Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true
+}
