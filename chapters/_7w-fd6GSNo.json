@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 1,
+  "videoId": "_7w-fd6GSNo",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Start speciálu s Kubou z MMA Ohne Maske"
+    },
+    {
+      "startSeconds": 22,
+      "title": "Hatef Moeil vs. Mirko Cro Cop Filipovic v Mnichove pod FNC"
+    },
+    {
+      "startSeconds": 170,
+      "title": "Proc FNC v Nemecku neohrozi pozici a expanzi Oktagonu"
+    },
+    {
+      "startSeconds": 383,
+      "title": "Vycouvany Dulatov vs. Kalasnik a nasazeni Akipy v Dortmundu"
+    },
+    {
+      "startSeconds": 483,
+      "title": "Nemecka jmena na OKTAGON 100: Holzer vs. Chaloupka a Doussis vs. Biernat"
+    },
+    {
+      "startSeconds": 753,
+      "title": "Hilbeho podivna vyzva Rousala do Vidne"
+    },
+    {
+      "startSeconds": 788,
+      "title": "Moeil drzou vyzvou tlaci na souboj s Fleurym v Dusseldorfu"
+    },
+    {
+      "startSeconds": 929,
+      "title": "Dulatov vs. Chokeli v UFC a nerealisticky hype nemeckych fanousku"
+    },
+    {
+      "startSeconds": 1056,
+      "title": "Rozdil v mentalite nemeckeho a zkusenejsiho domaciho publika"
+    },
+    {
+      "startSeconds": 1144,
+      "title": "OKTAGON 99 zdarma na Prima+ a prechod od klasickeho PPV"
+    },
+    {
+      "startSeconds": 1210,
+      "title": "Proc ma turnaj v Dortmundu na papire slabsi obsazeni"
+    },
+    {
+      "startSeconds": 1295,
+      "title": "Furkan Ugur vs. Said Osmanov"
+    },
+    {
+      "startSeconds": 1378,
+      "title": "David Ether vs. Jakub Holecek"
+    },
+    {
+      "startSeconds": 1457,
+      "title": "Harun Uzun vs. Aleksandar Stefanovic"
+    },
+    {
+      "startSeconds": 1615,
+      "title": "Ahmad Chikhmousa vs. Zinedine El Mehdi"
+    },
+    {
+      "startSeconds": 1697,
+      "title": "Emir-Can Al vs. Tomas Havran"
+    },
+    {
+      "startSeconds": 1800,
+      "title": "Endrit Tysyz vs. Radovan Stanovsky a status Nafuky"
+    },
+    {
+      "startSeconds": 1959,
+      "title": "Lekce od PML: Proc jejich reality show a budovani talentu funguje"
+    },
+    {
+      "startSeconds": 2127,
+      "title": "Matej Penaz vs. Jonathan Figueroa a pozadi volby soupere"
+    },
+    {
+      "startSeconds": 2316,
+      "title": "Ayub Gunduz vs. Abdul Sultani"
+    },
+    {
+      "startSeconds": 2400,
+      "title": "Jorick Zenoni vs. Tomas Ciganik"
+    },
+    {
+      "startSeconds": 2521,
+      "title": "Patrick Vespaziani vs. Nikolai Wagner"
+    },
+    {
+      "startSeconds": 2606,
+      "title": "Khalid Taha vs. Lucas Saldana"
+    },
+    {
+      "startSeconds": 2708,
+      "title": "Kasim Aras vs. Justin Flores v hlavnim zapase vecera"
+    },
+    {
+      "startSeconds": 2854,
+      "title": "Kolize s UFC Saudi Arabia a chybejici magnet pro Dortmund"
+    },
+    {
+      "startSeconds": 2906,
+      "title": "Vysilaci prava a technicke otazniky kolem platformy Prima+"
+    },
+    {
+      "startSeconds": 3071,
+      "title": "Zhalgas Zhumagulov uvolnuje titul a opousti Oktagon"
+    },
+    {
+      "startSeconds": 3148,
+      "title": "Debata o kvalite vs. kvantite karet a ocekavani pred OKTAGON 100"
+    }
+  ],
+  "generatedAt": "2026-12-04T12:01:52Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true
+}
