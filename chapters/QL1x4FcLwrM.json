@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "videoId": "QL1x4FcLwrM",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "New Twitch CEO Stephen Gillett Announced"
+    },
+    {
+      "startSeconds": 90,
+      "title": "Stephen Gillett Replaces Dan Clancy as Twitch CEO"
+    },
+    {
+      "startSeconds": 211,
+      "title": "Hasan Stalks Stephen Gillett's Politics and Past"
+    },
+    {
+      "startSeconds": 350,
+      "title": "Hasan Discovers the New CEO Plays WoW Alliance"
+    },
+    {
+      "startSeconds": 430,
+      "title": "Hasan Tries Coping with Gillett's Streamer Background"
+    },
+    {
+      "startSeconds": 532,
+      "title": "The Gamer CEO Replaces the Gooner CEO"
+    },
+    {
+      "startSeconds": 600,
+      "title": "Hasan Finds Gillett's Logs in Asmongold's Chat"
+    },
+    {
+      "startSeconds": 769,
+      "title": "Hasan's Chat Begs Him to Flee to YouTube"
+    },
+    {
+      "startSeconds": 883,
+      "title": "Hasan Panics Over Burnt Peanut Chat Logs"
+    },
+    {
+      "startSeconds": 1030,
+      "title": "Asmongold Reacts to Stephen Gillett Becoming Twitch CEO"
+    },
+    {
+      "startSeconds": 1173,
+      "title": "Asmongold on Platform Neutrality and Banning Politics"
+    },
+    {
+      "startSeconds": 1326,
+      "title": "Hasan Claims He Is an Apolitical GTA Streamer"
+    },
+    {
+      "startSeconds": 1391,
+      "title": "Hasan Blames Ad Drop on Bots and Defends His Influence"
+    },
+    {
+      "startSeconds": 1580,
+      "title": "Hasan Dubs Asmongold Adolf Gold"
+    },
+    {
+      "startSeconds": 1678,
+      "title": "Asmongold and Pegasus Call Out Hasan's Harassment Factory"
+    },
+    {
+      "startSeconds": 1822,
+      "title": "Harley Morenstein Brings Up Ethan Klein's 2017 Slurs"
+    },
+    {
+      "startSeconds": 1964,
+      "title": "Girl With A McDonald's Starts a New Solo Show After H3"
+    }
+  ],
+  "generatedAt": "2026-12-04T16:01:22Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true
+}
