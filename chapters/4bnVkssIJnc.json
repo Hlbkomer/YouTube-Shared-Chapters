@@ -1,0 +1,161 @@
+{
+  "schemaVersion": 1,
+  "videoId": "4bnVkssIJnc",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Kytarový úvod a proč si musíme promluvit"
+    },
+    {
+      "startSeconds": 800,
+      "title": "Vítám vás na streamu: Zásadní oznámení pro komunitu"
+    },
+    {
+      "startSeconds": 970,
+      "title": "Status o výdajích za AI a vibe kódování nového webu"
+    },
+    {
+      "startSeconds": 1263,
+      "title": "Konec Talk TV a oficiální návrat ke značce STANDASHOW"
+    },
+    {
+      "startSeconds": 1384,
+      "title": "Proč nezvládnu dělat ředitele i moderátora zároveň"
+    },
+    {
+      "startSeconds": 1524,
+      "title": "Budoucnost Tech Guys a návrat pod STANDASHOW"
+    },
+    {
+      "startSeconds": 1572,
+      "title": "Jaderná věda: Nízká sledovanost a plán vydávat celé díly na YouTube"
+    },
+    {
+      "startSeconds": 1696,
+      "title": "Za hranicí se osamostatňuje s Vladimírem"
+    },
+    {
+      "startSeconds": 1776,
+      "title": "Proč lhát: 90 procent předplatitelů Talk TV sledovalo jen STANDASHOW"
+    },
+    {
+      "startSeconds": 1891,
+      "title": "Nový koncept: Zpracování témat z různých úhlů pohledu"
+    },
+    {
+      "startSeconds": 2165,
+      "title": "Bude mít Tech Guys třetího moderátora?"
+    },
+    {
+      "startSeconds": 2362,
+      "title": "Proč nestačí ChatGPT za 20 dolarů: Útrata za tokeny a bezpečnostní audity"
+    },
+    {
+      "startSeconds": 2489,
+      "title": "STANDASHOW Cesta a komplikace s migrací předplatných"
+    },
+    {
+      "startSeconds": 2672,
+      "title": "ShowStanda mód a skryté punkové easter eggy"
+    },
+    {
+      "startSeconds": 2913,
+      "title": "Problémy moderních webů na LG televizích a nová sekce DevShow"
+    },
+    {
+      "startSeconds": 3116,
+      "title": "Hladké spuštění nového webu bez výpadků"
+    },
+    {
+      "startSeconds": 3217,
+      "title": "Nabídka na prodej Talk TV za desítky milionů a proč jsem ji odmítl"
+    },
+    {
+      "startSeconds": 3649,
+      "title": "Talk archiv na webu a proč už netočí Movie Wchis"
+    },
+    {
+      "startSeconds": 4063,
+      "title": "Proč ekonomicky selhal model Netflix na podcasty"
+    },
+    {
+      "startSeconds": 4475,
+      "title": "Čeho jsem díky Talk TV dosáhl a proč projektu nelituji"
+    },
+    {
+      "startSeconds": 4841,
+      "title": "Absence audio přehrávače a minimalismus webu"
+    },
+    {
+      "startSeconds": 5040,
+      "title": "Nevydaný projekt Foodlio a škola vibe kódování"
+    },
+    {
+      "startSeconds": 5364,
+      "title": "Jak vznikal nový web na Nette s Davidem Grudlem"
+    },
+    {
+      "startSeconds": 5586,
+      "title": "AI vývoj a propouštění programátorů"
+    },
+    {
+      "startSeconds": 5657,
+      "title": "Hledání balancu mezi paywallem a free obsahem na YouTube"
+    },
+    {
+      "startSeconds": 6398,
+      "title": "Uvědomění z terapie: Proč už nechci být největší podcast v ČR"
+    },
+    {
+      "startSeconds": 6909,
+      "title": "Proč má Čestmír víc divaček a výběr témat"
+    },
+    {
+      "startSeconds": 7117,
+      "title": "Skincare rutina a životní pyramida priorit"
+    },
+    {
+      "startSeconds": 7326,
+      "title": "Budoucnost klasických podcastů, expertní rozhovory a IRL streamy"
+    },
+    {
+      "startSeconds": 7825,
+      "title": "Komentář ke kauze Opravdové zločiny a paywallu"
+    },
+    {
+      "startSeconds": 8378,
+      "title": "Chyby v komunikaci: Proč už neslibuji věci předem"
+    },
+    {
+      "startSeconds": 8802,
+      "title": "Zákulisí neúspěšných Duelů a jak z nich vznikli Tři borci"
+    },
+    {
+      "startSeconds": 9105,
+      "title": "Turismus v Bruntále, spadlý stonehenge a koupání v Balatonu"
+    },
+    {
+      "startSeconds": 9190,
+      "title": "Mohou tři chlapi rozebírat mateřství a ženská témata?"
+    },
+    {
+      "startSeconds": 9420,
+      "title": "Co dnes dělá Alžběta Trojanová a proč nepíše pro STANDASHOW"
+    },
+    {
+      "startSeconds": 9566,
+      "title": "Nová funkce dokoukanosti na webu a práce s AI agentem"
+    },
+    {
+      "startSeconds": 9849,
+      "title": "Týdenní reporty od AI analytika a růst předplatitelů"
+    },
+    {
+      "startSeconds": 10037,
+      "title": "Shrnutí změn na STANDASHOW a rozloučení se streamem"
+    }
+  ],
+  "generatedAt": "2026-12-04T23:01:45Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true
+}
