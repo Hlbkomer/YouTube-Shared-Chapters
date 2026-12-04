@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "videoId": "rsC3sf7EXV8",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Reacting to Jensen Huang Testifying Under Oath"
+    },
+    {
+      "startSeconds": 69,
+      "title": "Jensen Huang's Opening Statement to Senate Banking Committee"
+    },
+    {
+      "startSeconds": 281,
+      "title": "Senator Kennedy Questions Jensen on Corporate Conduct"
+    },
+    {
+      "startSeconds": 482,
+      "title": "Kennedy Presses Jensen Over Megaspeed and Alice Wong Affair"
+    },
+    {
+      "startSeconds": 698,
+      "title": "Kennedy on Chinese Intelligence, Elvis, and Phone Security"
+    },
+    {
+      "startSeconds": 835,
+      "title": "Elizabeth Warren Grills Jensen Over Smuggled Chips to China"
+    },
+    {
+      "startSeconds": 1133,
+      "title": "Timeline of Alice Wong Affair and Alleged Chip Access"
+    },
+    {
+      "startSeconds": 1220,
+      "title": "JD Vance and Trump Intervening to Reinstate Jensen as CEO"
+    },
+    {
+      "startSeconds": 1426,
+      "title": "We Were Not in Love and The Cloud Remote Access Loophole"
+    },
+    {
+      "startSeconds": 1601,
+      "title": "Jensen Huang on the Danger of Decoupling from China"
+    },
+    {
+      "startSeconds": 1636,
+      "title": "Asmongold Breaks Down the Real Political Motives Behind the Hearing"
+    }
+  ],
+  "generatedAt": "2026-12-04T13:46:15Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true
+}
