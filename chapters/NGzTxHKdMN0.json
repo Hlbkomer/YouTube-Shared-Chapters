@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "videoId": "NGzTxHKdMN0",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Nationwide Glitches, Outages, and Canada Getting Hacked"
+    },
+    {
+      "startSeconds": 141,
+      "title": "Hoarding Cases of Water for the 90-Day Blackout"
+    },
+    {
+      "startSeconds": 167,
+      "title": "Why Is Everyone Broke and Getting Taxed on Everything"
+    },
+    {
+      "startSeconds": 294,
+      "title": "Paying Down Credit Card Debt Only for Credit Scores to Drop"
+    },
+    {
+      "startSeconds": 305,
+      "title": "Ditching Health Insurance Because Cash Prices Are Cheaper"
+    },
+    {
+      "startSeconds": 405,
+      "title": "Impending Cyber Outages While the Bills Keep Coming"
+    },
+    {
+      "startSeconds": 468,
+      "title": "Why People Stopped Trusting American Institutions"
+    },
+    {
+      "startSeconds": 525,
+      "title": "Exploiting Child Benefits and Free Housing Money"
+    },
+    {
+      "startSeconds": 648,
+      "title": "The Trust Crisis Across Right and Left Wings"
+    },
+    {
+      "startSeconds": 702,
+      "title": "Government Trust Drops Below 20 Percent and Online Misinformation"
+    },
+    {
+      "startSeconds": 880,
+      "title": "Making It Illegal to Sleep in Your Car During the Housing Crisis"
+    },
+    {
+      "startSeconds": 971,
+      "title": "The 2027 In-Car AI Surveillance and Driver Monitoring Rumor"
+    },
+    {
+      "startSeconds": 1230,
+      "title": "US Healthcare Nightmare vs Reality of Free Healthcare in Canada"
+    },
+    {
+      "startSeconds": 1472,
+      "title": "Sending Foreign Aid While Canadian Citizens Rely on Food Banks"
+    },
+    {
+      "startSeconds": 1580,
+      "title": "What a True Nationwide Grid Collapse Would Actually Look Like"
+    },
+    {
+      "startSeconds": 1872,
+      "title": "Screenshotting Bank Balances and Withdrawing Cash Before the Crash"
+    }
+  ],
+  "generatedAt": "2026-12-04T05:16:01Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true
+}
