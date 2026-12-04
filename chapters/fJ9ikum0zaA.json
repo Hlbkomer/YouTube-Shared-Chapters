@@ -1,0 +1,161 @@
+{
+  "schemaVersion": 1,
+  "videoId": "fJ9ikum0zaA",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Welcome Micah Hill-Smith and George Cameron to Discuss Index v5"
+    },
+    {
+      "startSeconds": 261,
+      "title": "Inside the Launch of Artificial Analysis Index v5"
+    },
+    {
+      "startSeconds": 332,
+      "title": "Why Cost Optimization Now Trumps Raw Intelligence"
+    },
+    {
+      "startSeconds": 491,
+      "title": "Scaling Artificial Analysis to SF and Big Tech Earnings Calls"
+    },
+    {
+      "startSeconds": 740,
+      "title": "Beyond Single-Score Leaderboards: Time and Cost Per Task"
+    },
+    {
+      "startSeconds": 797,
+      "title": "Evaluating AI 3D Benchmarks and Spatial Intelligence"
+    },
+    {
+      "startSeconds": 924,
+      "title": "Personality Bench: Probing 40+ Non-Higher-Is-Better Traits"
+    },
+    {
+      "startSeconds": 1046,
+      "title": "Measuring Model Warmth and the Loss of Chief Vibes Officers"
+    },
+    {
+      "startSeconds": 1202,
+      "title": "Slop Detection, Sycophancy, and Proof-of-Human Writing"
+    },
+    {
+      "startSeconds": 1510,
+      "title": "Moving to 60% Private Test Sets to Stop Model Overfitting"
+    },
+    {
+      "startSeconds": 1805,
+      "title": "The Spectrum of Benchmark Hacking from SWE-bench to RL Tasks"
+    },
+    {
+      "startSeconds": 2092,
+      "title": "Ambiguous Data Leaks and the Lifecycle of Private Evals"
+    },
+    {
+      "startSeconds": 2325,
+      "title": "Frontier Code 2 and the Paradox of Reasoning Effort Levels"
+    },
+    {
+      "startSeconds": 2524,
+      "title": "Reasoning Scaling Laws vs Multi-Agent Application Modes"
+    },
+    {
+      "startSeconds": 2652,
+      "title": "Building Stirrup: AA's Open-Source Unopinionated Harness"
+    },
+    {
+      "startSeconds": 2745,
+      "title": "Do Harnesses Really Matter vs Underlying Model Capability?"
+    },
+    {
+      "startSeconds": 2845,
+      "title": "Multimodal Tool Implementation and Sandbox Image Handling"
+    },
+    {
+      "startSeconds": 3018,
+      "title": "Announcing the Artificial Analysis Open Source Gateway and Router"
+    },
+    {
+      "startSeconds": 3186,
+      "title": "How AA Makes Money: Independent Benchmarking vs Data Selling"
+    },
+    {
+      "startSeconds": 3516,
+      "title": "AA Briefcase: Simulating Multi-Week Enterprise Projects and IC Decks"
+    },
+    {
+      "startSeconds": 3693,
+      "title": "Curating Realistic Knowledge Work Tasks with Subject Matter Experts"
+    },
+    {
+      "startSeconds": 3882,
+      "title": "Why AA Refuses to Sell RL Training Data to Model Labs"
+    },
+    {
+      "startSeconds": 4095,
+      "title": "Architecture of v5: Balancing Coding, Science, and Knowledge Work"
+    },
+    {
+      "startSeconds": 4246,
+      "title": "The Surge of Science Evals and Independent Quality Audits"
+    },
+    {
+      "startSeconds": 4480,
+      "title": "LLM Judges: Balancing Cheap Luna Grading with Panel Rubrics"
+    },
+    {
+      "startSeconds": 4635,
+      "title": "Retiring TauBench and Moving Critical Point to Agentic Workflows"
+    },
+    {
+      "startSeconds": 4860,
+      "title": "Saturation Timelines: How Long Will Index v5 Stay Ahead?"
+    },
+    {
+      "startSeconds": 5008,
+      "title": "Progress Index: Tracking Decades of AI via Item Response Theory"
+    },
+    {
+      "startSeconds": 5200,
+      "title": "The Open Weights Paradox: Why Open Models Lag Proprietary Frontiers"
+    },
+    {
+      "startSeconds": 5488,
+      "title": "The Insatiable Demand for Intelligence Without a Performance Ceiling"
+    },
+    {
+      "startSeconds": 5725,
+      "title": "Extreme Token Speeds: 2,000 TPS vs Ultra-Cheap Background Agents"
+    },
+    {
+      "startSeconds": 5895,
+      "title": "Decision Index: Benchmarking System 1 Fast Classification Models"
+    },
+    {
+      "startSeconds": 6048,
+      "title": "Evaluating Jev, Elefantz, and Cost vs Speed in Decision Evals"
+    },
+    {
+      "startSeconds": 6355,
+      "title": "Introducing Optima: Agentic Custom Evals for Enterprise Workloads"
+    },
+    {
+      "startSeconds": 6545,
+      "title": "Turning Production Failures into Systematic Model IP"
+    },
+    {
+      "startSeconds": 6810,
+      "title": "Building a Physical Robotics Lab: LLMs Directing Real Robot Arms"
+    },
+    {
+      "startSeconds": 7062,
+      "title": "Embodied Intelligence: Testing Agentic Robotics and Physical Limitations"
+    },
+    {
+      "startSeconds": 7298,
+      "title": "What Evals Are Still Missing: Proactiveness, Taste, and Assistant AI"
+    }
+  ],
+  "generatedAt": "2026-12-04T19:46:46Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true
+}
