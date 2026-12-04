@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "videoId": "l-ysxkzIjSs",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Petesy Carroll's Hard Target Denim Look & The Craic Intro"
+    },
+    {
+      "startSeconds": 440,
+      "title": "Israel Adesanya vs. Roman Kopylov & the Eugene Bareman Split"
+    },
+    {
+      "startSeconds": 1230,
+      "title": "Is Short-Notice Kopylov a Harder Fight Than Shara Magomedov?"
+    },
+    {
+      "startSeconds": 1452,
+      "title": "Ian Machado Garry vs. Yaroslav Amosov: Is Garry Being Punished?"
+    },
+    {
+      "startSeconds": 1770,
+      "title": "Riyadh Missile Debris & Fighter Safety in Saudi Arabia"
+    },
+    {
+      "startSeconds": 2212,
+      "title": "UFC Auctioning Off the BMF Belt Wrap to the Highest Bidder"
+    },
+    {
+      "startSeconds": 2390,
+      "title": "Ian Garry vs. Yaroslav Amosov Fight Breakdown & Predictions"
+    },
+    {
+      "startSeconds": 2676,
+      "title": "Navajo Sterling vs. Carlos Ulberg & CKB Teammate Drama"
+    },
+    {
+      "startSeconds": 3110,
+      "title": "Jiri Prochazka Teasing Middleweight & Jan Blachowicz's Response"
+    },
+    {
+      "startSeconds": 3340,
+      "title": "Why Is There Zero Buzz for Tyson Fury vs. Anthony Joshua on Netflix?"
+    },
+    {
+      "startSeconds": 3555,
+      "title": "Steve Harvey Confronting Khabib & Doomscrolling Rabbit Holes"
+    },
+    {
+      "startSeconds": 3727,
+      "title": "Shakur Stevenson Signs with Matchroom & Zuffa Boxing's Struggles"
+    },
+    {
+      "startSeconds": 3880,
+      "title": "Charles Martin Bites Vladyslav Sirenko in Wild Riyadh Boxing Bout"
+    },
+    {
+      "startSeconds": 4000,
+      "title": "Tarleton State's Wild 3-2-1 Beer Promo & Montana Grizzlies Football"
+    },
+    {
+      "startSeconds": 4344,
+      "title": "Fan Q&A: Slap Shot 50th Anniversary & Bronson Reed Fallout"
+    },
+    {
+      "startSeconds": 4600,
+      "title": "Ben's Youthful Genes & Petesy's Winter Dublin Travel Guide"
+    }
+  ],
+  "generatedAt": "2026-12-04T21:01:31Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true
+}
