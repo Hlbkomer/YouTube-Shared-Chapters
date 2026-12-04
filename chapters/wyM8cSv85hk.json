@@ -1,0 +1,141 @@
+{
+  "schemaVersion": 1,
+  "videoId": "wyM8cSv85hk",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "The Evolution from Cloud Agents to Grokbot 1.0"
+    },
+    {
+      "startSeconds": 276,
+      "title": "Welcoming Lauren Tan and Matt Palmer to Latent Space"
+    },
+    {
+      "startSeconds": 370,
+      "title": "Connecting Tools and Bringing Grokbot into Slack"
+    },
+    {
+      "startSeconds": 500,
+      "title": "The Adoption Ladder: From Search to AI Teammates"
+    },
+    {
+      "startSeconds": 618,
+      "title": "Level Four: The Factory and True Digital Coworkers"
+    },
+    {
+      "startSeconds": 695,
+      "title": "Bots Joining Meetings and Animated GIF Avatars"
+    },
+    {
+      "startSeconds": 891,
+      "title": "Internal Dog-Fooding and Why 11,000 PRs Mean Polish"
+    },
+    {
+      "startSeconds": 969,
+      "title": "In Your Own Words: Aligning Agent Intent Before Coding"
+    },
+    {
+      "startSeconds": 1130,
+      "title": "Learning Vocabulary to Communicate with Agents"
+    },
+    {
+      "startSeconds": 1193,
+      "title": "Reverse-Engineering Slack UI with Cursor Cloud Agents"
+    },
+    {
+      "startSeconds": 1300,
+      "title": "Context Window Limits and the 100-Skill Cap"
+    },
+    {
+      "startSeconds": 1381,
+      "title": "Disabling Model Invocation to Prevent Context Pollution"
+    },
+    {
+      "startSeconds": 1451,
+      "title": "How Lauren and Matt Read and Audit Skill Files"
+    },
+    {
+      "startSeconds": 1536,
+      "title": "Cross-Family LLM Judges and Automated Evals in Pstack"
+    },
+    {
+      "startSeconds": 1663,
+      "title": "Executable Code, Logs, and Skills as Agent Memory"
+    },
+    {
+      "startSeconds": 1726,
+      "title": "Avoiding Overfitting by Distilling Immutable Engineering Principles"
+    },
+    {
+      "startSeconds": 1823,
+      "title": "Harness Engineering as Temporary Bug Fixes for Models"
+    },
+    {
+      "startSeconds": 1898,
+      "title": "Multiplayer Teammates and Bots Learning Across Organizations"
+    },
+    {
+      "startSeconds": 1994,
+      "title": "Identity, Hierarchy, and Social Cues in Multi-Agent Chat"
+    },
+    {
+      "startSeconds": 2077,
+      "title": "Autonomous Bot-to-Bot Collaboration and PR Handoffs"
+    },
+    {
+      "startSeconds": 2167,
+      "title": "The iPhone Moment: Bringing Bots to Non-Engineers"
+    },
+    {
+      "startSeconds": 2271,
+      "title": "Practical Real-World Uses: From Tradbot to Local Coffee Shops"
+    },
+    {
+      "startSeconds": 2475,
+      "title": "The Bot Marketplace: Dr. Eggbot, Tinkabot, and API Wrappers"
+    },
+    {
+      "startSeconds": 2585,
+      "title": "Giving Every Bot Its Own Linux Virtual Machine"
+    },
+    {
+      "startSeconds": 2685,
+      "title": "Grokbot vs Competitors: Proactivity and Dedicated Cloud VMs"
+    },
+    {
+      "startSeconds": 2769,
+      "title": "Internal Product Debates: Bespoke UI vs Pure Agentic Actions"
+    },
+    {
+      "startSeconds": 2905,
+      "title": "Bottoms-Up Feature Flags and Killing Internal Features"
+    },
+    {
+      "startSeconds": 3015,
+      "title": "Creativity Unleashed: Scaling Video and Eliminating Tedium"
+    },
+    {
+      "startSeconds": 3183,
+      "title": "Recharging from Burnout and Keeping Empathy for Non-Tech Users"
+    },
+    {
+      "startSeconds": 3298,
+      "title": "Spotting Productivity Theater and Wasted Token Traps"
+    },
+    {
+      "startSeconds": 3458,
+      "title": "Why Scrapped Systems and Rewrites Are Still Learning"
+    },
+    {
+      "startSeconds": 3548,
+      "title": "Constantly Reinventing Grokbot to Stay Six Months Ahead"
+    },
+    {
+      "startSeconds": 3627,
+      "title": "Storytelling as Distribution and Sending Feedback via Bot"
+    }
+  ],
+  "generatedAt": "2026-12-04T05:01:51Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true
+}
