@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "videoId": "--PCQPyGJLM",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Twitch Announces Steven Gillett as New CEO"
+    },
+    {
+      "startSeconds": 78,
+      "title": "Reading the New CEO's Message to the Community"
+    },
+    {
+      "startSeconds": 169,
+      "title": "Steven Gillett's 8 Gamer Kids and BlizzCon Tradition"
+    },
+    {
+      "startSeconds": 250,
+      "title": "Twitch's Core Gaming Focus and Steven's Current Game Rotation"
+    },
+    {
+      "startSeconds": 375,
+      "title": "Reacting to Steven's 17-Year BlizzCon Photo Collage"
+    },
+    {
+      "startSeconds": 462,
+      "title": "Hasan Immediately Background Checks the New CEO"
+    },
+    {
+      "startSeconds": 565,
+      "title": "Hasan Panics Over Steven's Classic WoW Tweets"
+    },
+    {
+      "startSeconds": 639,
+      "title": "Asmongold on Hasan Saying His Twitch Run Might Be Over"
+    },
+    {
+      "startSeconds": 716,
+      "title": "Steven Gillett's Condolence Post for Charlie Kirk"
+    },
+    {
+      "startSeconds": 779,
+      "title": "Reviewing Steven's Installed PC Games List"
+    },
+    {
+      "startSeconds": 862,
+      "title": "Discovering the New Twitch CEO Chatted in Zackrawrr's Stream"
+    },
+    {
+      "startSeconds": 932,
+      "title": "VIPing the New Twitch CEO and Checking His Chat Logs"
+    },
+    {
+      "startSeconds": 1063,
+      "title": "Watching the New CEO's 2005 Vanilla WoW Molten Core Video"
+    },
+    {
+      "startSeconds": 1210,
+      "title": "Exploring Steven's Personal YouTube Channel and POE Gameplay"
+    },
+    {
+      "startSeconds": 1356,
+      "title": "How Leading a WoW Guild Made Steven a Fortune 500 Executive"
+    },
+    {
+      "startSeconds": 1516,
+      "title": "Steven's Essay on Why Gaming Was Never a Waste of Time"
+    },
+    {
+      "startSeconds": 1628,
+      "title": "Twitter Meltdown Over Twitch's New CEO"
+    },
+    {
+      "startSeconds": 1709,
+      "title": "Why Twitch Needs to Refocus on Gaming and Ban Politics"
+    },
+    {
+      "startSeconds": 1876,
+      "title": "Inconsistent TOS Enforcement and Streaming While Driving"
+    },
+    {
+      "startSeconds": 1983,
+      "title": "Hasan Realizes the New CEO Plays Alliance"
+    },
+    {
+      "startSeconds": 2087,
+      "title": "Asmongold Roasts Hasan for Not Knowing He Plays Alliance"
+    },
+    {
+      "startSeconds": 2183,
+      "title": "Twitter Freaks Dissecting Steven's Children"
+    },
+    {
+      "startSeconds": 2241,
+      "title": "Hasan's Aged Clip About Putting Asmongold in Jail"
+    }
+  ],
+  "generatedAt": "2026-12-04T01:02:25Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true
+}
