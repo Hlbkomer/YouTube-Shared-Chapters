@@ -1,0 +1,173 @@
+{
+  "schemaVersion": 1,
+  "videoId": "jv92XSW5NQE",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Debunking the Dinosaur Denial Rabbit Hole"
+    },
+    {
+      "startSeconds": 122,
+      "title": "Predicting Fossils Through Deep-Time Geology"
+    },
+    {
+      "startSeconds": 269,
+      "title": "The Cosmic Calendar of Dinosaurs and Humans"
+    },
+    {
+      "startSeconds": 369,
+      "title": "Why the Fossil Record Favors Lowland Environments"
+    },
+    {
+      "startSeconds": 490,
+      "title": "Permineralization, Ancient Blood, and Jurassic Park Limits"
+    },
+    {
+      "startSeconds": 692,
+      "title": "Petrified Teddy Bears and the Speed of Fossilization"
+    },
+    {
+      "startSeconds": 885,
+      "title": "Folk Paleontology: Dragons, Griffins, and Cyclops Myths"
+    },
+    {
+      "startSeconds": 989,
+      "title": "Richard Owen, Megalosaurus, and Crystal Palace Dinosaurs"
+    },
+    {
+      "startSeconds": 1169,
+      "title": "Hadrosaurus Discovery and New Jersey's Paleontological Cradle"
+    },
+    {
+      "startSeconds": 1291,
+      "title": "Reconstructing Posture and the Hippo Skeleton Problem"
+    },
+    {
+      "startSeconds": 1487,
+      "title": "Leonardo the Mummified Hadrosaur with Preserved Skin"
+    },
+    {
+      "startSeconds": 1676,
+      "title": "Feathered Theropods and Jurassic Park Velociraptor Inaccuracies"
+    },
+    {
+      "startSeconds": 2026,
+      "title": "Discovering Dreadnoughtus: Calculating a 65-Ton Titanosaur"
+    },
+    {
+      "startSeconds": 2260,
+      "title": "Bizarre Prehistoric Crocs: Filter Feeders and Bipedal Stalkers"
+    },
+    {
+      "startSeconds": 2420,
+      "title": "Sarcosuchus and Deinosuchus: The Giant Dinosaur Hunters"
+    },
+    {
+      "startSeconds": 2532,
+      "title": "Age of Giants: Paraceratherium and Tree Stump Conspiracies"
+    },
+    {
+      "startSeconds": 2713,
+      "title": "End-Triassic Extinction and the Rise of Dinosaurs"
+    },
+    {
+      "startSeconds": 2855,
+      "title": "The Chicxulub Impact: Thermal Radiation and Mass Extinction"
+    },
+    {
+      "startSeconds": 3090,
+      "title": "Herodotus's Winged Serpents and Fossilized Shark Teeth"
+    },
+    {
+      "startSeconds": 3368,
+      "title": "Medieval Whales and Nicholas Steno's Laws of Geology"
+    },
+    {
+      "startSeconds": 3531,
+      "title": "James Hutton at Siccar Point: Proving Deep Time"
+    },
+    {
+      "startSeconds": 3703,
+      "title": "Charles Lyell, Charles Darwin, and Nine Years of Barnacles"
+    },
+    {
+      "startSeconds": 4122,
+      "title": "Scientific Dogma and Resistance to Shifting Paradigms"
+    },
+    {
+      "startSeconds": 4254,
+      "title": "Harry Hess and the Discovery of Plate Tectonics"
+    },
+    {
+      "startSeconds": 4366,
+      "title": "Earth's Magnetic Pole Flips and Solar Radiation Hazards"
+    },
+    {
+      "startSeconds": 4932,
+      "title": "Derinkuyu Underground City and China's Longyou Caves"
+    },
+    {
+      "startSeconds": 5144,
+      "title": "Mummies in Bahariya and the Mokele-mbembe Congo Myth"
+    },
+    {
+      "startSeconds": 5318,
+      "title": "Loch Ness Skepticism and the Hunt for Extinct Giant Sloths"
+    },
+    {
+      "startSeconds": 5490,
+      "title": "The Bili Ape: Congo's Giant Ground-Nesting Chimpanzees"
+    },
+    {
+      "startSeconds": 5644,
+      "title": "Homo Floresiensis, Neanderthal DNA, and Hominin Diversity"
+    },
+    {
+      "startSeconds": 5855,
+      "title": "The Ethics of De-Extinction: Mammoths vs. Neanderthals"
+    },
+    {
+      "startSeconds": 6096,
+      "title": "Primate Psychology in Zoos and the California Condor Recovery"
+    },
+    {
+      "startSeconds": 6354,
+      "title": "Prehistoric Planet and the Dreadnoughtus Neck Bladder Debate"
+    },
+    {
+      "startSeconds": 6502,
+      "title": "How Dinosaurs Shed Heat: Honeycombed Bones and Bird Lungs"
+    },
+    {
+      "startSeconds": 6677,
+      "title": "Living Dinosaurs: The Hoatzin Bird and Predatory Chickens"
+    },
+    {
+      "startSeconds": 6938,
+      "title": "Explorers Club Dinners: Eating Scorpions with Apollo Astronauts"
+    },
+    {
+      "startSeconds": 7199,
+      "title": "The Marsh and Cope Bone Wars: Sabotage and Academic Feuds"
+    },
+    {
+      "startSeconds": 7520,
+      "title": "Museum Casts vs. Real Bones and Phylogenetic Bracketing"
+    },
+    {
+      "startSeconds": 7730,
+      "title": "Dream Fossil Hunting Sites: North Africa, Patagonia, and Antarctica"
+    },
+    {
+      "startSeconds": 7946,
+      "title": "Kenneth Lacovara's Survival Encounters: Falling Rocks, Cliffs, and Bedouins"
+    },
+    {
+      "startSeconds": 8312,
+      "title": "Asteroid Extinction Fossils from the Edelman Fossil Park"
+    }
+  ],
+  "generatedAt": "2026-12-05T15:43:07Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true
+}
