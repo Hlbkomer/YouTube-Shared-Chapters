@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "videoId": "LH8elFO0Yqo",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Orange County Strips John Wayne Name from Airport"
+    },
+    {
+      "startSeconds": 89,
+      "title": "John Wayne's 1974 Warning on Cultural Shifts"
+    },
+    {
+      "startSeconds": 161,
+      "title": "The 1971 Playboy Interview Controversy"
+    },
+    {
+      "startSeconds": 325,
+      "title": "The War on Historic American Icons"
+    },
+    {
+      "startSeconds": 458,
+      "title": "Ron Perlman Rips Into Cancel Culture"
+    },
+    {
+      "startSeconds": 581,
+      "title": "Judging Historical Figures by Modern Standards"
+    },
+    {
+      "startSeconds": 802,
+      "title": "Travelers React to Renaming the Airport"
+    },
+    {
+      "startSeconds": 1025,
+      "title": "Performative Outrage and Erasing History"
+    },
+    {
+      "startSeconds": 1058,
+      "title": "Michael Caine on John Wayne's Final Days"
+    },
+    {
+      "startSeconds": 1128,
+      "title": "Asmongold on His Dad's Reaction to Cancer"
+    },
+    {
+      "startSeconds": 1304,
+      "title": "Losing the Fearless Boomer Generation"
+    },
+    {
+      "startSeconds": 1370,
+      "title": "Staying Solid When Everything Falls Apart"
+    }
+  ],
+  "generatedAt": "2026-12-05T13:34:58Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true
+}
