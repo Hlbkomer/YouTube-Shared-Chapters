@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "videoId": "AcyDjyR-SNY",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Welcoming Yukiwaru and Ilhan Omar Lore"
+    },
+    {
+      "startSeconds": 174,
+      "title": "Cenk Uygur Gets Community Noted Over 9/11 Tweet"
+    },
+    {
+      "startSeconds": 338,
+      "title": "Nvidia Israel Expansion and Cenk's Wild AI Conspiracy"
+    },
+    {
+      "startSeconds": 557,
+      "title": "The Hasan Piker and Cenk Uygur Connection"
+    },
+    {
+      "startSeconds": 614,
+      "title": "Smarter Auto Sponsor"
+    },
+    {
+      "startSeconds": 689,
+      "title": "Hasan Piker on American Exceptionalism"
+    },
+    {
+      "startSeconds": 743,
+      "title": "Twitter and Grok Think Nux Died in an Iranian Airstrike"
+    },
+    {
+      "startSeconds": 858,
+      "title": "Taliban Laws and Middle East News Headlines"
+    },
+    {
+      "startSeconds": 1009,
+      "title": "Tragic Iran Headline Breakdown"
+    },
+    {
+      "startSeconds": 1063,
+      "title": "Viral Streamer Interrogates Guest Over Palestine"
+    },
+    {
+      "startSeconds": 1119,
+      "title": "Nux Explains His View on Palestinian Identity"
+    },
+    {
+      "startSeconds": 1200,
+      "title": "Stream Guests Getting Exposed on Camera"
+    },
+    {
+      "startSeconds": 1265,
+      "title": "Grilling Yukiwaru on Her Political Views"
+    },
+    {
+      "startSeconds": 1370,
+      "title": "Yukiwaru Outro and Locals Support Pitch"
+    }
+  ],
+  "generatedAt": "2026-12-05T21:12:28Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true
+}
