@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "videoId": "Sl4nqcapjyM",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Roman Kopylov Steps In Against Israel Adesanya on Short Notice"
+    },
+    {
+      "startSeconds": 159,
+      "title": "Main Card Slate & Adesanya's New Camp Mindset"
+    },
+    {
+      "startSeconds": 301,
+      "title": "The Last Stylebender: I Have More to Give"
+    },
+    {
+      "startSeconds": 370,
+      "title": "Roman Kopylov's Lightning Striking & Head Kick Threat"
+    },
+    {
+      "startSeconds": 532,
+      "title": "Breaking Down Adesanya vs Kopylov Matchup Dynamics"
+    },
+    {
+      "startSeconds": 736,
+      "title": "Jouban & Chiesa Octagon Demo: Adesanya vs Kopylov Keys to Victory"
+    },
+    {
+      "startSeconds": 972,
+      "title": "Co-Main Event: Ian Machado Garry vs Yaroslav Amosov"
+    },
+    {
+      "startSeconds": 1108,
+      "title": "Jouban & Chiesa Mat Demo: Garry's Wall Defense Against Grapplers"
+    },
+    {
+      "startSeconds": 1265,
+      "title": "Yaroslav Amosov's Creative Submission Chains & Breakdance Agility"
+    },
+    {
+      "startSeconds": 1440,
+      "title": "Welterweight Politics: Why Ian Garry Takes Anyone, Anywhere"
+    },
+    {
+      "startSeconds": 1636,
+      "title": "Luke Riley vs Gabriel Santos Breakdown"
+    },
+    {
+      "startSeconds": 1903,
+      "title": "Adesanya on Leaving CKB, His New Team & Silencing the Doubters"
+    },
+    {
+      "startSeconds": 2130,
+      "title": "Fight Predictions: Luke Riley vs Gabriel Santos"
+    },
+    {
+      "startSeconds": 2209,
+      "title": "Fight Predictions: Ian Machado Garry vs Yaroslav Amosov"
+    },
+    {
+      "startSeconds": 2295,
+      "title": "Fight Predictions: Israel Adesanya vs Roman Kopylov"
+    },
+    {
+      "startSeconds": 2448,
+      "title": "Remembering Beloved Striking Coach Eddie Cha"
+    }
+  ],
+  "generatedAt": "2026-12-05T00:14:25Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true
+}
