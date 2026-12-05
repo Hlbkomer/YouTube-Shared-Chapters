@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "videoId": "RXdyoj1V_mA",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Free Q4 Correction Research Report and Updates"
+    },
+    {
+      "startSeconds": 102,
+      "title": "The Whales Are Finally Starting to Wake Up"
+    },
+    {
+      "startSeconds": 168,
+      "title": "Metrics Behind the Whale Activity Dashboard"
+    },
+    {
+      "startSeconds": 297,
+      "title": "Overall Whale Activity Score Hits 0.602"
+    },
+    {
+      "startSeconds": 412,
+      "title": "Why Whale Buying vs Selling Does Not Matter"
+    },
+    {
+      "startSeconds": 486,
+      "title": "Surging Volume and Bear Market Capitulation Narratives"
+    },
+    {
+      "startSeconds": 584,
+      "title": "2022 Cycle Bottom at 0.9 Whale Activity"
+    },
+    {
+      "startSeconds": 732,
+      "title": "2018 Capitulation: Moving from 0.6 to 0.9"
+    },
+    {
+      "startSeconds": 810,
+      "title": "2015 Capitulation and Why DCA Beats Timing the Low"
+    },
+    {
+      "startSeconds": 933,
+      "title": "How Silver Predicted Bitcoin Breakdown"
+    },
+    {
+      "startSeconds": 987,
+      "title": "Tracking the Whale Watching Dashboard on ITC"
+    }
+  ],
+  "generatedAt": "2026-12-05T02:18:45Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true
+}
