@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "videoId": "BJFIUuAHshU",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Entering the Altcoin Reckoning Grand Finale"
+    },
+    {
+      "startSeconds": 124,
+      "title": "Altcoins Falling Below Their 2022 Cycle Lows"
+    },
+    {
+      "startSeconds": 258,
+      "title": "Global Liquidity Squeeze Crushing Alt-Bitcoin Pairs"
+    },
+    {
+      "startSeconds": 348,
+      "title": "Total3 and the 2020 Recession Fractal"
+    },
+    {
+      "startSeconds": 454,
+      "title": "Comparing Capitulation Market Structure to 2019-2020"
+    },
+    {
+      "startSeconds": 590,
+      "title": "Ethereum Breaks Multi-Year Logarithmic Regression Support"
+    },
+    {
+      "startSeconds": 685,
+      "title": "Coinbase Breakdown Predicts Further Ethereum Pain"
+    },
+    {
+      "startSeconds": 742,
+      "title": "Why Altcoins Are Temporarily Outperforming Bitcoin"
+    },
+    {
+      "startSeconds": 843,
+      "title": "The 2020 Playbook: Alt-BTC Pumps Right Before Liquidation"
+    },
+    {
+      "startSeconds": 1014,
+      "title": "Historical Bitcoin Dominance Pullbacks vs Current Dump"
+    },
+    {
+      "startSeconds": 1111,
+      "title": "Stablecoin Dominance Spike Distorts Bitcoin Dominance"
+    },
+    {
+      "startSeconds": 1188,
+      "title": "Why Alt Season Cannot Happen Without a Parabolic Bitcoin"
+    },
+    {
+      "startSeconds": 1269,
+      "title": "Final Capitulation Targets and Bottoming Timeline"
+    }
+  ],
+  "generatedAt": "2026-12-05T13:19:33Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true
+}
