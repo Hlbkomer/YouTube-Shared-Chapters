@@ -1,0 +1,137 @@
+{
+  "schemaVersion": 1,
+  "videoId": "GZCmYrgOZU0",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Michelle Thallers Science Talks & Comprehending Cosmic Scale"
+    },
+    {
+      "startSeconds": 272,
+      "title": "Light Pollution, The Night Sky & Why We Are Made of Stardust"
+    },
+    {
+      "startSeconds": 442,
+      "title": "Saturns Hexagonal Storm & NASAs Dragonfly Mission to Titan"
+    },
+    {
+      "startSeconds": 724,
+      "title": "Soviet Venera Landings on Venus & Detecting Exoplanets"
+    },
+    {
+      "startSeconds": 990,
+      "title": "How Spectroscopy Reveals Atmospheric Chemistry Across Space"
+    },
+    {
+      "startSeconds": 1208,
+      "title": "Einstein, Gravity & Why GPS Satellites Must Account for Time Dilation"
+    },
+    {
+      "startSeconds": 1449,
+      "title": "Does All Time Exist at Once? Einsteins Block Universe & The Mirror Clock"
+    },
+    {
+      "startSeconds": 1771,
+      "title": "The Speed of Light Paradox, Infinite Mass & Interstellar Travel"
+    },
+    {
+      "startSeconds": 1857,
+      "title": "Quantum Entanglement & Spooky Action Across the Universe"
+    },
+    {
+      "startSeconds": 2180,
+      "title": "Interstellar Travel Beyond Metal Tubes & How Advanced Civilizations Might Move"
+    },
+    {
+      "startSeconds": 2381,
+      "title": "Is AI the Natural Evolution of Humanity?"
+    },
+    {
+      "startSeconds": 2616,
+      "title": "Merging with AI, Overcoming Primate Instincts & Universal Telepathy"
+    },
+    {
+      "startSeconds": 3009,
+      "title": "Growing Up Unplugged vs. Modern Screen Anxiety"
+    },
+    {
+      "startSeconds": 3227,
+      "title": "Redefining Human Purpose in a Post-Work Star Trek World"
+    },
+    {
+      "startSeconds": 3809,
+      "title": "Photographing the Event Horizon: How Earth Became a Single Telescope"
+    },
+    {
+      "startSeconds": 4026,
+      "title": "NICER & The Physics-Breaking Densities of Neutron Stars"
+    },
+    {
+      "startSeconds": 4532,
+      "title": "Supermassive Black Holes & JWSTs Mysterious Little Red Dots"
+    },
+    {
+      "startSeconds": 5064,
+      "title": "Relativistic Black Hole Jets & The Observable Universe as a Black Hole"
+    },
+    {
+      "startSeconds": 5228,
+      "title": "The Opaque Edge: Cosmic Microwave Background & Expanding Space"
+    },
+    {
+      "startSeconds": 5424,
+      "title": "LIGO & Catching Gravitational Waves Smaller Than an Atom"
+    },
+    {
+      "startSeconds": 5764,
+      "title": "The Big Bang Misconception & What Came Before"
+    },
+    {
+      "startSeconds": 6341,
+      "title": "Pigeon Poop at Bell Labs: The Accidental Discovery of the CMB"
+    },
+    {
+      "startSeconds": 6607,
+      "title": "The Planck Epoch & The Limits of Scientific Certainty"
+    },
+    {
+      "startSeconds": 6939,
+      "title": "NASAs Time Traveler Hotline & What Makes Science Reproducible"
+    },
+    {
+      "startSeconds": 7213,
+      "title": "The Search for Extraterrestrial Life & Skepticism Around UFO Videos"
+    },
+    {
+      "startSeconds": 7488,
+      "title": "Sensory Limitations, Extreme Dreams & Psychedelics"
+    },
+    {
+      "startSeconds": 7649,
+      "title": "Endogenous DMT, Psilocybin Therapy & Larry Hagmans LSD Awakening"
+    },
+    {
+      "startSeconds": 8154,
+      "title": "How Historical Technology Shapes Brain Metaphors"
+    },
+    {
+      "startSeconds": 8357,
+      "title": "Quantum Interferometry & Multiverse Computations"
+    },
+    {
+      "startSeconds": 8645,
+      "title": "Moving Beyond Human-Centric Reality: Galileo to The Movie Her"
+    },
+    {
+      "startSeconds": 8971,
+      "title": "OSIRIS-REx: Bringing DNA Building Blocks Back From Asteroid Bennu"
+    },
+    {
+      "startSeconds": 9293,
+      "title": "NASA Teamwork, Diversity of Thought & Michelles Next Chapter"
+    }
+  ],
+  "generatedAt": "2026-12-05T18:23:02Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true
+}
