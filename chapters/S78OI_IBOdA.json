@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "videoId": "S78OI_IBOdA",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "UFC Saudi Arabia Weird Tape Delay and Aftermath"
+    },
+    {
+      "startSeconds": 33,
+      "title": "Israel Adesanya Suffers 5th Straight Loss to Roman Kopylov"
+    },
+    {
+      "startSeconds": 90,
+      "title": "Roman Kopylov Steps Up on Three Days' Notice"
+    },
+    {
+      "startSeconds": 159,
+      "title": "Father Time Catches Up to Adesanya After CKB Split"
+    },
+    {
+      "startSeconds": 285,
+      "title": "Adesanya at a Career Crossroads After Kopylov Decision"
+    },
+    {
+      "startSeconds": 434,
+      "title": "Unanswered Questions Around the Sean Strickland Pullout"
+    },
+    {
+      "startSeconds": 513,
+      "title": "Putting Respect on Ian Machado Garry"
+    },
+    {
+      "startSeconds": 600,
+      "title": "How Ian Garry Dispatched Yaroslav Amosov"
+    },
+    {
+      "startSeconds": 668,
+      "title": "Ian Garry's Post-Fight Callout of the Interim Title Matchup"
+    },
+    {
+      "startSeconds": 736,
+      "title": "Ian Garry's Status in the Welterweight Title Picture"
+    },
+    {
+      "startSeconds": 883,
+      "title": "Ian Garry Breaks Conor McGregor's Irish UFC Win Record"
+    },
+    {
+      "startSeconds": 960,
+      "title": "Usman Nurmagomedov Trolls Israel Adesanya on Social Media"
+    },
+    {
+      "startSeconds": 987,
+      "title": "UFC Saudi Arabia Undercard Recap: Luke Riley, Maycon Santos, and More"
+    },
+    {
+      "startSeconds": 1090,
+      "title": "Final Takeaways on Kopylov, Adesanya, and Looking Ahead to UFC 335"
+    }
+  ],
+  "generatedAt": "2026-12-05T22:58:48Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true
+}
