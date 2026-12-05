@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "videoId": "DF0c8NsvKVk",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "První ucelená reakce Jiřího Procházky po prohře se Stirlingem"
+    },
+    {
+      "startSeconds": 94,
+      "title": "Anglický vzkaz pro světové publikum a úskalí překladu"
+    },
+    {
+      "startSeconds": 173,
+      "title": "Díky rodině i týmu za náročný kemp v Thajsku"
+    },
+    {
+      "startSeconds": 237,
+      "title": "Přílišné svázání taktikou a potlačení vnitřního zvířete"
+    },
+    {
+      "startSeconds": 370,
+      "title": "Past, která nevyšla: Rozbor Stirlingova knockoutu"
+    },
+    {
+      "startSeconds": 450,
+      "title": "Nový trenér a změny v kempu: Přišel zápas příliš brzy?"
+    },
+    {
+      "startSeconds": 552,
+      "title": "Pojmenování chyb a odmítnutí výzvy Jana Blachowicze"
+    },
+    {
+      "startSeconds": 631,
+      "title": "Pokušení v podobě střední váhy a nesmysl v těžké divizi"
+    },
+    {
+      "startSeconds": 826,
+      "title": "Ideální soupeři na restart: Guskov, Reyes nebo Menifield"
+    },
+    {
+      "startSeconds": 958,
+      "title": "Elita střední váhy a nutnost dát hlavě delší pauzu"
+    },
+    {
+      "startSeconds": 1035,
+      "title": "Příspěvek z gymu a riziko uspěchané regenerace po tvrdém KO"
+    },
+    {
+      "startSeconds": 1104,
+      "title": "Otevření gymu Winning Fitness a nábor nových talentů"
+    },
+    {
+      "startSeconds": 1217,
+      "title": "Snaha měnit osvědčený styl a situace na špici polotěžké váhy"
+    },
+    {
+      "startSeconds": 1359,
+      "title": "Měl by Procházka šanci v těžké váze a co by s ním udělalo shazování do 84 kg"
+    },
+    {
+      "startSeconds": 1523,
+      "title": "Blachowiczův pohled na věc a shrnutí další cesty BJP"
+    }
+  ],
+  "generatedAt": "2026-12-05T07:14:27Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true
+}
