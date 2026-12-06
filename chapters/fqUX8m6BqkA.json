@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "videoId": "fqUX8m6BqkA",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Roman Kopylov sokoval a prebodoval Adesanyu"
+    },
+    {
+      "startSeconds": 401,
+      "title": "Ma Adesanya po 5. prohre v rade ukoncit MMA karieru?"
+    },
+    {
+      "startSeconds": 757,
+      "title": "Potencialni rozluckovy fight: Adesanya vs. Cesar Almeida"
+    },
+    {
+      "startSeconds": 879,
+      "title": "Ian Garry ubranil zem a v postoji znicil Amosova"
+    },
+    {
+      "startSeconds": 1136,
+      "title": "Zpozdene vysilani UFC a raketova hrozba v Saudske Arabii"
+    },
+    {
+      "startSeconds": 1251,
+      "title": "Garryho finis na spodek a dalsi kroky na spici welteru"
+    },
+    {
+      "startSeconds": 1531,
+      "title": "Vyhra Lukea Rileyho a 94kilovy Paddy Pimblett"
+    },
+    {
+      "startSeconds": 1601,
+      "title": "Konec hype trainu: Levan Chokheli pretlacil Dulatova"
+    },
+    {
+      "startSeconds": 1865,
+      "title": "Vune UFC a vanocni soutez BD Breakdown"
+    },
+    {
+      "startSeconds": 1916,
+      "title": "Robert Bryczek nestacil na zemi a hlasi 4. prohru v UFC"
+    },
+    {
+      "startSeconds": 2080,
+      "title": "Matej Money Penaz v 1. kole ukoncil Figuerou"
+    },
+    {
+      "startSeconds": 2180,
+      "title": "Matejova vyzva na Engizeka a rozhovor v Breakdownu"
+    },
+    {
+      "startSeconds": 2391,
+      "title": "Nicolaj Wagner po obratu brutalne vypnul Vespazianiho"
+    },
+    {
+      "startSeconds": 2435,
+      "title": "Kasim Aras v hlavnim zapase OKTAGON 99 vybodoval Florese"
+    },
+    {
+      "startSeconds": 2481,
+      "title": "Odveta Fleury vs. Todev 2 v Ostrave a Buchinger na OKTAGON 100"
+    },
+    {
+      "startSeconds": 2593,
+      "title": "Damsky superduel Lamacova vs. RDJova a Fleuryho nabity program"
+    },
+    {
+      "startSeconds": 2708,
+      "title": "Hledani soupere pro Penaze: Wawrzyniak nebo Khajevand?"
+    },
+    {
+      "startSeconds": 2775,
+      "title": "Zhodnoceni prenosu turnaje na Prima Plus a chybejici prvky"
+    },
+    {
+      "startSeconds": 2906,
+      "title": "Podezreni na zraneni nohy Adesanyi a zitrejsi Breakdown"
+    }
+  ],
+  "generatedAt": "2026-12-06T08:16:11Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true
+}
