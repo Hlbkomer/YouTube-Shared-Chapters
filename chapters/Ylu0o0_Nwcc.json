@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "videoId": "Ylu0o0_Nwcc",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Davo Investigates Whispering Entity and Moving Doors"
+    },
+    {
+      "startSeconds": 180,
+      "title": "Security Cam Captures Voice and Figure Entering the Mirror"
+    },
+    {
+      "startSeconds": 418,
+      "title": "The Scenic Gamer Spots White Apparition in Northern Ireland Graveyard"
+    },
+    {
+      "startSeconds": 600,
+      "title": "Croatia Trail Cam Captures Creepy Humanoid Cryptid"
+    },
+    {
+      "startSeconds": 824,
+      "title": "Walter Castrom Explores Haunted Funeral Home"
+    },
+    {
+      "startSeconds": 982,
+      "title": "Mexico City Metro Rat Appears to Transform into a Nahual"
+    },
+    {
+      "startSeconds": 1122,
+      "title": "Shadow Person Walks Across Church Pews in England"
+    },
+    {
+      "startSeconds": 1231,
+      "title": "Pilot Films Four Tic-Tac UFOs over Great Slave Lake"
+    },
+    {
+      "startSeconds": 1440,
+      "title": "Glowing Eyes Stalk Explorer Inside Abandoned Ukrainian Hotel"
+    },
+    {
+      "startSeconds": 1649,
+      "title": "Shadow Figure Appears Behind Danielle Clyde in Her Apartment"
+    }
+  ],
+  "generatedAt": "2026-12-06T05:31:21Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true
+}
