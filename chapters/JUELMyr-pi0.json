@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "videoId": "JUELMyr-pi0",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Troopers Attempt to Arrest Brandon Tolman"
+    },
+    {
+      "startSeconds": 80,
+      "title": "Parents Interfere and Try to Negotiate"
+    },
+    {
+      "startSeconds": 200,
+      "title": "Asmongold on What Police Have to Put Up With"
+    },
+    {
+      "startSeconds": 256,
+      "title": "Mother Scuffles with Troopers to Protect Brandon"
+    },
+    {
+      "startSeconds": 345,
+      "title": "Wayne Tolman Jumps into the Excavator"
+    },
+    {
+      "startSeconds": 431,
+      "title": "Cops Disarm and Handcuff Wayne Tolman"
+    },
+    {
+      "startSeconds": 526,
+      "title": "Father and Son Detained in the Police Cruiser"
+    },
+    {
+      "startSeconds": 648,
+      "title": "Troopers Cite Amy Tolman for Impeding"
+    },
+    {
+      "startSeconds": 723,
+      "title": "The Violent Burglary Incident That Sparked the Arrest"
+    },
+    {
+      "startSeconds": 768,
+      "title": "Wayne Tolman Plea Deal and Excavator Ban"
+    },
+    {
+      "startSeconds": 820,
+      "title": "Brandon Tolman Legal Delays and Facing 41 Years"
+    },
+    {
+      "startSeconds": 888,
+      "title": "Asmongold on Lenient Sentences and Heavy Equipment Attacks"
+    }
+  ],
+  "generatedAt": "2026-12-06T15:46:28Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true
+}
