@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "videoId": "Je9mPCRAvkA",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Moist Cr1TiKaL & AndyPants Gaming Drama Explodes"
+    },
+    {
+      "startSeconds": 98,
+      "title": "Charlie's False Accusation & Failed Apology Backlash"
+    },
+    {
+      "startSeconds": 197,
+      "title": "Hasan Threatens Lawsuits Over Dog Shock Collar Allegations"
+    },
+    {
+      "startSeconds": 655,
+      "title": "Asmongold Breaks Down Charlie's Defamation Risk"
+    },
+    {
+      "startSeconds": 852,
+      "title": "Asmongold Advises Charlie to Double Down and Lie"
+    },
+    {
+      "startSeconds": 1050,
+      "title": "Tubbo and Asmongold Clash Over the New Twitch CEO"
+    },
+    {
+      "startSeconds": 1306,
+      "title": "Hasan Attacks Asmon's Personal Life and Fake Laugh"
+    },
+    {
+      "startSeconds": 1611,
+      "title": "Hasan Admits He Hires a Stylist to Buy Thrifted Suits"
+    },
+    {
+      "startSeconds": 1800,
+      "title": "Hasan Gets Confronted on Being a Champagne Socialist"
+    },
+    {
+      "startSeconds": 1918,
+      "title": "AB From H3 Claims Hasan Hate Is From Bot Farms"
+    }
+  ],
+  "generatedAt": "2026-12-06T15:46:03Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true
+}
