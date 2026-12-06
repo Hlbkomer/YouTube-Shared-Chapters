@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "videoId": "VedMKhkkIcU",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Karl Bauers Recherchen zu realen Dämonen-Fällen"
+    },
+    {
+      "startSeconds": 86,
+      "title": "Familie McLaren und der Ouija-Board-Abend"
+    },
+    {
+      "startSeconds": 183,
+      "title": "Samuel meldet sich: Ich bin direkt neben euch"
+    },
+    {
+      "startSeconds": 298,
+      "title": "Das Board im Garten und die Skepsis der Eltern"
+    },
+    {
+      "startSeconds": 341,
+      "title": "Jennifers mysteriöser Telefon-Vorfall"
+    },
+    {
+      "startSeconds": 472,
+      "title": "Der Kleiderschrank schlägt Kate ins Gesicht"
+    },
+    {
+      "startSeconds": 579,
+      "title": "Lautlose Schattenwesen in der Keller-Waschküche"
+    },
+    {
+      "startSeconds": 755,
+      "title": "Unsichtbarer Übergriff nach der Dusche"
+    },
+    {
+      "startSeconds": 849,
+      "title": "Verwüstetes Wohnzimmer und die Flucht der McLarens"
+    },
+    {
+      "startSeconds": 923,
+      "title": "Ouija-Bretter als offene Pforten für Entitäten"
+    },
+    {
+      "startSeconds": 1000,
+      "title": "Hilfe durch Geistlichen Jacob und Priester"
+    },
+    {
+      "startSeconds": 1061,
+      "title": "Gebetsexorzismus und Reinigung des Spukhauses"
+    },
+    {
+      "startSeconds": 1128,
+      "title": "Entitäten versus echte Besessenheit"
+    },
+    {
+      "startSeconds": 1183,
+      "title": "Frage an die Mythen-Gemeinde"
+    }
+  ],
+  "generatedAt": "2026-12-06T18:44:12Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true
+}
