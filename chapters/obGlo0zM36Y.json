@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "videoId": "obGlo0zM36Y",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Hasan Tells Tucker Carlson About Asmongold"
+    },
+    {
+      "startSeconds": 103,
+      "title": "Hasan Flew First Class to Qatar on Someone Else's Dime"
+    },
+    {
+      "startSeconds": 260,
+      "title": "Hasan Claims He Only Makes Law Firm Partner Money"
+    },
+    {
+      "startSeconds": 293,
+      "title": "Hasan Rages Over Asmongold's Lifestyle and Hygiene"
+    },
+    {
+      "startSeconds": 388,
+      "title": "Asmongold Explains Why He Has No Time to Be Depressed"
+    },
+    {
+      "startSeconds": 480,
+      "title": "Hasan Snaps at Chatters Calling Him a Hypocrite"
+    },
+    {
+      "startSeconds": 560,
+      "title": "Hasan Calls Asmongold a Malignant Tumor"
+    },
+    {
+      "startSeconds": 625,
+      "title": "Asmongold Gets Betrayed by His Monitor Spider"
+    },
+    {
+      "startSeconds": 706,
+      "title": "Kai Cenat Reacts to Hasan's Chinese Nickname"
+    },
+    {
+      "startSeconds": 847,
+      "title": "Hasan Accuses Asmongold of Secret Private Dinners with Dan Clancy"
+    },
+    {
+      "startSeconds": 952,
+      "title": "Asmongold Clarifies What Actually Happened with Dan Clancy"
+    },
+    {
+      "startSeconds": 1095,
+      "title": "Showing Dan Clancy an AI OnlyFans Cosplayer Three Years Ago"
+    }
+  ],
+  "generatedAt": "2026-12-06T13:15:52Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true
+}
