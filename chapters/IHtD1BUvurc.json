@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "videoId": "IHtD1BUvurc",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "The Master Plan to Ding 60 on Onyxia Attunement"
+    },
+    {
+      "startSeconds": 37,
+      "title": "Porting to Stormwind With Exact XP Math"
+    },
+    {
+      "startSeconds": 132,
+      "title": "Gathering the Olympus Army at Stormwind Gates"
+    },
+    {
+      "startSeconds": 205,
+      "title": "Panicking Over a Bugged Marshal Windsor Spawn"
+    },
+    {
+      "startSeconds": 278,
+      "title": "Marshal Windsor Arrives at the City Gates"
+    },
+    {
+      "startSeconds": 385,
+      "title": "Windsor Confronts General Marcus Jonathan"
+    },
+    {
+      "startSeconds": 468,
+      "title": "The Legendary RP Walk to Stormwind Keep"
+    },
+    {
+      "startSeconds": 545,
+      "title": "Olympus Guild Hits 60,000+ Members"
+    },
+    {
+      "startSeconds": 706,
+      "title": "Halting the Mob Outside the Throne Room"
+    },
+    {
+      "startSeconds": 740,
+      "title": "Confronting Lady Katrana Prestor"
+    },
+    {
+      "startSeconds": 879,
+      "title": "Lady Prestor Unmasked and Dragonkin Deleted"
+    },
+    {
+      "startSeconds": 948,
+      "title": "Completing The Great Masquerade"
+    },
+    {
+      "startSeconds": 992,
+      "title": "Asmongold Hits Level 60: World Last Ding"
+    },
+    {
+      "startSeconds": 1077,
+      "title": "Now We Can Finally Play the Game"
+    },
+    {
+      "startSeconds": 1126,
+      "title": "Showing Off the Olympus Tabard and Raid Plans"
+    }
+  ],
+  "generatedAt": "2026-12-06T17:15:56Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true
+}
