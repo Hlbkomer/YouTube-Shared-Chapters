@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "videoId": "AKYTSVQDsPQ",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Passing a Fake $100 Bill at Family Dollar"
+    },
+    {
+      "startSeconds": 86,
+      "title": "Asmongold on the George Floyd Counterfeit Tangent"
+    },
+    {
+      "startSeconds": 196,
+      "title": "Why Counterfeiting Money Is a Terrible Idea"
+    },
+    {
+      "startSeconds": 260,
+      "title": "Asmongold's Flawless Jury Duty Philosophy"
+    },
+    {
+      "startSeconds": 318,
+      "title": "Cashier Explains the Bogus Chime Reload"
+    },
+    {
+      "startSeconds": 392,
+      "title": "Checking Melissa's Rental Car Story"
+    },
+    {
+      "startSeconds": 577,
+      "title": "Officer Interrogates the Backseat Hand-Off"
+    },
+    {
+      "startSeconds": 665,
+      "title": "Family Dollar Spawn Point and Warning Shot Tactics"
+    },
+    {
+      "startSeconds": 766,
+      "title": "Cop Works Over the Suspects Like Sherlock Holmes"
+    },
+    {
+      "startSeconds": 855,
+      "title": "Blaming Shane and His Magic Fake Money"
+    },
+    {
+      "startSeconds": 1000,
+      "title": "Friends Completely Throw Melissa Under the Bus"
+    },
+    {
+      "startSeconds": 1065,
+      "title": "Trying to Pass Off Chinese Prop Money as Real"
+    },
+    {
+      "startSeconds": 1155,
+      "title": "Family Dollar Loses $82 on the Chime Deposit"
+    },
+    {
+      "startSeconds": 1219,
+      "title": "Melissa Placed in Custody While Securing the Rental"
+    },
+    {
+      "startSeconds": 1305,
+      "title": "Wild Medical Excuses to Avoid the Patrol Car"
+    },
+    {
+      "startSeconds": 1329,
+      "title": "Asmongold Breaks Down the Investigation and Shane's Bail"
+    }
+  ],
+  "generatedAt": "2026-12-06T20:46:06Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true
+}
