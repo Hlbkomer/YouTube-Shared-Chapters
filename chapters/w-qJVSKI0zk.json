@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "videoId": "w-qJVSKI0zk",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "alphaXiv Team Introductions and Top Paper Picks"
+    },
+    {
+      "startSeconds": 141,
+      "title": "The 40,000 Paper arXiv Deluge Ahead of NeurIPS"
+    },
+    {
+      "startSeconds": 328,
+      "title": "How alphaXiv Curated the Top 100 Papers of 2026"
+    },
+    {
+      "startSeconds": 425,
+      "title": "How Academics Pivot Away from Frontier Benchmark Maxing"
+    },
+    {
+      "startSeconds": 627,
+      "title": "2027 Research Horizons: Swarms, Mind Viruses, and Novel Architectures"
+    },
+    {
+      "startSeconds": 872,
+      "title": "Recursive Language Models (RLMs) and Scaling Test-Time Compute"
+    },
+    {
+      "startSeconds": 1035,
+      "title": "Inside alphaXiv: Video Explanations and Verified Author Profiles"
+    },
+    {
+      "startSeconds": 1312,
+      "title": "Reasoning and the Limits of On-Policy Self-Distillation"
+    },
+    {
+      "startSeconds": 1870,
+      "title": "Fine-Tuning with Sampling: Bridging Supervised Learning and RL"
+    },
+    {
+      "startSeconds": 2072,
+      "title": "The Resurgence of Pre-Training and Mid-Training Gains"
+    },
+    {
+      "startSeconds": 2282,
+      "title": "Inference Neo-Clouds and LLM-Written Kernels with Hawkeye"
+    },
+    {
+      "startSeconds": 2552,
+      "title": "Diffusion-Based Drafters for Speculative Decoding: dSpark and dFlash"
+    },
+    {
+      "startSeconds": 2852,
+      "title": "Community Inference Innovations: No-RoPE and Instant Prefill"
+    },
+    {
+      "startSeconds": 2985,
+      "title": "Loop Transformers: Quantifying Reasoning Efficiency vs Expressivity"
+    },
+    {
+      "startSeconds": 3235,
+      "title": "Open Frontier Scale: DeepSeek V4.1 and Xiaomi MiMo 2.6"
+    },
+    {
+      "startSeconds": 3532,
+      "title": "Interpretability Under Scrutiny: Dead Salmon and SAE Limitations"
+    },
+    {
+      "startSeconds": 3765,
+      "title": "Stealing Reasoning Traces and Adversarial Mind Viruses"
+    },
+    {
+      "startSeconds": 3986,
+      "title": "Beyond Auto-Regression: Continuous Latents and Flow Models"
+    },
+    {
+      "startSeconds": 4193,
+      "title": "One-Shot Generative Models: Moving Diffusion to Training Time"
+    },
+    {
+      "startSeconds": 4328,
+      "title": "Physical Intelligence Pi.7 and Fast WAM for Robotics"
+    },
+    {
+      "startSeconds": 4648,
+      "title": "Testing General LLM World Understanding on Real Hardware"
+    },
+    {
+      "startSeconds": 4976,
+      "title": "alphaXiv Open Research Agent and Optimizing JPEG XL"
+    },
+    {
+      "startSeconds": 5204,
+      "title": "What Is Next for alphaXiv and NeurIPS in Sydney"
+    }
+  ],
+  "generatedAt": "2026-12-06T17:46:02Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true
+}
