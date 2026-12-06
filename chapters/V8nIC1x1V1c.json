@@ -1,0 +1,125 @@
+{
+  "schemaVersion": 1,
+  "videoId": "V8nIC1x1V1c",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Feuerzeug-Geschenk aus der Neuköllner Serial Bar"
+    },
+    {
+      "startSeconds": 141,
+      "title": "Neukölln-Roots und die Anfänge der AOB-Gang"
+    },
+    {
+      "startSeconds": 348,
+      "title": "Hermannplatz-Konfrontation mit MC Boogies Umfeld"
+    },
+    {
+      "startSeconds": 455,
+      "title": "Straßen-ABC: AOB-Clubregeln und Ticker-SIM-Karten"
+    },
+    {
+      "startSeconds": 639,
+      "title": "Loyalität und Schutz auf Neuköllns Straßen"
+    },
+    {
+      "startSeconds": 882,
+      "title": "Wie aus der Straßengang eine Rap-Crew wurde"
+    },
+    {
+      "startSeconds": 1038,
+      "title": "Perfektionismus, Rap-Skills und das Lispeln"
+    },
+    {
+      "startSeconds": 1159,
+      "title": "Said von Hoodrich wird Mentor von AOB"
+    },
+    {
+      "startSeconds": 1211,
+      "title": "Bio-deutscher Bauarbeiter-Vater und Erziehung"
+    },
+    {
+      "startSeconds": 1318,
+      "title": "Horror-Ausbildung als Düngerverkäufer in Marzahn"
+    },
+    {
+      "startSeconds": 1501,
+      "title": "Bürokollege Uwe und Chefs mit Vorurteilen"
+    },
+    {
+      "startSeconds": 1795,
+      "title": "Der abgelehnte 10-Alben-Deal mit Warner"
+    },
+    {
+      "startSeconds": 2027,
+      "title": "Trennung von Said und Streit um Social-Media-Clips"
+    },
+    {
+      "startSeconds": 2266,
+      "title": "Legendärer Besuch bei 16bars an der Bürotür"
+    },
+    {
+      "startSeconds": 2417,
+      "title": "Show-Visionen, CTO Kaso und der Brüssel-Trip"
+    },
+    {
+      "startSeconds": 2539,
+      "title": "Zweiter Frühling mit Haki: Kylie, Division und Splash-Festival"
+    },
+    {
+      "startSeconds": 2736,
+      "title": "Sonne und Beton Premiere und das Franziska Giffey Video"
+    },
+    {
+      "startSeconds": 2995,
+      "title": "Waschbär-Rettung und der Wandel zum Entertainer"
+    },
+    {
+      "startSeconds": 3124,
+      "title": "Psychosen der Viralität und Entstehung der U-Bahn-Streams"
+    },
+    {
+      "startSeconds": 3309,
+      "title": "Erste Twitch-Shows mit Boxautomat und TV-Spielen"
+    },
+    {
+      "startSeconds": 3462,
+      "title": "Diskrepanz zwischen Millionen Reels und Twitch-Zuschauern"
+    },
+    {
+      "startSeconds": 3794,
+      "title": "Sponsoren, Kaila-Deal und Marken-Kooperationen"
+    },
+    {
+      "startSeconds": 3969,
+      "title": "Jens Spahn KI-Clip und Markus Söder Double"
+    },
+    {
+      "startSeconds": 4128,
+      "title": "Sechs Jahre Streaming und Wiedererkennungswert"
+    },
+    {
+      "startSeconds": 4205,
+      "title": "Almani analysiert SSYNIC vs PA Sports"
+    },
+    {
+      "startSeconds": 4390,
+      "title": "Moderation bei Playground Boxing und Fans auf der Straße"
+    },
+    {
+      "startSeconds": 4546,
+      "title": "Der offene Deal mit Felix Lobrecht für ein Stand-up-Set"
+    },
+    {
+      "startSeconds": 4706,
+      "title": "Kasos Powerstation: Die Technik hinter den U-Bahn-Streams"
+    },
+    {
+      "startSeconds": 4792,
+      "title": "Almani Show Sendezeiten, IRL-Streams und Kanäle"
+    }
+  ],
+  "generatedAt": "2026-12-06T18:44:34Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true
+}
