@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "videoId": "Ra9R_egIXLQ",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Video Demonstrations vs Teleoperation for Robot Training"
+    },
+    {
+      "startSeconds": 90,
+      "title": "Multiply Labs: Physical AI for the Bio Factory"
+    },
+    {
+      "startSeconds": 191,
+      "title": "Why Lab Automation Fails at GMP Manufacturing"
+    },
+    {
+      "startSeconds": 418,
+      "title": "The Scaling Advantage of Fixed Manufacturing Workflows"
+    },
+    {
+      "startSeconds": 612,
+      "title": "Never Mess with Biology: Adapting Hardware to the Science"
+    },
+    {
+      "startSeconds": 771,
+      "title": "Eliminating Humans and Contamination in Cleanrooms"
+    },
+    {
+      "startSeconds": 852,
+      "title": "Why Cleanrooms Need Wheeled Humanoids Without Legs"
+    },
+    {
+      "startSeconds": 1048,
+      "title": "Dexterous Five-Fingered Hands for Rare Lab Tasks"
+    },
+    {
+      "startSeconds": 1179,
+      "title": "Imitation Learning for Long-Tail Edge Cases"
+    },
+    {
+      "startSeconds": 1238,
+      "title": "Deploying Multiply Labs Fourth-Gen Hardware"
+    },
+    {
+      "startSeconds": 1395,
+      "title": "How CAR-T Cell Therapy Is Manufactured End to End"
+    },
+    {
+      "startSeconds": 1774,
+      "title": "Solving the $500k CAR-T Cost with Massive Parallelism"
+    },
+    {
+      "startSeconds": 1939,
+      "title": "Fault Recovery and Automated Cleanroom Decontamination"
+    },
+    {
+      "startSeconds": 2300,
+      "title": "Personalized Medicine vs Giant Batch Drug Production"
+    },
+    {
+      "startSeconds": 2550,
+      "title": "Scalable Physical AI: Wearable Video Demonstrations"
+    },
+    {
+      "startSeconds": 2911,
+      "title": "Purpose-Built Clusters vs Wheeled Humanoids"
+    },
+    {
+      "startSeconds": 3071,
+      "title": "Hardware Outsourcing and European Manufacturing Chains"
+    },
+    {
+      "startSeconds": 3206,
+      "title": "Sourcing Humanoids: Almond Robotics vs Unitree"
+    },
+    {
+      "startSeconds": 3414,
+      "title": "Silicon Valley's Hardware Scaling Blind Spot"
+    },
+    {
+      "startSeconds": 3646,
+      "title": "Multiply Labs Series B and Physical AI Talent Wars"
+    },
+    {
+      "startSeconds": 3802,
+      "title": "Founding Multiply Labs and COVID-19's Impact on Pharma"
+    },
+    {
+      "startSeconds": 4096,
+      "title": "Rejecting Pharma Exclusivity to Drive Down Drug Prices"
+    },
+    {
+      "startSeconds": 4372,
+      "title": "Pharma Inertia, FDA Reality, and Adoption Timelines"
+    },
+    {
+      "startSeconds": 4716,
+      "title": "Global CAR-T Capacity and the Ferrari Comparison"
+    },
+    {
+      "startSeconds": 5018,
+      "title": "Overcoming Big Pharma Risk Aversion"
+    },
+    {
+      "startSeconds": 5283,
+      "title": "The Golden Age of Physical AI and Robotics Careers"
+    }
+  ],
+  "generatedAt": "2026-12-07T23:23:32Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true
+}
