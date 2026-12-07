@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "videoId": "5m6AweChnys",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Minisérie Lindy Bartošové o nemateřství a rekordně nízká porodnost"
+    },
+    {
+      "startSeconds": 89,
+      "title": "Nemohu mít děti vs. nechci mít děti a dopad na společnost"
+    },
+    {
+      "startSeconds": 212,
+      "title": "Důchodový argument a hejty mířené na Lindu Bartošovou"
+    },
+    {
+      "startSeconds": 374,
+      "title": "Čím bohatší společnost, tím méně dětí"
+    },
+    {
+      "startSeconds": 490,
+      "title": "Proč průběžný důchodový systém nutně narazí do zdi"
+    },
+    {
+      "startSeconds": 598,
+      "title": "Černý Petr pro mladé lidi: Celý život platit a nic nedostat"
+    },
+    {
+      "startSeconds": 754,
+      "title": "Proč důchodová reforma v demokracii neprojde"
+    },
+    {
+      "startSeconds": 891,
+      "title": "Kdo udrží stát v chodu a postará se o stárnoucí generaci?"
+    },
+    {
+      "startSeconds": 983,
+      "title": "Tomášova lekce z ekonomie: Pokles lidí v zemědělství a nástup robotů"
+    },
+    {
+      "startSeconds": 1164,
+      "title": "Past předimenzované infrastruktury pro zmenšující se populaci"
+    },
+    {
+      "startSeconds": 1210,
+      "title": "Méně aut na silnicích a levnější bydlení jako výhoda úbytku lidí?"
+    },
+    {
+      "startSeconds": 1335,
+      "title": "Přirozená populační samoregulace a neúčinnost porodného"
+    },
+    {
+      "startSeconds": 1447,
+      "title": "Řešení bezdětnosti a dědického práva v antickém Římě"
+    },
+    {
+      "startSeconds": 1551,
+      "title": "Kulturní a biologický trend, který nelze zvrátit"
+    },
+    {
+      "startSeconds": 1584,
+      "title": "Plná verze rozboru Lindy Bartošové na Standashow.cz"
+    }
+  ],
+  "generatedAt": "2026-12-07T19:09:08Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true
+}
