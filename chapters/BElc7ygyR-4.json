@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "videoId": "BElc7ygyR-4",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "DOJ Investigation into Ilhan Omar & Marriage Fraud Allegations"
+    },
+    {
+      "startSeconds": 244,
+      "title": "Spain's Turning Point & Irene Montero Crushed in Elections"
+    },
+    {
+      "startSeconds": 338,
+      "title": "ElXokas Laughs at Irene Montero Over Stream Viewers vs Votes"
+    },
+    {
+      "startSeconds": 406,
+      "title": "Vox Surge & Spanish Women Shifting to the Right"
+    },
+    {
+      "startSeconds": 607,
+      "title": "Social Media Legal Compensation & Support Notice"
+    },
+    {
+      "startSeconds": 657,
+      "title": "Taliban Stripping Afghan Women of Their Names"
+    },
+    {
+      "startSeconds": 744,
+      "title": "Western Leftists Defending Taliban Culture & Radical Hypocrisy"
+    },
+    {
+      "startSeconds": 852,
+      "title": "The Reality of De-Imperialization in Afghanistan"
+    },
+    {
+      "startSeconds": 969,
+      "title": "TikToker Fantasizes About a Feminist Women's Liberation Army"
+    },
+    {
+      "startSeconds": 1124,
+      "title": "Demonetization Update & Uncensored Content on Locals"
+    }
+  ],
+  "generatedAt": "2026-12-07T15:16:31Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true
+}
