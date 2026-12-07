@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "videoId": "YdmK2Se5BW0",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Venis schwache Reaktion auf KuchenTV"
+    },
+    {
+      "startSeconds": 215,
+      "title": "Smilodox Black Friday Deal"
+    },
+    {
+      "startSeconds": 246,
+      "title": "Jay Riddle gewinnt vor Gericht gegen Reved"
+    },
+    {
+      "startSeconds": 452,
+      "title": "Reveds falsche Versicherung & Mowkys verräterische Sprachnotiz"
+    },
+    {
+      "startSeconds": 615,
+      "title": "LanglebePapas Interview mit Anwalt Nazari"
+    },
+    {
+      "startSeconds": 691,
+      "title": "Schrieb der Kameramann die Chats mit der 14-Jährigen?"
+    },
+    {
+      "startSeconds": 973,
+      "title": "Wurde Mii Mii am Amtsgericht verurteilt?"
+    }
+  ],
+  "generatedAt": "2026-12-07T17:04:52Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true
+}
