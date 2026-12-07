@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "videoId": "wts_fE_rfDU",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "How Dynamic DCA Scales Buys by Risk Levels"
+    },
+    {
+      "startSeconds": 184,
+      "title": "Creating the Gray Neutral Zone Between Accumulation and Taking Profit"
+    },
+    {
+      "startSeconds": 262,
+      "title": "Executing the Exit Plan During the 2021 Bull Run"
+    },
+    {
+      "startSeconds": 375,
+      "title": "Ignoring Daily News Headlines to Focus on Objective Risk Bands"
+    },
+    {
+      "startSeconds": 432,
+      "title": "Comparing Market Tops to Fed Monetary Policy and Rate Cuts"
+    },
+    {
+      "startSeconds": 568,
+      "title": "Navigating the 0.3 Risk Level and Midterm Year Drawdowns"
+    },
+    {
+      "startSeconds": 669,
+      "title": "Why Premature Bottom Calling Always Fails"
+    },
+    {
+      "startSeconds": 722,
+      "title": "Structuring Buy Thresholds Across Bear Market Ranges"
+    },
+    {
+      "startSeconds": 790,
+      "title": "2018 Grinding Capitulation vs. March 2020 Flash Crash"
+    },
+    {
+      "startSeconds": 925,
+      "title": "Removing Emotion From the Market and Final Thoughts"
+    }
+  ],
+  "generatedAt": "2026-12-07T12:01:24Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true
+}
