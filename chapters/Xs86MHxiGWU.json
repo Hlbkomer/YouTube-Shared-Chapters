@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "videoId": "Xs86MHxiGWU",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Trump Rejects Iran Deal as Naval Blockade Succeeds"
+    },
+    {
+      "startSeconds": 147,
+      "title": "Iran Threatens US AI Data Centers and Capital Markets"
+    },
+    {
+      "startSeconds": 327,
+      "title": "Hasan Piker Chat Celebrates Iranian Threats"
+    },
+    {
+      "startSeconds": 426,
+      "title": "Ana Kasparian Flips on Hamas Responsibility"
+    },
+    {
+      "startSeconds": 522,
+      "title": "Nvidia Sends 200,000 GPUs to Israel After US Rejections"
+    },
+    {
+      "startSeconds": 633,
+      "title": "Taybeh Church Vandalism and Israeli Government Response"
+    },
+    {
+      "startSeconds": 711,
+      "title": "Media and Cenk Uygur Double Standards on Church Attacks"
+    },
+    {
+      "startSeconds": 846,
+      "title": "Social Media Harm Lawsuits Against Meta and YouTube"
+    },
+    {
+      "startSeconds": 928,
+      "title": "Ignored Church Attacks in Canada and the Middle East"
+    },
+    {
+      "startSeconds": 1070,
+      "title": "Analyzing the Gibberish Hebrew Graffiti on the Church"
+    },
+    {
+      "startSeconds": 1207,
+      "title": "New Gaza Mall Opening vs Famine Narratives"
+    },
+    {
+      "startSeconds": 1396,
+      "title": "Why You Should Join the Locals Deep Dives"
+    }
+  ],
+  "generatedAt": "2026-12-07T21:23:57Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true
+}
