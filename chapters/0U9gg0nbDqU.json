@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "videoId": "0U9gg0nbDqU",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Tyson Fury vs Anthony Joshua Cardiff Fight Week Arrives"
+    },
+    {
+      "startSeconds": 100,
+      "title": "Forecasting Massive Netflix UK Viewership Numbers"
+    },
+    {
+      "startSeconds": 229,
+      "title": "Late Ring Walk Timing & The Punch Machine Contract Clause"
+    },
+    {
+      "startSeconds": 450,
+      "title": "Turki Alalshikh's Role & Riyadh Season's Evolving Boxing Strategy"
+    },
+    {
+      "startSeconds": 625,
+      "title": "Defending Saudi Arabia's Sports Investments Beyond Sports Washing"
+    },
+    {
+      "startSeconds": 755,
+      "title": "Calling Out TKO & UFC's Netflix Broadcast Production Breach"
+    },
+    {
+      "startSeconds": 888,
+      "title": "Relishing a Press Conference Debate With Dana White"
+    },
+    {
+      "startSeconds": 1111,
+      "title": "Declaring Victory Over Zuffa Boxing's Catastrophic Implosion"
+    },
+    {
+      "startSeconds": 1286,
+      "title": "Why Zuffa's Title Belts & Paramount Broadcasts Failed"
+    },
+    {
+      "startSeconds": 1535,
+      "title": "Closing In on Signing Shakur Stevenson to Matchroom"
+    },
+    {
+      "startSeconds": 1925,
+      "title": "Anthony Joshua Retirement Talk & Spiritual Training Camp"
+    },
+    {
+      "startSeconds": 2105,
+      "title": "Reflecting on Tyson Fury & Staging the Superfight in the UK"
+    },
+    {
+      "startSeconds": 2345,
+      "title": "Critiquing the Netflix Undercard & Backing Cordina vs Lara"
+    },
+    {
+      "startSeconds": 2815,
+      "title": "Tiptoeing Closer to Naoya Inoue vs Jesse Bam Rodriguez"
+    },
+    {
+      "startSeconds": 3020,
+      "title": "Jack Catterall's Title Status Amid Ryan Garcia vs Teofimo Lopez"
+    },
+    {
+      "startSeconds": 3135,
+      "title": "Conor Walker's Emotional Win & Pitching a Molineux Stadium Fight"
+    },
+    {
+      "startSeconds": 3288,
+      "title": "How Rival Promoters Finally United on DAZN"
+    },
+    {
+      "startSeconds": 3398,
+      "title": "Tom Aspinall Medical Testing Update"
+    },
+    {
+      "startSeconds": 3435,
+      "title": "Ian Machado Garry's Resilience & UFC Commercial Star Power"
+    }
+  ],
+  "generatedAt": "2026-12-07T23:58:26Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true
+}
