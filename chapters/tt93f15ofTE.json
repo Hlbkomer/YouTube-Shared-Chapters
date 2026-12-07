@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "videoId": "tt93f15ofTE",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "A Wild Prophet Preaching in the Desert"
+    },
+    {
+      "startSeconds": 144,
+      "title": "Judea Under Roman Rule and John's Emergence"
+    },
+    {
+      "startSeconds": 248,
+      "title": "Ritual Immersion and Renewal in the Jordan River"
+    },
+    {
+      "startSeconds": 323,
+      "title": "Jesus of Nazareth Arrives at the Jordan"
+    },
+    {
+      "startSeconds": 413,
+      "title": "The Deep Bond Between Prophet and Disciple"
+    },
+    {
+      "startSeconds": 532,
+      "title": "Expecting an Apocalyptic Messiah of Fire"
+    },
+    {
+      "startSeconds": 647,
+      "title": "The Baptism of Jesus and God's Booming Voice"
+    },
+    {
+      "startSeconds": 852,
+      "title": "Forty Days of Fasting in the Judean Desert"
+    },
+    {
+      "startSeconds": 941,
+      "title": "Satan's Three Temptations in the Wilderness"
+    },
+    {
+      "startSeconds": 1079,
+      "title": "John Takes His Warning to Herod Antipas in Tiberias"
+    },
+    {
+      "startSeconds": 1209,
+      "title": "Condemning Herod Antipas' Marriage to Herodias"
+    },
+    {
+      "startSeconds": 1337,
+      "title": "Cast into the Cliff Fortress Dungeons of Machaerus"
+    },
+    {
+      "startSeconds": 1469,
+      "title": "Andrew Brings Word of Jesus to the Dungeon"
+    },
+    {
+      "startSeconds": 1528,
+      "title": "Jesus Preaches Love in Galilee and Calls Simon Peter"
+    },
+    {
+      "startSeconds": 1638,
+      "title": "Are You the One Who Is to Come?"
+    },
+    {
+      "startSeconds": 1686,
+      "title": "Herod Antipas Meets John in the Cells"
+    },
+    {
+      "startSeconds": 1852,
+      "title": "Reports of Exorcisms and Healings in Capernaum"
+    },
+    {
+      "startSeconds": 1959,
+      "title": "He Must Become Greater and I Must Become Less"
+    },
+    {
+      "startSeconds": 2018,
+      "title": "Herodias Plots at the Machaerus Royal Banquet"
+    },
+    {
+      "startSeconds": 2152,
+      "title": "Salome's Seductive Dance for the Tetrarch"
+    },
+    {
+      "startSeconds": 2195,
+      "title": "The Demand for John the Baptist's Head on a Platter"
+    },
+    {
+      "startSeconds": 2252,
+      "title": "The Execution of John the Baptist"
+    },
+    {
+      "startSeconds": 2391,
+      "title": "Jesus Mourns John and Teaches the Lord's Prayer"
+    },
+    {
+      "startSeconds": 2487,
+      "title": "The Enduring Legacy of John the Baptist"
+    }
+  ],
+  "generatedAt": "2026-12-07T23:06:17Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true
+}
