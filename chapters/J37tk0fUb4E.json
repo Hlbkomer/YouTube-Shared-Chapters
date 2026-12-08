@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "videoId": "J37tk0fUb4E",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Ringo Čech chtěl orál za obraz: Kauza novinářky z Reflexu"
+    },
+    {
+      "startSeconds": 91,
+      "title": "Libertariánský obchod, nebo nechutné obtěžování?"
+    },
+    {
+      "startSeconds": 232,
+      "title": "Nenatrhnu ti koutky: Kde končí lichotka a začíná prasárna"
+    },
+    {
+      "startSeconds": 348,
+      "title": "Bizarní historka z rádia: Plivání do piva a orál pro revizora"
+    },
+    {
+      "startSeconds": 473,
+      "title": "Zemanova stará škola: Omlouvá Ringa Čecha jeho věk 83 let?"
+    },
+    {
+      "startSeconds": 589,
+      "title": "Zneužití moci: Co když takový návrh dá nadřízený nebo terapeut"
+    },
+    {
+      "startSeconds": 712,
+      "title": "Proč ženy ze slušnosti zamrznou a jak je naučit poslat chlapa do háje"
+    },
+    {
+      "startSeconds": 884,
+      "title": "Nácvik asertivity: Proč je nutné umět se bránit i bez victim shamingu"
+    },
+    {
+      "startSeconds": 976,
+      "title": "Standa dostal nabídku sexu výměnou za pozvání do Standa Show"
+    }
+  ],
+  "generatedAt": "2026-12-08T16:32:26Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true
+}
