@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "videoId": "9ulxQXPz-P0",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Knocking Out Akbar Abdullaev and New Baby in Las Vegas"
+    },
+    {
+      "startSeconds": 112,
+      "title": "11-Hour Bus Ride and Missiles Shaking the Hotel in Saudi Arabia"
+    },
+    {
+      "startSeconds": 314,
+      "title": "Broadcast Tape Delay Confusion and Calling His Wife Post-Fight"
+    },
+    {
+      "startSeconds": 388,
+      "title": "Breaking Down the Coconut Head Kick Knockout"
+    },
+    {
+      "startSeconds": 504,
+      "title": "Kyrgyzstani Fan Reactions and Securing a 100K Bonus"
+    },
+    {
+      "startSeconds": 609,
+      "title": "Why He Remained Sidelined for Nearly a Year"
+    },
+    {
+      "startSeconds": 747,
+      "title": "Featherweight vs Lightweight Dilemma and UFC PI Testing"
+    },
+    {
+      "startSeconds": 854,
+      "title": "Handling Physique Memes and Stealing the Hype Train"
+    },
+    {
+      "startSeconds": 946,
+      "title": "Targeting Patricio Pitbull for a Potential Featherweight Return"
+    },
+    {
+      "startSeconds": 1023,
+      "title": "The True Story Behind Calling Out Renato Moicano"
+    },
+    {
+      "startSeconds": 1200,
+      "title": "Renato Moicano's Wild Brazilian Streaming Events"
+    },
+    {
+      "startSeconds": 1356,
+      "title": "Past Grind as a Van Washer and Fake Restaurant Chef"
+    },
+    {
+      "startSeconds": 1435,
+      "title": "Kissing a Girl and the Origin of The Legend Nickname"
+    },
+    {
+      "startSeconds": 1570,
+      "title": "Targeting Early 2026 Return Alongside The Fighting Nerds"
+    }
+  ],
+  "generatedAt": "2026-12-08T23:16:05Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true
+}
