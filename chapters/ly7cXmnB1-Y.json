@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "videoId": "ly7cXmnB1-Y",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Why 80% of Movie Ideas Never See the Light of Day"
+    },
+    {
+      "startSeconds": 56,
+      "title": "Seeing Luxo Jr. and the Déjà Vu of AI Animation"
+    },
+    {
+      "startSeconds": 152,
+      "title": "Early Pixar, CAPS, and Trying to Buy the Studio from Steve Jobs"
+    },
+    {
+      "startSeconds": 297,
+      "title": "Hollywood Heritage and Early Pushback Against CGI"
+    },
+    {
+      "startSeconds": 364,
+      "title": "Why Silicon Valley AI Companies Are Miserable Storytellers"
+    },
+    {
+      "startSeconds": 473,
+      "title": "The Crucial Difference Between Reasoning and Creativity"
+    },
+    {
+      "startSeconds": 528,
+      "title": "The Untold Story of Roy Disney Opposing Toy Story"
+    },
+    {
+      "startSeconds": 769,
+      "title": "Pitching Michael Eisner to Secretly Greenlight Toy Story"
+    },
+    {
+      "startSeconds": 834,
+      "title": "Why Legacy Studios Cannot Build the Next Pixar"
+    },
+    {
+      "startSeconds": 975,
+      "title": "Lessons from the Analog to Digital Shift: Jaws to Jurassic Park"
+    },
+    {
+      "startSeconds": 1069,
+      "title": "How AI Will Expand the Industry from 5 Movies a Year to 25"
+    },
+    {
+      "startSeconds": 1217,
+      "title": "The North-South Cultural Divide: Silicon Valley vs. Hollywood"
+    },
+    {
+      "startSeconds": 1331,
+      "title": "Consent, Compensation, and Solving Generative AI Copyright"
+    }
+  ],
+  "generatedAt": "2026-12-08T15:46:24Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true
+}
