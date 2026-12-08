@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "videoId": "HCsnvF86ZAs",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Ariel Goes Off on Ian Machado Garry Disrespect & Amosov Liver Kick Finish"
+    },
+    {
+      "startSeconds": 122,
+      "title": "The Actual BMF: Garry's Murderers' Row Resume"
+    },
+    {
+      "startSeconds": 181,
+      "title": "Calling Out the Garry Hate, Interim Title Snub & Eddie Hearn Politics"
+    },
+    {
+      "startSeconds": 311,
+      "title": "Petesy Carroll on Garry's Relatable Edge and Dana White's Killer Instinct Remark"
+    },
+    {
+      "startSeconds": 462,
+      "title": "Why Fans and Critics Get Rubbed the Wrong Way by Garry's Confidence"
+    },
+    {
+      "startSeconds": 591,
+      "title": "Taking Riyadh Risk vs. The Fugazi BMF Belt Reality"
+    },
+    {
+      "startSeconds": 735,
+      "title": "Silencing the Bellator Haters and the Benefit of Five Rounds"
+    },
+    {
+      "startSeconds": 789,
+      "title": "Matchmaking Garry's Next Fight: Shavkat Rakhmonov, Michael Morales, or Carlos Prates"
+    },
+    {
+      "startSeconds": 868,
+      "title": "The Complicated Dynamic Between Ian Garry and Carlos Prates"
+    },
+    {
+      "startSeconds": 946,
+      "title": "True or False: Has This Win Won Over the Fans and UFC Brass?"
+    },
+    {
+      "startSeconds": 990,
+      "title": "Dana White's Resentment and Getting Out of the UFC Doghouse"
+    },
+    {
+      "startSeconds": 1056,
+      "title": "Top Welterweight Skillset and the Dublin Sky Blue Shorts Promo Genius"
+    }
+  ],
+  "generatedAt": "2026-12-08T00:32:50Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true
+}
