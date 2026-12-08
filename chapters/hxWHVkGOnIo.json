@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "videoId": "hxWHVkGOnIo",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Has Bitcoin Broken the Four-Year Cycle?"
+    },
+    {
+      "startSeconds": 83,
+      "title": "Ben Cowen on Apathetic Tops, Bear Market Length & NASDAQ Correction"
+    },
+    {
+      "startSeconds": 286,
+      "title": "Alessio Rastani on Using Ethereum for Breakdown & Breakout Confirmation"
+    },
+    {
+      "startSeconds": 494,
+      "title": "James Check on On-Chain Cost Basis, Market Psychology & Capitulation Points"
+    },
+    {
+      "startSeconds": 636,
+      "title": "Ben Cowen on Realized Price, Balanced Price & the Next Bottom Window"
+    },
+    {
+      "startSeconds": 867,
+      "title": "James Check: Why Realized Price Must Be Retired & the Lost Coins Flaw"
+    },
+    {
+      "startSeconds": 1058,
+      "title": "Alessio Rastani on Wall Street Front-Running & Skepticism of Cycle Models"
+    },
+    {
+      "startSeconds": 1356,
+      "title": "Ben Cowen on Normalizing Risk Metrics & Sub-0.2 Accumulation Zones"
+    },
+    {
+      "startSeconds": 1548,
+      "title": "James Check on Identifying Bull Market Tops with Revived Supply"
+    },
+    {
+      "startSeconds": 1726,
+      "title": "Alessio Rastani on 200-Day MA Deviation & the Dow Theory Sell Signal"
+    },
+    {
+      "startSeconds": 1899,
+      "title": "Ben Cowen's Closing Verdict on Trading the Four-Year Cycle"
+    }
+  ],
+  "generatedAt": "2026-12-08T19:01:42Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true
+}
