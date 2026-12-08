@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "videoId": "ok3DxAVJ8D0",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Nayib Bukele Drops Truth Nukes on Crime and the Economy"
+    },
+    {
+      "startSeconds": 324,
+      "title": "Pramila Jayapal Cries Over Slashed Aid to South Sudan"
+    },
+    {
+      "startSeconds": 519,
+      "title": "Tucker Carlson and HasanAbi Speaking at the Doha Forum"
+    },
+    {
+      "startSeconds": 644,
+      "title": "Cutting Insurance Costs with Smarter Auto"
+    },
+    {
+      "startSeconds": 729,
+      "title": "Customer Tries to Cancel Black Seed Bagels Over Bacon Gloves"
+    },
+    {
+      "startSeconds": 928,
+      "title": "Georgia Funnels State Budget Specifically to Black Farmers"
+    },
+    {
+      "startSeconds": 994,
+      "title": "Symone Sanders Claims Georgia Still Has a Racism Problem"
+    },
+    {
+      "startSeconds": 1084,
+      "title": "Surviving Demonetization on Locals"
+    }
+  ],
+  "generatedAt": "2026-12-08T21:15:58Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true
+}
