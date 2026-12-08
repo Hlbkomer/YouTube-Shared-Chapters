@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "videoId": "j2S98t_uyDM",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "The Gaming Singularity and Record Steam Uploads"
+    },
+    {
+      "startSeconds": 62,
+      "title": "AI Indie Hits and Unapologetic Tech Optimism"
+    },
+    {
+      "startSeconds": 138,
+      "title": "The Myth That Solo Devs Took Jobs From Artists"
+    },
+    {
+      "startSeconds": 183,
+      "title": "Steam Security Concerns and Malware Precedents"
+    },
+    {
+      "startSeconds": 238,
+      "title": "Tim Sweeney Embracing AI in Fortnite"
+    },
+    {
+      "startSeconds": 284,
+      "title": "Luddites Always Lose to Technological Progress"
+    },
+    {
+      "startSeconds": 338,
+      "title": "Bad Actors vs Technology"
+    },
+    {
+      "startSeconds": 404,
+      "title": "Vibe Coding WoW Addons with Claude"
+    },
+    {
+      "startSeconds": 428,
+      "title": "Artists Losing Social Status and The Learn to Code Irony"
+    },
+    {
+      "startSeconds": 531,
+      "title": "Self-Reliance and Breaking Gatekept Power Structures"
+    },
+    {
+      "startSeconds": 608,
+      "title": "The Terrifying and Exciting Speed of Innovation"
+    },
+    {
+      "startSeconds": 665,
+      "title": "Superman 64 Was Made by Humans: Bugs Are Not Just AI"
+    },
+    {
+      "startSeconds": 752,
+      "title": "Bleeding-Edge Tech Always Has Teething Issues"
+    },
+    {
+      "startSeconds": 797,
+      "title": "The Fallacy of Expecting Indie Devs to Hire Teams"
+    },
+    {
+      "startSeconds": 855,
+      "title": "The Double Standard Between AI Art and AI Coding"
+    },
+    {
+      "startSeconds": 944,
+      "title": "The 800-Channel Cable Paradox of Video Games"
+    },
+    {
+      "startSeconds": 1032,
+      "title": "This Is the Worst AI Will Ever Be"
+    }
+  ],
+  "generatedAt": "2026-12-08T01:24:24Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true
+}
