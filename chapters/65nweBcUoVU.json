@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "videoId": "65nweBcUoVU",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Spanish Voter Stuns Reporter by Defending the Vox Party"
+    },
+    {
+      "startSeconds": 96,
+      "title": "Barack Obama Claims America Is Still Defined by Racism"
+    },
+    {
+      "startSeconds": 152,
+      "title": "Justice Ketanji Brown Jackson Argues for Community Gun Bans"
+    },
+    {
+      "startSeconds": 230,
+      "title": "JD Vance Rejects Bootstraps Conservatism and Promises Affordable Homes"
+    },
+    {
+      "startSeconds": 383,
+      "title": "Testerup Sponsorship"
+    },
+    {
+      "startSeconds": 450,
+      "title": "Ilhan Omar Fumbles Question on Warren Buffett and Billionaires"
+    },
+    {
+      "startSeconds": 642,
+      "title": "Asmongold Exposes Macaiyla Over Secret Service and Trump Drama"
+    },
+    {
+      "startSeconds": 745,
+      "title": "Nux on Shaping Society, Christian Nationalism, and Accountability"
+    },
+    {
+      "startSeconds": 875,
+      "title": "Asmongold Dismantles Macaiyla's Victim Mentality"
+    },
+    {
+      "startSeconds": 930,
+      "title": "Supporting Uncensored Content on Locals"
+    }
+  ],
+  "generatedAt": "2026-12-08T16:31:33Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true
+}
