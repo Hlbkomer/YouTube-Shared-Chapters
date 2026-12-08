@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "videoId": "0HR_nW9V2Uk",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Úvod k hodnocení jubilejní karty OKTAGON 100"
+    },
+    {
+      "startSeconds": 45,
+      "title": "Amatérské finále Cage Game: Lamačová vs. Erdeiová"
+    },
+    {
+      "startSeconds": 134,
+      "title": "Proč Stand & Bang nepatří na jubilejní turnaj"
+    },
+    {
+      "startSeconds": 169,
+      "title": "Slabší spodek karty: Doussis vs. Biernat a Novák vs. Daoud"
+    },
+    {
+      "startSeconds": 289,
+      "title": "Střet přehnaných fanouškovských očekávání s realitou"
+    },
+    {
+      "startSeconds": 322,
+      "title": "Proč na kartě chybí Kincl vs. Humburger a borci z Výzvy"
+    },
+    {
+      "startSeconds": 494,
+      "title": "Aksu jako náhradník pro Buchingera a chybějící příběhy"
+    },
+    {
+      "startSeconds": 624,
+      "title": "Sportovní propad mezi hlavními taháky a prelims"
+    },
+    {
+      "startSeconds": 668,
+      "title": "Srovnání s KSW: KSW 124 a české titulové šance"
+    },
+    {
+      "startSeconds": 880,
+      "title": "Pohled do historie: OKTAGON 50 a nepřekonaný OKTAGON 15"
+    },
+    {
+      "startSeconds": 1040,
+      "title": "Srovnání počtu UFC veteránů na OKTAGON kartách"
+    },
+    {
+      "startSeconds": 1105,
+      "title": "Zápasníci, které jsme chtěli vidět: Bartl, Roušal či Smolková"
+    },
+    {
+      "startSeconds": 1170,
+      "title": "Nejasnosti a chaos kolem pravidel Stand & Bang zápasů"
+    },
+    {
+      "startSeconds": 1269,
+      "title": "Jubilejní turnaje UFC: UFC 100 s Lesnarem, GSP a Hendersonem"
+    },
+    {
+      "startSeconds": 1358,
+      "title": "UFC 200: Odpadlý Cormier vs. Jones a testovaný Brock Lesnar"
+    },
+    {
+      "startSeconds": 1472,
+      "title": "Povedené UFC 300 s Jiřím Procházkou a knockoutem Hollowaye"
+    },
+    {
+      "startSeconds": 1574,
+      "title": "Nenaplněný humbuk kolem hypované karty UFC"
+    },
+    {
+      "startSeconds": 1720,
+      "title": "Proč OKTAGON 100 nepůsobí jako průřez deseti lety organizace"
+    },
+    {
+      "startSeconds": 1820,
+      "title": "Velká tisková konference OKTAGON Time a další expanze"
+    },
+    {
+      "startSeconds": 1920,
+      "title": "Odklon od čistého MMA a slibů promotéra"
+    },
+    {
+      "startSeconds": 2020,
+      "title": "Kincl v Liberci a daň za expanzi do Německa"
+    },
+    {
+      "startSeconds": 2138,
+      "title": "Závěrečné bodové hodnocení karty OKTAGON 100"
+    },
+    {
+      "startSeconds": 2163,
+      "title": "Vánoční soutěže o UFC parfémy a Ego Combat poukazy"
+    }
+  ],
+  "generatedAt": "2026-12-08T14:01:49Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true
+}
