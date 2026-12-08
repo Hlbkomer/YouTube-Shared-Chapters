@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "videoId": "FD152a51BRg",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Chambered Case Revival and the Air Curtain Theory"
+    },
+    {
+      "startSeconds": 222,
+      "title": "Sponsor: ID-Cooling Frozn A410 Black V2"
+    },
+    {
+      "startSeconds": 266,
+      "title": "Chamber Architecture and Flow-Through Airflow"
+    },
+    {
+      "startSeconds": 358,
+      "title": "Phanteks EX5 vs EX6 Lineup, SKUs, and Pricing"
+    },
+    {
+      "startSeconds": 469,
+      "title": "Build Process and Tight Clearance Constraints"
+    },
+    {
+      "startSeconds": 524,
+      "title": "Liquid Cooler Compatibility and Tube Cutouts"
+    },
+    {
+      "startSeconds": 612,
+      "title": "Pogo Pin Displays and NexLinQ Hub Integration"
+    },
+    {
+      "startSeconds": 736,
+      "title": "Motherboard Form Factors and PCIe Slot Alignment"
+    },
+    {
+      "startSeconds": 821,
+      "title": "Cable Management, Drive Trays, and PSU Clearances"
+    },
+    {
+      "startSeconds": 942,
+      "title": "750W Torture Bench: 600W RTX 5090 and Overclocked 9800X3D"
+    },
+    {
+      "startSeconds": 1085,
+      "title": "CPU Thermals: Rear Fan Intake vs Exhaust"
+    },
+    {
+      "startSeconds": 1163,
+      "title": "GPU Core and VRAM Thermals"
+    },
+    {
+      "startSeconds": 1316,
+      "title": "VRM MOSFET and DDR5 Memory Thermals"
+    },
+    {
+      "startSeconds": 1405,
+      "title": "Motherboard Chipset and System Sensor Results"
+    },
+    {
+      "startSeconds": 1437,
+      "title": "Spec Sheet Traps, Build Quality, and Mesh Limits"
+    },
+    {
+      "startSeconds": 1660,
+      "title": "Exotic PC Case History and Final Verdict"
+    },
+    {
+      "startSeconds": 1758,
+      "title": "GN Store Updates and Closing Remarks"
+    }
+  ],
+  "generatedAt": "2026-12-08T13:46:05Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true
+}
