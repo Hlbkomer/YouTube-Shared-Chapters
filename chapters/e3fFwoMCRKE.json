@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "videoId": "e3fFwoMCRKE",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Taking John Yannis Fight at UFC 335 on One Week Notice"
+    },
+    {
+      "startSeconds": 105,
+      "title": "Why Short Notice Is a Blessing on a Three-Fight Losing Skid"
+    },
+    {
+      "startSeconds": 176,
+      "title": "Malcolm Wellmaker on High Confidence and Otari Tanzilovi Loss"
+    },
+    {
+      "startSeconds": 253,
+      "title": "Staying Grounded After Being Dethroned as the Knockout Artist"
+    },
+    {
+      "startSeconds": 340,
+      "title": "Tough Decision to Leave Georgia and Move to American Top Team"
+    },
+    {
+      "startSeconds": 430,
+      "title": "Getting Humbled Every Day in the ATT Training Room"
+    },
+    {
+      "startSeconds": 530,
+      "title": "Overthinking Technique vs. Getting Back to Natural Instincts"
+    },
+    {
+      "startSeconds": 610,
+      "title": "Kalshi Prediction Markets Sponsor Break"
+    },
+    {
+      "startSeconds": 680,
+      "title": "Fighting for His UFC Contract and Tired of Half-Paychecks"
+    },
+    {
+      "startSeconds": 836,
+      "title": "Flooded Mustang Disaster and Same-Day Dealership Miracle"
+    },
+    {
+      "startSeconds": 950,
+      "title": "Custom Malcolm and Son Funko Pops"
+    },
+    {
+      "startSeconds": 995,
+      "title": "Malcolm Wellmaker Joie de Vivre and UFC 335 Late Additions"
+    }
+  ],
+  "generatedAt": "2026-12-08T01:24:05Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true
+}
