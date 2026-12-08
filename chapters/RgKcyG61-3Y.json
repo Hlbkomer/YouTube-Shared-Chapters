@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "videoId": "RgKcyG61-3Y",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Will AI Agents Buy API Calls Before Shoes?"
+    },
+    {
+      "startSeconds": 110,
+      "title": "Applying to AI Engineer CODE via Model Context Protocol (MCP)"
+    },
+    {
+      "startSeconds": 143,
+      "title": "Apify's Marketplace Model: 100,000 Actors and $80M ARR"
+    },
+    {
+      "startSeconds": 241,
+      "title": "Solving the Two-Sided Marketplace Cold Start Problem"
+    },
+    {
+      "startSeconds": 328,
+      "title": "The Lucrative Long Tail of 20-Customer Web Scrapers"
+    },
+    {
+      "startSeconds": 407,
+      "title": "Expanding from Raw Web Scraping to Workflow Automation"
+    },
+    {
+      "startSeconds": 462,
+      "title": "Data as a Service (DaaS) Distribution in the Age of AI Coding"
+    },
+    {
+      "startSeconds": 508,
+      "title": "The Current State of Agentic Commerce: Fixed API Keys vs. Credit Cards"
+    },
+    {
+      "startSeconds": 563,
+      "title": "Why Early Agent Payment Protocols Have Almost Zero Volume"
+    },
+    {
+      "startSeconds": 619,
+      "title": "Turning Apify into the Primary MCP Connector for Claude and ChatGPT"
+    },
+    {
+      "startSeconds": 648,
+      "title": "Partnering with Stripe on MPP and Giving Agents Crypto Wallets"
+    },
+    {
+      "startSeconds": 733,
+      "title": "Handling Variable Compute and Event Billing in Agent Transactions"
+    },
+    {
+      "startSeconds": 789,
+      "title": "Building a Custom In-House Billing System (and the 1,000 Invoice Bug)"
+    },
+    {
+      "startSeconds": 924,
+      "title": "The OpenRouter of Tools: Why Apify Skipped LLM Routing and Sandboxes"
+    },
+    {
+      "startSeconds": 988,
+      "title": "Defensible Moats When Software Generation Costs Drop to Zero"
+    },
+    {
+      "startSeconds": 1063,
+      "title": "AI Infrastructure Vulnerabilities and Navigating Apify's Security Incident"
+    },
+    {
+      "startSeconds": 1163,
+      "title": "Incident Transparency and the Notion vs Fireworks AI Breach"
+    },
+    {
+      "startSeconds": 1216,
+      "title": "Apify's Agent Experience (AX) Roadmap and Lovable Integration"
+    },
+    {
+      "startSeconds": 1313,
+      "title": "Rethinking AI Conferences: Intimate Gatherings vs. 5,000-Person Summits"
+    },
+    {
+      "startSeconds": 1378,
+      "title": "AI Engineer Europe, Pokémon Collabs, and What Triggers Agentic Wallets"
+    }
+  ],
+  "generatedAt": "2026-12-08T16:32:05Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true
+}
