@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "videoId": "xZQyQsRZ13o",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Joshua vs Fury Fight Week Hype and Cardiff Castle Standoff"
+    },
+    {
+      "startSeconds": 191,
+      "title": "Dana White Ducks Eddie Hearn to Attend DC Bill Signing"
+    },
+    {
+      "startSeconds": 359,
+      "title": "Is Passing the Ali Revival Act Zuffa Boxing's Real Win?"
+    },
+    {
+      "startSeconds": 480,
+      "title": "Dana White's US vs UK Fight Promotion Excuse"
+    },
+    {
+      "startSeconds": 558,
+      "title": "Did Eddie Hearn Outmaneuver Dana White?"
+    },
+    {
+      "startSeconds": 665,
+      "title": "Why Dana Was Never Going to Sit on Stage with Eddie"
+    },
+    {
+      "startSeconds": 810,
+      "title": "Why Top Boxers Rejected the Zuffa Boxing League Model"
+    },
+    {
+      "startSeconds": 934,
+      "title": "The Real Boxing War: Zuffa vs DAZN"
+    },
+    {
+      "startSeconds": 1020,
+      "title": "Turki Alalshikh Derby County Rumors and Saudi Funding"
+    },
+    {
+      "startSeconds": 1223,
+      "title": "Anthony Joshua Shuts Down Retirement Talk"
+    },
+    {
+      "startSeconds": 1270,
+      "title": "Tyson Fury on Legacy and Why This Fight Is an Extra Cherry"
+    },
+    {
+      "startSeconds": 1324,
+      "title": "AJ Admits Missing Child's Birth to Stay Tunnel-Visioned"
+    },
+    {
+      "startSeconds": 1379,
+      "title": "Tyson Fury's Controversial Two Out of Ten Loss Reaction"
+    },
+    {
+      "startSeconds": 1516,
+      "title": "Anthony Joshua Drops Cardiff Freestyle Rap Bars"
+    }
+  ],
+  "generatedAt": "2026-12-08T21:46:39Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true
+}
