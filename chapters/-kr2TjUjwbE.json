@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "videoId": "-kr2TjUjwbE",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "A Freak Tornado Saves Washington DC in the War of 1812"
+    },
+    {
+      "startSeconds": 252,
+      "title": "Extraterrestrial Observation and Human Warfare"
+    },
+    {
+      "startSeconds": 331,
+      "title": "Fort Sumter and the Outbreak of the Civil War"
+    },
+    {
+      "startSeconds": 454,
+      "title": "The 7th New York Militia's Wartime UFO Encounter"
+    },
+    {
+      "startSeconds": 572,
+      "title": "Battlefield Premonitions and General McClellan's Vision"
+    },
+    {
+      "startSeconds": 737,
+      "title": "Joseph Smith's Angel Moroni and the 1832 Civil War Prophecy"
+    },
+    {
+      "startSeconds": 945,
+      "title": "George Washington's Vision of Future War at Valley Forge"
+    },
+    {
+      "startSeconds": 1035,
+      "title": "Wernher von Braun and the V-2 Rocket Program"
+    },
+    {
+      "startSeconds": 1155,
+      "title": "The Nazi Ahnenerbe Society's Search for Ancient Technology"
+    },
+    {
+      "startSeconds": 1286,
+      "title": "The 1937 Poland Crash and Alleged Nazi UFO Engineering"
+    },
+    {
+      "startSeconds": 1415,
+      "title": "The Asteroid Belt and Zecharia Sitchin's Cosmic Planetary War"
+    },
+    {
+      "startSeconds": 1585,
+      "title": "NASA Dawn Mission: Glowing Lights and a Pyramid on Ceres"
+    },
+    {
+      "startSeconds": 1715,
+      "title": "Gary McKinnon Uncovers Non-Terrestrial Officers and Space Fleets"
+    },
+    {
+      "startSeconds": 1819,
+      "title": "Paul Hellyer and Edgar Mitchell on Multiple Alien Species"
+    },
+    {
+      "startSeconds": 2000,
+      "title": "Mount Olympus as an Ancient Extraterrestrial Base"
+    },
+    {
+      "startSeconds": 2164,
+      "title": "Titanomachy: The War Between Mount Olympus and Mount Othrys"
+    }
+  ],
+  "generatedAt": "2026-12-08T17:16:05Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true
+}
