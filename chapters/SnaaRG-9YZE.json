@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "videoId": "SnaaRG-9YZE",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Congress Guts the Schumer UAP Disclosure Act"
+    },
+    {
+      "startSeconds": 117,
+      "title": "The Mount Rushmore of UFO Whistleblowers"
+    },
+    {
+      "startSeconds": 229,
+      "title": "Luis Elizondo Leaks the Declassified Navy UAP Footage"
+    },
+    {
+      "startSeconds": 284,
+      "title": "Lt. Chad Underwood Pursues the Tic Tac"
+    },
+    {
+      "startSeconds": 339,
+      "title": "Gimbal and GoFast: Physics-Defying Flight Dynamics"
+    },
+    {
+      "startSeconds": 447,
+      "title": "Chris Mellon and Leslie Kean Investigate AATIP"
+    },
+    {
+      "startSeconds": 541,
+      "title": "The 2017 New York Times Pentagon UFO Bombshell"
+    },
+    {
+      "startSeconds": 608,
+      "title": "CIA Declassifies the Existence of Area 51"
+    },
+    {
+      "startSeconds": 726,
+      "title": "Rumors of Reverse-Engineering Alien Technology"
+    },
+    {
+      "startSeconds": 831,
+      "title": "Giorgio Tsoukalos Interviews Area 51 Engineer TD Barnes"
+    },
+    {
+      "startSeconds": 962,
+      "title": "Richard Doty Exposes Project Jackknife's Portal Experiment"
+    },
+    {
+      "startSeconds": 1107,
+      "title": "Ancient Stargates: Sumerian Anunnaki and Egyptian Portals"
+    }
+  ],
+  "generatedAt": "2026-12-09T17:12:29Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true
+}
