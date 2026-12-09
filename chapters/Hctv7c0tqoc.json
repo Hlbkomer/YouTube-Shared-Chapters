@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "videoId": "Hctv7c0tqoc",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Why Software Alone Cannot Fix American Manufacturing"
+    },
+    {
+      "startSeconds": 44,
+      "title": "How Jai Malik and Connor Love First Connected"
+    },
+    {
+      "startSeconds": 215,
+      "title": "Visiting Aging Factories and the Impending Supplier Cliff"
+    },
+    {
+      "startSeconds": 434,
+      "title": "Munitions Backlogs and the Rise of Defense Systems Companies"
+    },
+    {
+      "startSeconds": 701,
+      "title": "Capacity Expansion vs Producibility Redesign"
+    },
+    {
+      "startSeconds": 886,
+      "title": "What Is Amca: Reviving Hands-On American Engineering"
+    },
+    {
+      "startSeconds": 986,
+      "title": "Subsystems and Small Components Bottlenecking Defense Platforms"
+    },
+    {
+      "startSeconds": 1073,
+      "title": "Why AI Design Models Require Physical Factory Floor Feedback"
+    },
+    {
+      "startSeconds": 1272,
+      "title": "Inside ProtoShop: Digital TDPs, Rapid Machining, and Iterative Testing"
+    },
+    {
+      "startSeconds": 1536,
+      "title": "Case Study: Slashing a 54-Week Sensor Lead Time by 95%"
+    },
+    {
+      "startSeconds": 1689,
+      "title": "Building a Trillion-Dollar Asset Class and Scaling Past Aerospace"
+    },
+    {
+      "startSeconds": 1971,
+      "title": "Acquiring 10 Factories to Solve the Defense Qualification Cold Start"
+    },
+    {
+      "startSeconds": 2118,
+      "title": "Shifting from Acquisitions to Greenfield Co-Production"
+    },
+    {
+      "startSeconds": 2257,
+      "title": "Why Amca Is an Engineering Company, Not Private Equity"
+    },
+    {
+      "startSeconds": 2463,
+      "title": "Series C Plans and the Tobyhanna Army Depot Partnership"
+    }
+  ],
+  "generatedAt": "2026-12-09T16:04:54Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true
+}
