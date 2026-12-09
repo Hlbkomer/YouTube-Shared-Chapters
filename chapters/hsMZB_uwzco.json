@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "videoId": "hsMZB_uwzco",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Piers Morgan Sets Up Dana White vs. Eddie Hearn"
+    },
+    {
+      "startSeconds": 75,
+      "title": "Eddie Hearn Ambukes Dana with the Blank Paper Bit"
+    },
+    {
+      "startSeconds": 143,
+      "title": "Dana's PR Team Tries to Dodge Hearn"
+    },
+    {
+      "startSeconds": 287,
+      "title": "MSG vs. Cardiff and Dana Reading Off His Phone"
+    },
+    {
+      "startSeconds": 408,
+      "title": "Shut the F Up, You Goofy Prick"
+    },
+    {
+      "startSeconds": 495,
+      "title": "Cardiff Venue Arguments and Dana White's ChatGPT Threat"
+    },
+    {
+      "startSeconds": 616,
+      "title": "Scoring Hearn's Verbal Jiu-Jitsu Against Dana"
+    },
+    {
+      "startSeconds": 793,
+      "title": "Eddie Torches Zuffa Boxing and Dana Storms Off"
+    },
+    {
+      "startSeconds": 970,
+      "title": "Ariel Helwani Reacts to Dana White Tapping Out"
+    },
+    {
+      "startSeconds": 1077,
+      "title": "Ariel on Dana Losing His Fastball Since 2011"
+    },
+    {
+      "startSeconds": 1182,
+      "title": "Debunking Dana's 95 Countries Talking Point"
+    },
+    {
+      "startSeconds": 1291,
+      "title": "How the Judge Us in a Year Promise Backfired"
+    },
+    {
+      "startSeconds": 1467,
+      "title": "Horrible Optics of Walking Out and Piers Morgan's Own Walkout"
+    },
+    {
+      "startSeconds": 1594,
+      "title": "Predicting UK Fan Reception and Permanent Damage"
+    },
+    {
+      "startSeconds": 1718,
+      "title": "Is Dana Checked Out or Genuinely Bothered?"
+    },
+    {
+      "startSeconds": 1826,
+      "title": "Why Dana White Will Never Bury the Hatchet with Eddie Hearn"
+    }
+  ],
+  "generatedAt": "2026-12-09T23:59:03Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true
+}
