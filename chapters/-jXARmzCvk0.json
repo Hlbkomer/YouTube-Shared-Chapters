@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "videoId": "-jXARmzCvk0",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Hodnocení zápasové karty jubilejního OKTAGON 100"
+    },
+    {
+      "startSeconds": 294,
+      "title": "Ian Garry vymazal Amosova a potvrdil příslušnost ke špičce"
+    },
+    {
+      "startSeconds": 690,
+      "title": "Pátá prohra Adesanyi v řadě a smutný pohled na padlou legendu"
+    },
+    {
+      "startSeconds": 835,
+      "title": "Tragická smrt v polské Gromdě a vyšetřování fatálního zásahu"
+    },
+    {
+      "startSeconds": 1110,
+      "title": "Nebezpečí slamů v MMA a reakce na úmrtí v Rizinu"
+    },
+    {
+      "startSeconds": 1478,
+      "title": "Khamzat Chimaev vs. Michael Venom Page v grapplingu"
+    },
+    {
+      "startSeconds": 1533,
+      "title": "Robova návštěva u Patrika Kincla a zakopání válečné sekery"
+    },
+    {
+      "startSeconds": 1717,
+      "title": "Reakce na mediální přestřelky a vlnu výzev na Roba Pukače"
+    },
+    {
+      "startSeconds": 1880,
+      "title": "Léčba zlomené očnice, tréninkový proces a plánovaný návrat"
+    },
+    {
+      "startSeconds": 2249,
+      "title": "Will Fleury v těžké váze: Škvor a ohlášená bitva s Todevem"
+    },
+    {
+      "startSeconds": 2363,
+      "title": "Titulová šance pro Veroniku Smolkovou proti Menezes v Liberci"
+    },
+    {
+      "startSeconds": 2482,
+      "title": "Vyzývatel Rajomba prověří Daniela Ligockého"
+    },
+    {
+      "startSeconds": 2591,
+      "title": "Ion Surdu odchází do FNC na duel s Ilićem a Cro Copův plat"
+    },
+    {
+      "startSeconds": 2703,
+      "title": "Konec čistého PPV: Turnaje Oktagonu míří na JOJ Plus a Primu"
+    },
+    {
+      "startSeconds": 2923,
+      "title": "Proč měla televizní éra Oktagon Výzvy větší zásah na lidi"
+    }
+  ],
+  "generatedAt": "2026-12-09T14:04:55Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true
+}
