@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "videoId": "1w9YGvf8S4Q",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Stephen Gillett Replaces Dan Clancy as Twitch CEO"
+    },
+    {
+      "startSeconds": 85,
+      "title": "HasanAbi Panics Over the New Twitch CEO"
+    },
+    {
+      "startSeconds": 161,
+      "title": "Nux on Why the Cultural Shift Is Inevitable"
+    },
+    {
+      "startSeconds": 295,
+      "title": "Testerup Sponsorship"
+    },
+    {
+      "startSeconds": 346,
+      "title": "Hasan Stalks Stephen Gillett Following Ben Shapiro and Trump"
+    },
+    {
+      "startSeconds": 445,
+      "title": "Gillett Congratulates Trump and Supports Abraham Accords"
+    },
+    {
+      "startSeconds": 543,
+      "title": "Gillett Was a Discord Chairman and Alliance WoW Guild Master"
+    },
+    {
+      "startSeconds": 622,
+      "title": "Hasan Copes Over Gillett Shifting Away from Trump"
+    },
+    {
+      "startSeconds": 733,
+      "title": "Digging Up Gillett Old Tweets and Charlie Kirk Prayer"
+    },
+    {
+      "startSeconds": 840,
+      "title": "Tubbo Clashes with Asmongold Over New Twitch CEO"
+    },
+    {
+      "startSeconds": 1000,
+      "title": "Context Behind Gillett Lebanese Christian Background"
+    },
+    {
+      "startSeconds": 1038,
+      "title": "Kaceytron Gets Banned on Twitch"
+    },
+    {
+      "startSeconds": 1076,
+      "title": "Chat Tells Hasan the New CEO Is Coming for Him"
+    },
+    {
+      "startSeconds": 1115,
+      "title": "Denims Threatens to Quit Twitch Over Charlie Kirk Post"
+    },
+    {
+      "startSeconds": 1230,
+      "title": "Mike from PA Claims Gamer Is a Fascist Dog Whistle"
+    },
+    {
+      "startSeconds": 1275,
+      "title": "Amazon Ads Insider Leaks Twitch Brand Safety Issues"
+    },
+    {
+      "startSeconds": 1375,
+      "title": "Google Search Directs Who Shocks Dogs to Hasan"
+    },
+    {
+      "startSeconds": 1418,
+      "title": "Outro and Supporting Nux on Locals"
+    }
+  ],
+  "generatedAt": "2026-12-09T18:21:32Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true
+}
