@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "videoId": "eJ3ujlVlI4w",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "ITC Conference Macro Panel Introduction"
+    },
+    {
+      "startSeconds": 67,
+      "title": "Tech Sell-Off and Risk-Off Market Environment"
+    },
+    {
+      "startSeconds": 101,
+      "title": "Mark Yusko on Leverage, Pain, and the Benner Cycle"
+    },
+    {
+      "startSeconds": 252,
+      "title": "NVIDIA Regulatory Investigation Rumors"
+    },
+    {
+      "startSeconds": 287,
+      "title": "Gareth Soloway on Changing Your Bias and Overcoming Human Emotion"
+    },
+    {
+      "startSeconds": 453,
+      "title": "Options Expiration Timing and Institutional Plays on NVIDIA"
+    },
+    {
+      "startSeconds": 547,
+      "title": "Anthropic, Dario Amodei, and Effective Altruism"
+    },
+    {
+      "startSeconds": 645,
+      "title": "Jason Pizzino on the S&P 500 Topping Pattern and the 18-Year Cycle"
+    },
+    {
+      "startSeconds": 798,
+      "title": "Bitcoin Correlation to the Nasdaq vs Margin Liquidation"
+    },
+    {
+      "startSeconds": 877,
+      "title": "Interest Rates Peaking, Deflation, and the 92-Year Depression Cycle"
+    },
+    {
+      "startSeconds": 978,
+      "title": "Market Cap Weighting and the Dictator Playbook of Currency Devaluation"
+    },
+    {
+      "startSeconds": 1150,
+      "title": "Fed QE Response and Inflation vs Deflation Risks"
+    },
+    {
+      "startSeconds": 1247,
+      "title": "Jason Pizzino on Treasury Yields and Technical Consolidation"
+    },
+    {
+      "startSeconds": 1326,
+      "title": "Holding Bitcoin Unleveled and the Amazon Drawdown Lesson"
+    },
+    {
+      "startSeconds": 1435,
+      "title": "Cash vs Hard Assets During Money Supply Expansion"
+    },
+    {
+      "startSeconds": 1514,
+      "title": "Gareth Soloway on Buying Silver and Key Gold Support Levels"
+    },
+    {
+      "startSeconds": 1591,
+      "title": "Jason Pizzino on Cash Being King and Real Estate Opportunities"
+    },
+    {
+      "startSeconds": 1681,
+      "title": "Mark Yusko on Photonics VC, Vista Energy, and Shorting Market Cap Indices"
+    },
+    {
+      "startSeconds": 1835,
+      "title": "Audience Q&A on the Kondratiev Wave and Commodity Super Cycles"
+    },
+    {
+      "startSeconds": 1955,
+      "title": "Gareth Soloway on Early Trading Losses and Risking the Whole Account"
+    },
+    {
+      "startSeconds": 2075,
+      "title": "Mark Yusko on Julian Robertson, Paul Tudor Jones, and Cutting Losers"
+    },
+    {
+      "startSeconds": 2305,
+      "title": "DCA Strategy vs Averaging Down and IBIT vs Coinbase Custody"
+    },
+    {
+      "startSeconds": 2427,
+      "title": "Gareth Soloway on Planning Support Levels and Counter-Trend Entries"
+    },
+    {
+      "startSeconds": 2539,
+      "title": "Wences Casares and Panel Conclusion"
+    }
+  ],
+  "generatedAt": "2026-12-09T11:33:06Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true
+}
