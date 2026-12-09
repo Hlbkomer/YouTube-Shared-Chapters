@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "videoId": "cbYdH6mIgOA",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Fractal Torrent 2 Overview & Performance Teaser"
+    },
+    {
+      "startSeconds": 280,
+      "title": "Sponsor: ID-Cooling Frozn A410 Black V2"
+    },
+    {
+      "startSeconds": 311,
+      "title": "The 2021 GPU Crisis & Original Torrent History"
+    },
+    {
+      "startSeconds": 491,
+      "title": "Aggressive $160 Price Point & Current Case Market"
+    },
+    {
+      "startSeconds": 544,
+      "title": "Aesthetic Overhaul: Curves, Plastic Grille, & Slats"
+    },
+    {
+      "startSeconds": 704,
+      "title": "Dedicated 200mm Front Fans vs 180mm Predecessors"
+    },
+    {
+      "startSeconds": 769,
+      "title": "Side Panels, Thumbscrews, & Cable Straps"
+    },
+    {
+      "startSeconds": 791,
+      "title": "Toolless Top Panel Issues & Front I/O Gaps"
+    },
+    {
+      "startSeconds": 835,
+      "title": "Nonsensical Perpendicular Glass Radiator Bracket"
+    },
+    {
+      "startSeconds": 935,
+      "title": "Ambience Pro RGB & Proprietary Type-C Fan Connectors"
+    },
+    {
+      "startSeconds": 995,
+      "title": "Dual Shrouds, Drive Sleds, & Cable Routing"
+    },
+    {
+      "startSeconds": 1121,
+      "title": "Thermal Testing Setup & Benchmark Methodology"
+    },
+    {
+      "startSeconds": 1251,
+      "title": "GPU Thermals: 100% Fan Speed"
+    },
+    {
+      "startSeconds": 1330,
+      "title": "GPU Clock Frequency Scaling vs Case Thermals"
+    },
+    {
+      "startSeconds": 1429,
+      "title": "Acoustic Frequency Spectrum & Noise Resonance Analysis"
+    },
+    {
+      "startSeconds": 1509,
+      "title": "CPU Thermals: 100% Fan Speed"
+    },
+    {
+      "startSeconds": 1617,
+      "title": "Noise-Normalized GPU Thermals"
+    },
+    {
+      "startSeconds": 1676,
+      "title": "Noise-Normalized CPU Thermals"
+    },
+    {
+      "startSeconds": 1711,
+      "title": "Fan Tester Benchmarks: CFM Airflow & Static Pressure"
+    },
+    {
+      "startSeconds": 1756,
+      "title": "Engineering Efficiency vs Absolute Chart Domination"
+    },
+    {
+      "startSeconds": 1935,
+      "title": "Market Alternatives: Lancool 216, HAF 2500, & BF360 Flow"
+    },
+    {
+      "startSeconds": 2050,
+      "title": "Why Fractal Struggled to Beat the Original Torrent"
+    }
+  ],
+  "generatedAt": "2026-12-09T14:22:11Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true
+}
