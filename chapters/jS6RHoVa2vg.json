@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "videoId": "jS6RHoVa2vg",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Previewing Devin Haney vs. Liam Paro at Chase Center"
+    },
+    {
+      "startSeconds": 69,
+      "title": "Why Haney signed with DAZN over competing network offers"
+    },
+    {
+      "startSeconds": 163,
+      "title": "Reaction to Shakur Stevenson leaving Zuffa Boxing for Matchroom"
+    },
+    {
+      "startSeconds": 253,
+      "title": "Weight negotiations and why the Shakur Stevenson fight collapsed"
+    },
+    {
+      "startSeconds": 359,
+      "title": "Firing back at Liam Paro over VADA testing controversy"
+    },
+    {
+      "startSeconds": 513,
+      "title": "Ryan Garcia undisputed rematch goal and dismissing his remarks"
+    },
+    {
+      "startSeconds": 568,
+      "title": "Impressed by Ryan Garcia blowing out Conor Benn"
+    },
+    {
+      "startSeconds": 610,
+      "title": "Frustrating 2026 inactivity and failed negotiations"
+    },
+    {
+      "startSeconds": 686,
+      "title": "Sparring history with Paro and chasing the IBF belt"
+    },
+    {
+      "startSeconds": 817,
+      "title": "Giving Liam Paro credit for upsetting Subriel Matías"
+    },
+    {
+      "startSeconds": 850,
+      "title": "Evaluating Zuffa Boxing, Ali Revival Act, and the promoter landscape"
+    },
+    {
+      "startSeconds": 967,
+      "title": "Picking Tyson Fury over Anthony Joshua"
+    },
+    {
+      "startSeconds": 1004,
+      "title": "Addressing the dismissed MSG altercation in New York"
+    },
+    {
+      "startSeconds": 1041,
+      "title": "Chase Center homecoming and welcoming Australian fans to the Bay"
+    },
+    {
+      "startSeconds": 1085,
+      "title": "Ariel Helwani analyzes DAZN vs. Zuffa Boxing promotional war"
+    }
+  ],
+  "generatedAt": "2026-12-09T23:25:18Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true
+}
