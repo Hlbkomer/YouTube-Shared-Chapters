@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "videoId": "ohNMfDXtmgA",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Why the Fury vs. Joshua Build-Up Was Falling Flat"
+    },
+    {
+      "startSeconds": 105,
+      "title": "Cardiff Presser Restores Faith in the Mega Fight"
+    },
+    {
+      "startSeconds": 196,
+      "title": "Max Kellerman Flips the Coin for the Ring Walk"
+    },
+    {
+      "startSeconds": 305,
+      "title": "Explicit Audio Prank Derails Max Kellerman"
+    },
+    {
+      "startSeconds": 574,
+      "title": "Fury and AJ Clash Over Knockouts and Daniel Dubois"
+    },
+    {
+      "startSeconds": 712,
+      "title": "Fury Claims Joshua Called Him to Put the Bounce on Me"
+    },
+    {
+      "startSeconds": 998,
+      "title": "Sell Out Debate: Cardiff Venue, Netflix, and Dubai Taxes"
+    },
+    {
+      "startSeconds": 1117,
+      "title": "Eddie Hearn and Tyson Fury Trade Barbs"
+    },
+    {
+      "startSeconds": 1182,
+      "title": "Tracking Dana White's Crazy 48-Hour Travel Schedule"
+    },
+    {
+      "startSeconds": 1216,
+      "title": "Intense Unmasked Face-Off in Cardiff"
+    },
+    {
+      "startSeconds": 1330,
+      "title": "Turki Alalshikh's Derby County Hint and Deleted Health Post"
+    },
+    {
+      "startSeconds": 1477,
+      "title": "Deontay Wilder vs. Martin Bakole Face-Off"
+    },
+    {
+      "startSeconds": 1510,
+      "title": "Da'Mazion Vanhouter vs. Michael Essomba Preview"
+    },
+    {
+      "startSeconds": 1544,
+      "title": "Joe Cordina vs. Mauricio Lara Face-Off"
+    }
+  ],
+  "generatedAt": "2026-12-09T23:08:11Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true
+}
