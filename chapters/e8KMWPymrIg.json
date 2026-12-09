@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "videoId": "e8KMWPymrIg",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Lake Michigan Triangle: The Disappearance of Le Griffon"
+    },
+    {
+      "startSeconds": 123,
+      "title": "The Double Ghost Ship Mystery of the Rosa Belle"
+    },
+    {
+      "startSeconds": 223,
+      "title": "America's Underwater Stonehenge in Lake Michigan"
+    },
+    {
+      "startSeconds": 300,
+      "title": "The Vanishing of Northwest Orient Flight 2501"
+    },
+    {
+      "startSeconds": 388,
+      "title": "The Bizarre 15-Month Disappearance of Steven Kubacki"
+    },
+    {
+      "startSeconds": 481,
+      "title": "The Zone of Silence and the Mysterious Nordic Strangers"
+    },
+    {
+      "startSeconds": 718,
+      "title": "The Montauk Monster and Plum Island Secrets"
+    },
+    {
+      "startSeconds": 973,
+      "title": "Dolphin Pod Shields Surfer Todd Endris from a Great White Shark"
+    },
+    {
+      "startSeconds": 1211,
+      "title": "Bing the Commando Dog: Allied D-Day Paratrooper Hero"
+    },
+    {
+      "startSeconds": 1458,
+      "title": "Lake Peigneur Salt Mine Collapse and the Giant Whirlpool"
+    },
+    {
+      "startSeconds": 1714,
+      "title": "How a Metric Conversion Error Destroyed NASA's Mars Climate Orbiter"
+    },
+    {
+      "startSeconds": 1944,
+      "title": "Jaime Maussan Unveils Alien Corpses to Mexican Congress"
+    },
+    {
+      "startSeconds": 2092,
+      "title": "The 1976 Allagash Alien Abductions in Maine"
+    },
+    {
+      "startSeconds": 2352,
+      "title": "Panspermia: Did Cephalopods Originate from Outer Space?"
+    },
+    {
+      "startSeconds": 2468,
+      "title": "Nahanni National Park: The Valley of the Headless Men"
+    },
+    {
+      "startSeconds": 2833,
+      "title": "The New Jersey Triangle at Round Valley Reservoir"
+    },
+    {
+      "startSeconds": 3108,
+      "title": "President John Quincy Adams and the Hollow Earth Expedition"
+    },
+    {
+      "startSeconds": 3299,
+      "title": "Operation Stargate: The Military's Psychic Remote Viewing Unit"
+    },
+    {
+      "startSeconds": 3512,
+      "title": "When Parents Legally Mailed Their Children Through the Postal Service"
+    },
+    {
+      "startSeconds": 3611,
+      "title": "George C. Parker and the Brooklyn Bridge Scam"
+    },
+    {
+      "startSeconds": 3754,
+      "title": "Victor Lustig Sells the Eiffel Tower for Scrap Metal"
+    },
+    {
+      "startSeconds": 3975,
+      "title": "Cassie Chadwick Poses as Andrew Carnegie's Secret Daughter"
+    }
+  ],
+  "generatedAt": "2026-12-09T21:10:18Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true
+}
