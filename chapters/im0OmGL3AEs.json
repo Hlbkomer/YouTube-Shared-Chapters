@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "videoId": "im0OmGL3AEs",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Jimmy Wong on African-American Heritage vs. Immigrant Lineage"
+    },
+    {
+      "startSeconds": 190,
+      "title": "Jimmy Wong Addresses Black-on-Asian Violence"
+    },
+    {
+      "startSeconds": 283,
+      "title": "Asmongold on Addressing Racism and Crime Demographics"
+    },
+    {
+      "startSeconds": 440,
+      "title": "Foundational Black Americans, Family Structures, and Lineage"
+    },
+    {
+      "startSeconds": 694,
+      "title": "Jimmy on Political Blame vs. Fixing the Crime Issue"
+    },
+    {
+      "startSeconds": 798,
+      "title": "Anti-Asian Crime Statistics and Stop Asian Hate"
+    },
+    {
+      "startSeconds": 908,
+      "title": "Jimmy Wong Calls for Role Models and Accountability"
+    },
+    {
+      "startSeconds": 965,
+      "title": "Asmongold's Initial Twitter Response to Jimmy"
+    },
+    {
+      "startSeconds": 1010,
+      "title": "The Command Zone Fires Jimmy Wong Over Statement"
+    },
+    {
+      "startSeconds": 1055,
+      "title": "Asmongold and the Community Blast The Command Zone"
+    },
+    {
+      "startSeconds": 1162,
+      "title": "The Command Zone Bleeds 30K Subscribers from Backlash"
+    },
+    {
+      "startSeconds": 1230,
+      "title": "Why Firing Jimmy for Calling Out Crime Is Cowardly"
+    },
+    {
+      "startSeconds": 1370,
+      "title": "Throwing a Co-Founder to the Wolves"
+    }
+  ],
+  "generatedAt": "2026-12-09T13:30:43Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true
+}
