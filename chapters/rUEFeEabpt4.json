@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "videoId": "rUEFeEabpt4",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Poslední číslované UFC roku a Herohero speciál"
+    },
+    {
+      "startSeconds": 55,
+      "title": "Charles Oliveira vs. Diego Lopes o BMF titul"
+    },
+    {
+      "startSeconds": 324,
+      "title": "Šance a tipy: Oliveira vs. Lopes v lehké váze"
+    },
+    {
+      "startSeconds": 581,
+      "title": "Sergej Pavlovič vs. Alex Pereira na pět kol"
+    },
+    {
+      "startSeconds": 765,
+      "title": "Taktika a odolnost Alexe Pereiry v těžké váze"
+    },
+    {
+      "startSeconds": 1035,
+      "title": "Kurzové tipy: Kdo ovládne duel Pavlovič vs. Pereira?"
+    },
+    {
+      "startSeconds": 1145,
+      "title": "Obávaný prospekt Damian Piñás vs. Everett"
+    },
+    {
+      "startSeconds": 1343,
+      "title": "Další taháky karty: Padilla vs. Hooper a Justin Tafa"
+    },
+    {
+      "startSeconds": 1410,
+      "title": "Brandon Moreno vs. Charles Johnson a skládání tiketu"
+    },
+    {
+      "startSeconds": 1517,
+      "title": "Poděkování partnerovi za UFC parfémy a soutěže"
+    },
+    {
+      "startSeconds": 1687,
+      "title": "Formát YouTube preview a hodnocení karty"
+    },
+    {
+      "startSeconds": 1755,
+      "title": "Pozvánka na speciál s Alešem Seifertem a box Fury vs. Joshua"
+    }
+  ],
+  "generatedAt": "2026-12-10T13:31:31Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true
+}
