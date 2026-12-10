@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "videoId": "N-GXRvV8g6c",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Neues Bürostuhl-Upgrade mit bizarren US-Sicherheitswarnungen"
+    },
+    {
+      "startSeconds": 124,
+      "title": "Der Ballonflug der beiden Laura Buxtons"
+    },
+    {
+      "startSeconds": 310,
+      "title": "Das JOTT-Phänomen und die verschwundene Postkarte"
+    },
+    {
+      "startSeconds": 536,
+      "title": "Anthony Hopkins und das gefundene Manuskript in der U-Bahn"
+    },
+    {
+      "startSeconds": 681,
+      "title": "Die Vorahnungen zur Aberfan-Katastrophe und das Premonitions Bureau"
+    },
+    {
+      "startSeconds": 973,
+      "title": "Anne Parrish findet ihr eigenes Kinderbuch in Paris wieder"
+    },
+    {
+      "startSeconds": 1064,
+      "title": "Rätselhafte Todeszeituhren der Society for Psychical Research"
+    },
+    {
+      "startSeconds": 1155,
+      "title": "Flaschenpost-Fund nach 25 Jahren in einer US-Radiosendung"
+    },
+    {
+      "startSeconds": 1244,
+      "title": "Statistische Skepsis: Bestätigungsfehler und Zufallsgesetze"
+    },
+    {
+      "startSeconds": 1368,
+      "title": "C. G. Jung und Wolfgang Pauli: Das Prinzip der Synchronizität"
+    },
+    {
+      "startSeconds": 1425,
+      "title": "Eure Erklärungsansätze für das Unerklärliche"
+    }
+  ],
+  "generatedAt": "2026-12-10T18:31:29Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true
+}
