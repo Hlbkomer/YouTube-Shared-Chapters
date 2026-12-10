@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "videoId": "gfNbM6M4xrc",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Saga Vanecek Finds an Ancient Viking Sword in Lake Vidöstern"
+    },
+    {
+      "startSeconds": 181,
+      "title": "Kokorya Cliff Tomb and the Siberian Robin Hood"
+    },
+    {
+      "startSeconds": 377,
+      "title": "Polish Farmer Unearths Funnelbeaker Neolithic Relics"
+    },
+    {
+      "startSeconds": 568,
+      "title": "Landau Brothers Uncover Lost Rembrandt Painting in the Basement"
+    },
+    {
+      "startSeconds": 840,
+      "title": "Scrap Metal Dealer Finds 33 Million Dollar Lost Fabergé Imperial Egg"
+    },
+    {
+      "startSeconds": 1135,
+      "title": "Lost Da Vinci Salvator Mundi Discovered in Baton Rouge"
+    },
+    {
+      "startSeconds": 1429,
+      "title": "Rare Paul Revere Etching Hidden in a Brown University Library Book"
+    }
+  ],
+  "generatedAt": "2026-12-10T20:13:38Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true
+}
