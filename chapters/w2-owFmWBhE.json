@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "videoId": "w2-owFmWBhE",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Welcoming Adam Smith Live from Cardiff"
+    },
+    {
+      "startSeconds": 102,
+      "title": "The Fury vs Joshua Presser Fuse Finally Ignites"
+    },
+    {
+      "startSeconds": 217,
+      "title": "Real Animosity vs Scripted Boxing Drama"
+    },
+    {
+      "startSeconds": 305,
+      "title": "Overcoming Testimonial Fears for Cardiff Fireworks"
+    },
+    {
+      "startSeconds": 480,
+      "title": "Calling Anthony Joshua's Rise and Peak on Sky Sports"
+    },
+    {
+      "startSeconds": 648,
+      "title": "Ranking Fury vs AJ Among Historic All-British Clashes"
+    },
+    {
+      "startSeconds": 838,
+      "title": "Anthony Joshua Gaining the UK Crowd Favorite Momentum"
+    },
+    {
+      "startSeconds": 980,
+      "title": "Win or Lose: Could Cardiff Be It for Either Man?"
+    },
+    {
+      "startSeconds": 1103,
+      "title": "Breaking Down Form, Momentum, and Camp Rumors"
+    },
+    {
+      "startSeconds": 1272,
+      "title": "Eddie Hearn vs Dana White and The Piers Morgan Debate"
+    },
+    {
+      "startSeconds": 1365,
+      "title": "Commentary Memories from Katie Taylor at Croke Park"
+    },
+    {
+      "startSeconds": 1570,
+      "title": "Ricky Hatton: The Light That Never Goes Out"
+    },
+    {
+      "startSeconds": 1854,
+      "title": "Campbell Hatton's Journey and the Boxing Community Support"
+    },
+    {
+      "startSeconds": 1998,
+      "title": "Calling Justis Huni vs Jamie TKV on DAZN"
+    }
+  ],
+  "generatedAt": "2026-12-10T01:58:08Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true
+}
