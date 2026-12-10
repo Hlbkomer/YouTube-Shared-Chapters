@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "videoId": "aEUzTZ-wHB8",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Rekapitulace začátku kauzy: Zásah policie u Vémoly a vazba"
+    },
+    {
+      "startSeconds": 124,
+      "title": "Operace čelisti ve věznici a propuštění na kauci"
+    },
+    {
+      "startSeconds": 268,
+      "title": "Posun v případu: Ukončení vyšetřování a návrh na obžalobu"
+    },
+    {
+      "startSeconds": 343,
+      "title": "Detaily akce Padrino: Pašování kokainu a hrozící sazby"
+    },
+    {
+      "startSeconds": 464,
+      "title": "Jak přesně funguje dohoda o vině a trestu"
+    },
+    {
+      "startSeconds": 580,
+      "title": "Co teď může udělat státní zástupkyně a jak dlouho potrvá soud"
+    },
+    {
+      "startSeconds": 743,
+      "title": "Vémolovo odmítání viny a pozice obhajoby"
+    },
+    {
+      "startSeconds": 789,
+      "title": "Tlak před duelem s Narkunem, rozvod a osobní problémy"
+    },
+    {
+      "startSeconds": 888,
+      "title": "Závěrečné shrnutí a pozvánka na víkendové turnaje"
+    }
+  ],
+  "generatedAt": "2026-12-10T16:48:22Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true
+}
