@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "videoId": "pnthEQywdNY",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Ben Fox Joins to Break Down UFC Federal Indictments"
+    },
+    {
+      "startSeconds": 77,
+      "title": "Origins: James Krause, Darrick Minner & Jeff Molina"
+    },
+    {
+      "startSeconds": 222,
+      "title": "Professional Bettor Shalom Shea Weingarten Arrested"
+    },
+    {
+      "startSeconds": 333,
+      "title": "How Flipping a Whale Bypasses Sportsbook Limits"
+    },
+    {
+      "startSeconds": 439,
+      "title": "Legal Process Ahead & Dana White Contacting the FBI"
+    },
+    {
+      "startSeconds": 504,
+      "title": "Why Single-Fighter Sports Are Vulnerable to Fixing"
+    },
+    {
+      "startSeconds": 622,
+      "title": "Why Prelim Fights Get Targeted Over Main Events"
+    },
+    {
+      "startSeconds": 767,
+      "title": "IC360 Integrity Alerts & Flagged UFC Fights"
+    },
+    {
+      "startSeconds": 957,
+      "title": "Why the Federal Investigation Took Years"
+    },
+    {
+      "startSeconds": 1045,
+      "title": "Unpacking Shay Handicapping's Suspicious Betting Slips"
+    },
+    {
+      "startSeconds": 1178,
+      "title": "Comparing UFC Charges to Jontay Porter & Malik Beasley"
+    },
+    {
+      "startSeconds": 1234,
+      "title": "Fighter Pay Realities & Integrity Across MMA"
+    }
+  ],
+  "generatedAt": "2026-12-10T20:47:31Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true
+}
