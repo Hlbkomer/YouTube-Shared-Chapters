@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "videoId": "MlasZDbo5YQ",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "The Provocation of the Zero-Person Biotech"
+    },
+    {
+      "startSeconds": 48,
+      "title": "Lisha Li Welcomes Nicole Fitzgerald of Tacit Labs"
+    },
+    {
+      "startSeconds": 99,
+      "title": "Language Model Evolution: Text, Code, Math, and Empirical Science"
+    },
+    {
+      "startSeconds": 245,
+      "title": "Modeling Nature vs. Modeling the Scientist"
+    },
+    {
+      "startSeconds": 410,
+      "title": "Drug Discovery as a Long Sequential Decision-Making Process"
+    },
+    {
+      "startSeconds": 560,
+      "title": "Why Data on How Science Is Done Does Not Exist on the Web"
+    },
+    {
+      "startSeconds": 729,
+      "title": "Biology's Sim-to-Real Gap and Refining Crude Assays"
+    },
+    {
+      "startSeconds": 914,
+      "title": "From Molecular Trivia to Complex Transcriptomics Pipelines"
+    },
+    {
+      "startSeconds": 1056,
+      "title": "Building LifeSciBench with OpenAI and Realistic Agent Contexts"
+    },
+    {
+      "startSeconds": 1242,
+      "title": "Intuiting Exponentials in AI and Nicole's SAT Solver Anecdote"
+    },
+    {
+      "startSeconds": 1388,
+      "title": "Can Foundation Models Reason Directly on Biology?"
+    },
+    {
+      "startSeconds": 1466,
+      "title": "Working Backwards from an Autonomous Drug Discovery Program"
+    },
+    {
+      "startSeconds": 1633,
+      "title": "Why Agentic Science Demands a Rebuild of Research Infrastructure"
+    },
+    {
+      "startSeconds": 1705,
+      "title": "2032 AI Planning Meets 2004 CRO Wet-Lab Latency"
+    },
+    {
+      "startSeconds": 1843,
+      "title": "Will Frontier AI Labs Become the Next Generation of Pharma?"
+    },
+    {
+      "startSeconds": 2023,
+      "title": "Applying Jevons Paradox to the Explosion of New Biotechs"
+    },
+    {
+      "startSeconds": 2111,
+      "title": "Unlocking Solutions for Rare Diseases and Hyper-Targeted Therapies"
+    },
+    {
+      "startSeconds": 2263,
+      "title": "Tacit Labs' Hiring Thesis: 50 Percent ML and 50 Percent Drug Hunters"
+    },
+    {
+      "startSeconds": 2410,
+      "title": "Mutual Respect and Cross-Pollination Across AI and Biology"
+    },
+    {
+      "startSeconds": 2535,
+      "title": "Why Frontier Labs Lack the In-House Taste to Judge Life Science Data"
+    },
+    {
+      "startSeconds": 2624,
+      "title": "Moving from Historical Science Trajectories to Net-New Actionable Discovery"
+    },
+    {
+      "startSeconds": 2743,
+      "title": "What Tacit Knowledge Means and How Tacit Labs Got Its Name"
+    }
+  ],
+  "generatedAt": "2026-12-10T15:46:46Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true
+}
