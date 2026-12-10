@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "videoId": "sRgEj89uRj8",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Pete Hegseth Confirms Nidal Hasan Execution"
+    },
+    {
+      "startSeconds": 67,
+      "title": "Ayanna Pressley Condemns the Firing Squad"
+    },
+    {
+      "startSeconds": 166,
+      "title": "Defending Nidal Hasan and the Fort Hood Shooting"
+    },
+    {
+      "startSeconds": 258,
+      "title": "Sneako Praises Hasan Piker at the Qatar Summit"
+    },
+    {
+      "startSeconds": 322,
+      "title": "Cashkick Sponsorship"
+    },
+    {
+      "startSeconds": 381,
+      "title": "Sneako Identifies as an Islamist on Stream"
+    },
+    {
+      "startSeconds": 515,
+      "title": "Sneako Crashes Out Over Pete Hegseth and Marco Rubio"
+    },
+    {
+      "startSeconds": 602,
+      "title": "Operation Outcast and the Iran Naval Blockade"
+    },
+    {
+      "startSeconds": 670,
+      "title": "Scott Bessent Announces Iran's Economic Collapse"
+    },
+    {
+      "startSeconds": 858,
+      "title": "Debunking Media Narratives About the Iran War"
+    },
+    {
+      "startSeconds": 915,
+      "title": "Marco Rubio Rejects UN Global Compact on Migration"
+    },
+    {
+      "startSeconds": 993,
+      "title": "JD Vance 2028 Presidential Campaign Ad Flops"
+    },
+    {
+      "startSeconds": 1070,
+      "title": "AOC Runs for Senate and 2028 DSA Predictions"
+    },
+    {
+      "startSeconds": 1128,
+      "title": "Support on Locals to Beat Ben Shapiro"
+    }
+  ],
+  "generatedAt": "2026-12-10T21:21:19Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true
+}
