@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "videoId": "lsumueG15V4",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Elon Musk and Avoiding Political Purity Spirals"
+    },
+    {
+      "startSeconds": 84,
+      "title": "Elon Musk on the Age of the Universe and Creation"
+    },
+    {
+      "startSeconds": 242,
+      "title": "Elon Musk Breaks Down Why the Wealth Tax Fails"
+    },
+    {
+      "startSeconds": 309,
+      "title": "Senator John Kennedy Grills Nvidia CEO Jensen Huang"
+    },
+    {
+      "startSeconds": 466,
+      "title": "Jensen Huang on Nvidia Engineers in Israel"
+    },
+    {
+      "startSeconds": 525,
+      "title": "Media Meltdown Over Trump Ballroom Donations"
+    },
+    {
+      "startSeconds": 572,
+      "title": "Social Media Harm Lawsuit and Demonetization Update"
+    },
+    {
+      "startSeconds": 648,
+      "title": "Elizabeth Warren Confused in Nvidia Alibaba Hearing"
+    },
+    {
+      "startSeconds": 704,
+      "title": "Bill Gates Attacks Elon Musk Over USAID Spending Cuts"
+    },
+    {
+      "startSeconds": 864,
+      "title": "Elon Musk Exposes Bill Gates and Jeffrey Epstein Connections"
+    },
+    {
+      "startSeconds": 968,
+      "title": "Bill Gates Diluting Paul Allen Shares During Cancer Treatment"
+    },
+    {
+      "startSeconds": 1015,
+      "title": "Shattering the Overton Window and Advancing Civilization"
+    },
+    {
+      "startSeconds": 1112,
+      "title": "Surpassing Ben Shapiro on Locals"
+    }
+  ],
+  "generatedAt": "2026-12-10T18:13:45Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true
+}
