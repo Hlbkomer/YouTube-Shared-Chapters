@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "videoId": "3SgEFvDzIxs",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Jessica Jackson, Josh Dubin & The First Step Act"
+    },
+    {
+      "startSeconds": 170,
+      "title": "Safer Supervision Act & Incarcerated over Technical Violations"
+    },
+    {
+      "startSeconds": 630,
+      "title": "Jessica Jackson's Personal Path from Prisoner's Wife to Attorney"
+    },
+    {
+      "startSeconds": 920,
+      "title": "Media Crime Panics vs Non-Violent Drug Incarceration"
+    },
+    {
+      "startSeconds": 1310,
+      "title": "44,000 Collateral Consequences of a Felony Conviction"
+    },
+    {
+      "startSeconds": 1595,
+      "title": "Meek Mill's Dirt Bike Arrest & Founding the REFORM Alliance"
+    },
+    {
+      "startSeconds": 2035,
+      "title": "Becoming Mayor of Mill Valley to Tackle Affordable Housing"
+    },
+    {
+      "startSeconds": 2265,
+      "title": "Slave Wages & Corporate Profiteering in Prison Labor"
+    },
+    {
+      "startSeconds": 3325,
+      "title": "Fixing Broken Probation Rules with the Safer Supervision Act"
+    },
+    {
+      "startSeconds": 3525,
+      "title": "Josh Dubin on Jared Kushner's Lawsuit Against Simon & Schuster"
+    },
+    {
+      "startSeconds": 4455,
+      "title": "Van Jones, Jared Kushner & Bipartisan Clemency Wins"
+    },
+    {
+      "startSeconds": 4705,
+      "title": "Dissecting the Fabricated Dutch Hack in Matthew Cole's Book"
+    },
+    {
+      "startSeconds": 5200,
+      "title": "The Nelson Cruz Case, Louis Scarcella & the Incapacitated Judge"
+    },
+    {
+      "startSeconds": 5755,
+      "title": "Threatened with Prison for Taking Out the Trash on Ankle Monitor"
+    },
+    {
+      "startSeconds": 5945,
+      "title": "The Fight for the Ohio 4 & Demanding Action from Governor DeWine"
+    },
+    {
+      "startSeconds": 6275,
+      "title": "How Suggestive Police Lineups Cause Eyewitness Confabulation"
+    },
+    {
+      "startSeconds": 6550,
+      "title": "Confirmation Bias and Junk Science in Forensic Pathology"
+    },
+    {
+      "startSeconds": 6855,
+      "title": "Why Defense Attorneys Must Break Silence and Fight Gag Orders"
+    },
+    {
+      "startSeconds": 7190,
+      "title": "Real Exonerations Sparked by the Joe Rogan Experience"
+    },
+    {
+      "startSeconds": 7665,
+      "title": "How Kim Kardashian Helped Free Alice Marie Johnson"
+    },
+    {
+      "startSeconds": 8070,
+      "title": "Passing the Dignity Act to Stop Shackling Women in Labor"
+    },
+    {
+      "startSeconds": 8380,
+      "title": "The Murder of Robert Brooks & Mandating Full Camera Coverage"
+    },
+    {
+      "startSeconds": 8640,
+      "title": "Nicole Bell's Grief & Inhumane Conditions at Parchman"
+    },
+    {
+      "startSeconds": 8920,
+      "title": "REFORM Advocacy Institute & Taking Action for the Ohio 4"
+    }
+  ],
+  "generatedAt": "2026-12-10T18:14:10Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true
+}
