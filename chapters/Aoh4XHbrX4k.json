@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "videoId": "Aoh4XHbrX4k",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Reacting to Caroline on Jacky Liang and Community Accountability"
+    },
+    {
+      "startSeconds": 77,
+      "title": "Individual vs Group Accountability in Violent Crime"
+    },
+    {
+      "startSeconds": 144,
+      "title": "Collective Responsibility vs Acknowledging Group Trends"
+    },
+    {
+      "startSeconds": 246,
+      "title": "Caroline on Anti-Blackness at the Dinner Table and Police Presence"
+    },
+    {
+      "startSeconds": 385,
+      "title": "Questioning the Call for Minority Solidarity"
+    },
+    {
+      "startSeconds": 440,
+      "title": "Caroline Criticizing Jimmy Wong on Community Responsibility"
+    },
+    {
+      "startSeconds": 523,
+      "title": "How Soft-on-Crime Policies Create Minimum Security Prison Neighborhoods"
+    },
+    {
+      "startSeconds": 671,
+      "title": "Asmongold Blueprint to Actually Help Inner-City Communities"
+    },
+    {
+      "startSeconds": 865,
+      "title": "Growing Up on Real-Life PvP Servers and Fear of Optics"
+    },
+    {
+      "startSeconds": 930,
+      "title": "Why Race Is a Corollary Rather Than a Cause"
+    },
+    {
+      "startSeconds": 962,
+      "title": "Caroline Calling Asian Community Protests Performative"
+    },
+    {
+      "startSeconds": 1006,
+      "title": "The Oppression Olympics and Competing for Victimhood"
+    }
+  ],
+  "generatedAt": "2026-12-10T03:55:13Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true
+}
