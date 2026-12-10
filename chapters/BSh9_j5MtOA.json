@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "videoId": "BSh9_j5MtOA",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "The Vision: Building the Last Piece of Software"
+    },
+    {
+      "startSeconds": 11,
+      "title": "Inside Lovable at AIE Code with Fabian Hedin"
+    },
+    {
+      "startSeconds": 134,
+      "title": "Syntax FM Crossover & Scott Tolinski on Developer Mental Health"
+    },
+    {
+      "startSeconds": 191,
+      "title": "Sponsor: Deepgram Context Is Everything"
+    },
+    {
+      "startSeconds": 235,
+      "title": "Interview Kickoff: Meet Fabian Hedin & Scott Tolinski"
+    },
+    {
+      "startSeconds": 280,
+      "title": "Origin Story: The Evolution from Landing Pages to Full-Stack"
+    },
+    {
+      "startSeconds": 369,
+      "title": "Capturing Non-Technical Builders Without Alienating Devs"
+    },
+    {
+      "startSeconds": 436,
+      "title": "Agent, Cloud, Business: Removing Infrastructure Overhead"
+    },
+    {
+      "startSeconds": 548,
+      "title": "From GPT Engineer to Parallel Multi-Agent Runtimes"
+    },
+    {
+      "startSeconds": 691,
+      "title": "Verifying Real Business Value Across 100 Parallel Agents"
+    },
+    {
+      "startSeconds": 803,
+      "title": "Fabian's Kill CMS Memo & Replacing Webflow with Natural Language"
+    },
+    {
+      "startSeconds": 969,
+      "title": "Building Slide Decks and Design Systems Inside Lovable"
+    },
+    {
+      "startSeconds": 1079,
+      "title": "Visual Editing and Instant Forking with Drafts"
+    },
+    {
+      "startSeconds": 1133,
+      "title": "Eliminating AI Slop with Opinionated Design Defaults"
+    },
+    {
+      "startSeconds": 1223,
+      "title": "Model Quirks, AB Testing, and De-Harnessing"
+    },
+    {
+      "startSeconds": 1322,
+      "title": "Shifting Lovable Pricing from Flat Credits to Output Tokens"
+    },
+    {
+      "startSeconds": 1408,
+      "title": "Competing Against Subsidized Frontier Labs and CMS Giants"
+    },
+    {
+      "startSeconds": 1554,
+      "title": "Automating the Full Business: Incorporation, Bank Accounts, & Support"
+    },
+    {
+      "startSeconds": 1597,
+      "title": "Intelligent Model Routing: Fine-Tuning Open Source for Micro-Edits"
+    },
+    {
+      "startSeconds": 1686,
+      "title": "Fabian's Golden Rule: Build for What Works Today"
+    },
+    {
+      "startSeconds": 1785,
+      "title": "Orange Juice: Vibe Coding a Vite Rewrite in Rust"
+    },
+    {
+      "startSeconds": 1936,
+      "title": "Forking Computers and the Future of Custom In-House Tooling"
+    },
+    {
+      "startSeconds": 1994,
+      "title": "The Next Frontier: Bridging Software Agents into the Real World"
+    },
+    {
+      "startSeconds": 2084,
+      "title": "Hiring Systems Engineers in Stockholm & London"
+    }
+  ],
+  "generatedAt": "2026-12-10T22:12:13Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true
+}
