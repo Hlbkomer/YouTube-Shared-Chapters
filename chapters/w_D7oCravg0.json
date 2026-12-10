@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "videoId": "w_D7oCravg0",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "NFA Live in Miami: First Time Together On Stage"
+    },
+    {
+      "startSeconds": 61,
+      "title": "Ben on Admitting Bad Calls and Measuring Bitcoin Against Inflation"
+    },
+    {
+      "startSeconds": 151,
+      "title": "MicroStrategy Stock vs Spot Bitcoin Self-Custody"
+    },
+    {
+      "startSeconds": 278,
+      "title": "Bobby's High-Risk Bets and Knowing When to De-Risk"
+    },
+    {
+      "startSeconds": 356,
+      "title": "What Kept Ben Awake All Night When Bitcoin Dropped to 55K"
+    },
+    {
+      "startSeconds": 491,
+      "title": "Starting Over at Age 20: Content Creation and Risk Tolerance"
+    },
+    {
+      "startSeconds": 654,
+      "title": "Rob Wolff on Securing Crypto Storage Against AI Scams"
+    },
+    {
+      "startSeconds": 830,
+      "title": "Guy Turner on Turnpike and Charging AI Web Scrapers via Crypto"
+    },
+    {
+      "startSeconds": 978,
+      "title": "Surviving Crypto Market Dips and Extreme Price Volatility"
+    },
+    {
+      "startSeconds": 1102,
+      "title": "High S&P 500 P/E Ratios and AI Extending the Business Cycle"
+    },
+    {
+      "startSeconds": 1234,
+      "title": "Why Bitcoin Will Not Replace the US Dollar as Everyday Currency"
+    },
+    {
+      "startSeconds": 1438,
+      "title": "Running Sovereign Local AI Models vs Mainstream Convenience"
+    },
+    {
+      "startSeconds": 1508,
+      "title": "Yield Curve Uninversion: False Macro Alarm or Delayed Recession?"
+    }
+  ],
+  "generatedAt": "2026-12-10T11:16:08Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true
+}
