@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "videoId": "rOPAk0hD82o",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Das Geheimtreffen um die Big-Mac-Box"
+    },
+    {
+      "startSeconds": 100,
+      "title": "Richard und Maurice McDonald erfinden Fast Food"
+    },
+    {
+      "startSeconds": 216,
+      "title": "Ray Kroc und der Hype um Throwaway Living"
+    },
+    {
+      "startSeconds": 293,
+      "title": "Jon Huntsman revolutioniert den Eierkarton"
+    },
+    {
+      "startSeconds": 384,
+      "title": "Die chemische Entstehung der Clamshell-Box"
+    },
+    {
+      "startSeconds": 508,
+      "title": "Der Umweg über Burger King bringt den McDonald’s-Deal"
+    },
+    {
+      "startSeconds": 619,
+      "title": "Taste-Test: Schmeckt der Big Mac in Styropor wirklich besser?"
+    },
+    {
+      "startSeconds": 695,
+      "title": "Der McDLT und Jon Huntsmans Machtkampf mit McDonald’s"
+    },
+    {
+      "startSeconds": 849,
+      "title": "Müllnotstand in den USA und der Umschwung zur Plastikpanik"
+    },
+    {
+      "startSeconds": 932,
+      "title": "Schülerproteste gegen Ronald McToxic"
+    },
+    {
+      "startSeconds": 1046,
+      "title": "McRecycle: Das unrentable Recycling-Versprechen"
+    },
+    {
+      "startSeconds": 1212,
+      "title": "Die Allianz mit dem Environmental Defense Fund"
+    },
+    {
+      "startSeconds": 1306,
+      "title": "Krebsverdacht bei Styrol besiegelt das Aus der Box"
+    },
+    {
+      "startSeconds": 1441,
+      "title": "Quilt-Wraps: Vom Styropor-Müll zur Methan-Schleuder"
+    },
+    {
+      "startSeconds": 1506,
+      "title": "Die Recycling-Lüge und der ewige Kampf gegen Mehrweg"
+    }
+  ],
+  "generatedAt": "2026-12-10T18:48:53Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true
+}
