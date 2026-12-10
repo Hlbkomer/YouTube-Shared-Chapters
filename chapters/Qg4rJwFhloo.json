@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "videoId": "Qg4rJwFhloo",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Mouthpiece Mike Coppinger Throws Away His Credibility"
+    },
+    {
+      "startSeconds": 121,
+      "title": "Responding to Coppinger's Lies About the Brock Lesnar Scoop"
+    },
+    {
+      "startSeconds": 209,
+      "title": "Mike Coppinger Claims Ariel Played Dirty Pool at UFC 199"
+    },
+    {
+      "startSeconds": 288,
+      "title": "The Real Reason Fox and the UFC Fired Ariel in March 2016"
+    },
+    {
+      "startSeconds": 433,
+      "title": "How the Brock Lesnar UFC 200 Scoop Was Actually Broken"
+    },
+    {
+      "startSeconds": 574,
+      "title": "Dismantling Coppinger's Restricted Area Lie & Pawn Status"
+    },
+    {
+      "startSeconds": 732,
+      "title": "How Promoters Hand Out Favors to Access Journalists"
+    },
+    {
+      "startSeconds": 794,
+      "title": "Studio Banter & Joking About Wandering Into the Production Truck"
+    },
+    {
+      "startSeconds": 878,
+      "title": "The Conor McGregor vs RDA Embargo & Protecting Confidential Sources"
+    },
+    {
+      "startSeconds": 1010,
+      "title": "Subscribe to The Ariel Helwani Show and Uncrowned"
+    }
+  ],
+  "generatedAt": "2026-12-10T00:50:20Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true
+}
