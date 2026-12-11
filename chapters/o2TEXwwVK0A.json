@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "videoId": "o2TEXwwVK0A",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Today on the Legendary Series"
+    },
+    {
+      "startSeconds": 91,
+      "title": "Stake Drops Mizkif and He Blames Emiru"
+    },
+    {
+      "startSeconds": 251,
+      "title": "Mizkif Wasted Millions on Defamation Lawsuits and Channel Ads"
+    },
+    {
+      "startSeconds": 448,
+      "title": "Old Asmongold and Emiru Clips Resurface on Twitter"
+    },
+    {
+      "startSeconds": 633,
+      "title": "Extra Emily Buys Her Dream Mazda Miata"
+    },
+    {
+      "startSeconds": 799,
+      "title": "Chat Reacts to Extra Emily Menacing the Roads"
+    },
+    {
+      "startSeconds": 890,
+      "title": "Warren Smith Exposes Hasan Over Jackie Liang Murder"
+    },
+    {
+      "startSeconds": 1022,
+      "title": "Hasan's Hypocrisy on Minor Consent and Criminal Consequences"
+    },
+    {
+      "startSeconds": 1232,
+      "title": "Hasan Claims Fatal Beating Was a Random Act"
+    },
+    {
+      "startSeconds": 1380,
+      "title": "Jimmy Wong Fired from The Command Zone Over Crime Comments"
+    },
+    {
+      "startSeconds": 1556,
+      "title": "Asmongold Goes Nuclear Defending Jimmy Wong"
+    },
+    {
+      "startSeconds": 1687,
+      "title": "Why Normal People Avoid Online Political Mobs"
+    },
+    {
+      "startSeconds": 1790,
+      "title": "Hasan's Own Chat Turns on His Soft on Crime Rationale"
+    },
+    {
+      "startSeconds": 1888,
+      "title": "Caroline Kwan Twists Jimmy Wong's Statement"
+    },
+    {
+      "startSeconds": 2000,
+      "title": "Pegasus on Selective Activism and Ignoring Hate Crimes"
+    }
+  ],
+  "generatedAt": "2026-12-11T16:05:18Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true
+}
