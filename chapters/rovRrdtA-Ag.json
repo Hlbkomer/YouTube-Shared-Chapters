@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "videoId": "rovRrdtA-Ag",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Ion Surdu končí v OKTAGONu a míří do FNC proti Ilićovi"
+    },
+    {
+      "startSeconds": 56,
+      "title": "Patová situace: Kamarádi Paradeiser s Muradovem a drastické shazování"
+    },
+    {
+      "startSeconds": 134,
+      "title": "Nabídky na stole: OKTAGON, FNC, PFL a proč padlo KSW"
+    },
+    {
+      "startSeconds": 246,
+      "title": "Surdu pro Ruik: Dobrá nabídka, averze vůči Novotnému a bakterie v krvi"
+    },
+    {
+      "startSeconds": 374,
+      "title": "Zrušený zápas a jak unikají informace o váze z gymů"
+    },
+    {
+      "startSeconds": 484,
+      "title": "Novotný reaguje v MMA letem světem: Averze odcházejících bojovníků?"
+    },
+    {
+      "startSeconds": 572,
+      "title": "Zpackaná váha v Brně proti Kalašnikovi a shozených 20 kilo"
+    },
+    {
+      "startSeconds": 714,
+      "title": "Konfrontace v Mnichově: Chlapská debata, nebo nařčení z cheaterství?"
+    },
+    {
+      "startSeconds": 780,
+      "title": "Bilance 5-4 v OKTAGONu a Surduova reálná vyjednávací pozice"
+    },
+    {
+      "startSeconds": 912,
+      "title": "Novotného vzkaz: Očekával bych, že mi zavolá jako chlap"
+    },
+    {
+      "startSeconds": 978,
+      "title": "Kdo je v právu a co čeká Drakulu na velkém turnaji v Mnichově"
+    },
+    {
+      "startSeconds": 1144,
+      "title": "Víkendový program: RFA Pirát vs. Naruška a Mikulášek se Sivákem"
+    }
+  ],
+  "generatedAt": "2026-12-11T15:47:44Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true
+}
