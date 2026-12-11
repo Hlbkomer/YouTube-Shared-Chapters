@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "videoId": "OxS5YetSmPQ",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Hasan Accuses Asmongold of Lying About Rape Cover-Up Drama"
+    },
+    {
+      "startSeconds": 155,
+      "title": "The Leaked 2022 Call Proves Asmon Defended Hasan"
+    },
+    {
+      "startSeconds": 208,
+      "title": "How the Adrianah Lee Fallout Devastated OTK and Mizkif"
+    },
+    {
+      "startSeconds": 346,
+      "title": "Destiny Farming the Call While Asmon Was Bound by Legal"
+    },
+    {
+      "startSeconds": 460,
+      "title": "Twitch's Ragnarok: The Death of Old-School Streaming"
+    },
+    {
+      "startSeconds": 663,
+      "title": "Why Asmongold Stopped Doing Collabs with Streamers"
+    },
+    {
+      "startSeconds": 784,
+      "title": "Hasan's Tweet on Zohran Mamdani and Racial Resentment"
+    },
+    {
+      "startSeconds": 853,
+      "title": "Cea Weaver Impoverish the White Middle Class Clip"
+    },
+    {
+      "startSeconds": 995,
+      "title": "Hasan's WASP Fail-Sons College Rant"
+    },
+    {
+      "startSeconds": 1048,
+      "title": "Hasan Reacts to Asmon's Taiwan and China Stream"
+    },
+    {
+      "startSeconds": 1217,
+      "title": "Hasan's Strategic Ambiguity Theory on Kaisy"
+    },
+    {
+      "startSeconds": 1452,
+      "title": "Hasan Gets Called Out for Asking Where Kaisy Is Really From"
+    },
+    {
+      "startSeconds": 1650,
+      "title": "Contrasting Hasan's Logic on 12-Year-Olds and Capacity to Consent"
+    },
+    {
+      "startSeconds": 1800,
+      "title": "Audience Capture and Hasan's Generational Run of Narrative Spin"
+    }
+  ],
+  "generatedAt": "2026-12-11T17:12:40Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true
+}
