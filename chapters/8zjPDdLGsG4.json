@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "videoId": "8zjPDdLGsG4",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Spinnin Backfist Pop Punk Banter"
+    },
+    {
+      "startSeconds": 101,
+      "title": "Dana White Rage Quits on Eddie Hearn"
+    },
+    {
+      "startSeconds": 168,
+      "title": "Tyson Fury vs Anthony Joshua Press Conference Prank"
+    },
+    {
+      "startSeconds": 265,
+      "title": "Israel Adesanya Stunned by Roman Kopylov Double Hook"
+    },
+    {
+      "startSeconds": 375,
+      "title": "Ian Machado Garry Dominates Yaroslav Amosov"
+    },
+    {
+      "startSeconds": 690,
+      "title": "Mapping Out Ian Machado Garry's Next Welterweight Fight"
+    },
+    {
+      "startSeconds": 857,
+      "title": "Booking Israel Adesanya's Farewell Fight"
+    },
+    {
+      "startSeconds": 1000,
+      "title": "Mike Perry vs Jorge Masvidal Rumored for UFC Orlando"
+    },
+    {
+      "startSeconds": 1122,
+      "title": "Anthony Joshua vs Tyson Fury Stadium Matchup"
+    },
+    {
+      "startSeconds": 1296,
+      "title": "UFC Cleveland Reaction: Bo Nickal, Joe Pyfer and Cody Garbrandt"
+    },
+    {
+      "startSeconds": 1541,
+      "title": "Stipe Miocic in Retirement and Wonderboy on the Desk"
+    },
+    {
+      "startSeconds": 1734,
+      "title": "UFC 335 Undercard and Prelims Breakdown"
+    },
+    {
+      "startSeconds": 2144,
+      "title": "Brandon Moreno vs Charles Johnson Preview"
+    },
+    {
+      "startSeconds": 2301,
+      "title": "Alex Pereira vs Sergei Pavlovich Co-Main Event Breakdown"
+    },
+    {
+      "startSeconds": 2424,
+      "title": "Charles Oliveira vs Diego Lopes Main Event Clash"
+    },
+    {
+      "startSeconds": 2642,
+      "title": "Lightweight Title Picture and Justin Gaethje's Future"
+    }
+  ],
+  "generatedAt": "2026-12-11T17:01:05Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true
+}
