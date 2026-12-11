@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "videoId": "QfeVVXfujXE",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Heading to Las Vegas for UFC 335"
+    },
+    {
+      "startSeconds": 70,
+      "title": "Damian Pinas vs. Chris Ewert"
+    },
+    {
+      "startSeconds": 182,
+      "title": "King Green vs. Jared Gordon 2"
+    },
+    {
+      "startSeconds": 390,
+      "title": "Brandon Moreno vs. Charles Johnson"
+    },
+    {
+      "startSeconds": 629,
+      "title": "Alex Pereira vs. Sergei Pavlovich"
+    },
+    {
+      "startSeconds": 889,
+      "title": "Charles Oliveira vs. Diego Lopes"
+    },
+    {
+      "startSeconds": 1066,
+      "title": "Vegas Weekend and Prayer for the Fighters"
+    }
+  ],
+  "generatedAt": "2026-12-11T17:12:59Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true
+}
