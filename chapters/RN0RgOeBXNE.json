@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "videoId": "RN0RgOeBXNE",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Agentic coding breakout and hyperscaler CapEx outgrowing cash flows"
+    },
+    {
+      "startSeconds": 188,
+      "title": "Token spend vs CapEx and the centralized token factory trap"
+    },
+    {
+      "startSeconds": 302,
+      "title": "Lessons from telecom: why foundation models risk becoming commodity infrastructure"
+    },
+    {
+      "startSeconds": 424,
+      "title": "Broad but shallow adoption: Silicon Valley power users vs median enterprise spend"
+    },
+    {
+      "startSeconds": 504,
+      "title": "Cyber Monday 1998 parallels and the gradually then suddenly curve"
+    },
+    {
+      "startSeconds": 633,
+      "title": "The distribution head fake: why web access feels instant but adoption takes years"
+    },
+    {
+      "startSeconds": 734,
+      "title": "Builders vs operators: why employees are paid not to break existing workflows"
+    },
+    {
+      "startSeconds": 913,
+      "title": "The desktop icon fallacy: why handing out chatbots does not transform companies"
+    },
+    {
+      "startSeconds": 978,
+      "title": "From PowerPoint to early CRM: the long arc of enterprise change management"
+    },
+    {
+      "startSeconds": 1145,
+      "title": "Back-testing against the internet: which industries transform vs which stay unchanged"
+    },
+    {
+      "startSeconds": 1353,
+      "title": "Geoffrey Hinton's radiologist prediction and why automation increases demand for labor"
+    },
+    {
+      "startSeconds": 1530,
+      "title": "The slop grenade: AI denial of service and human verification bottlenecks"
+    },
+    {
+      "startSeconds": 1632,
+      "title": "Spreadsheets at Goldman Sachs: Jevons paradox and unlocking net-new work"
+    },
+    {
+      "startSeconds": 1732,
+      "title": "The turtles all the way down fallacy of infinite AI scaling"
+    },
+    {
+      "startSeconds": 1850,
+      "title": "Physical world friction: why medicine and hardware cannot move at software speed"
+    },
+    {
+      "startSeconds": 1976,
+      "title": "Automation vs changing the layer of abstraction in software"
+    },
+    {
+      "startSeconds": 2190,
+      "title": "Mainframes to Lotus 1-2-3: synthesizing unstructured data into new markets"
+    },
+    {
+      "startSeconds": 2349,
+      "title": "Solving the blank screen problem: proactive personal agents vs manual queries"
+    },
+    {
+      "startSeconds": 2530,
+      "title": "Why the chat prompt is the absolute worst interface for enterprise delegation"
+    },
+    {
+      "startSeconds": 2722,
+      "title": "How graphical interfaces preserve institutional knowledge that text prompts lack"
+    },
+    {
+      "startSeconds": 2800,
+      "title": "Closed-loop domains like code vs open-loop domains like medicine, law, and consulting"
+    },
+    {
+      "startSeconds": 2989,
+      "title": "Tacit human knowledge and the generated floor plan with no doors"
+    },
+    {
+      "startSeconds": 3201,
+      "title": "The Spotify lesson: abandoning the old mindset to embrace a wild new paradigm"
+    }
+  ],
+  "generatedAt": "2026-12-11T15:48:13Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true
+}
