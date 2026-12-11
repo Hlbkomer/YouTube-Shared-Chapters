@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "videoId": "NQugRxfNVEo",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "The $3 Million Retirement Crisis for Millennials and Gen Z"
+    },
+    {
+      "startSeconds": 114,
+      "title": "Larry Gessick Working at 77 and Lowering Retirement Age to 55"
+    },
+    {
+      "startSeconds": 234,
+      "title": "Overcoming the Victim Mindset in a Broken Economy"
+    },
+    {
+      "startSeconds": 320,
+      "title": "Chaotic Encounters in Toronto Subways and St Catharines"
+    },
+    {
+      "startSeconds": 400,
+      "title": "Public Transit Chaos and Degenerate Behavior in New York City"
+    },
+    {
+      "startSeconds": 530,
+      "title": "Canada Cyber Attack and Mark Carney Deterrence Warning"
+    },
+    {
+      "startSeconds": 640,
+      "title": "AI Smart Carts Replacing Grocery Cashiers"
+    },
+    {
+      "startSeconds": 720,
+      "title": "How Supermarkets Use Dynamic Pricing and Data Tracking"
+    },
+    {
+      "startSeconds": 915,
+      "title": "Canadian Breakdown of Crushing Taxes in Quebec"
+    },
+    {
+      "startSeconds": 1060,
+      "title": "Gen X Hitting 50 With Zero Retirement Savings"
+    },
+    {
+      "startSeconds": 1270,
+      "title": "Learning the Stock Market and Patient Investing Late in Life"
+    },
+    {
+      "startSeconds": 1418,
+      "title": "Whole Foods Dash Carts Turn Grocery Stores into Surveillance Hubs"
+    },
+    {
+      "startSeconds": 1515,
+      "title": "How AI Carts Raise Prices Based on Your Buying Habits"
+    },
+    {
+      "startSeconds": 1605,
+      "title": "24/7 AI Surveillance From Smart Cars to Grocery Stores"
+    },
+    {
+      "startSeconds": 1715,
+      "title": "Why Americans Are Fed Up With Double Standards and Bailouts"
+    },
+    {
+      "startSeconds": 1759,
+      "title": "Flock Safety Cameras Invading Residential Neighborhoods"
+    },
+    {
+      "startSeconds": 1820,
+      "title": "AI Tech Companies Scanning and Shredding Rare Books"
+    }
+  ],
+  "generatedAt": "2026-12-11T05:10:37Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true
+}
