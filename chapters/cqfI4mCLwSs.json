@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "videoId": "cqfI4mCLwSs",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Channel Revamp, Joshua vs. Fury & World Darts Championship"
+    },
+    {
+      "startSeconds": 375,
+      "title": "Roque Conceição vs. Nilson Rojas Pick"
+    },
+    {
+      "startSeconds": 503,
+      "title": "Angela Hill vs. Shanelle Dyer Underdog & Spread Value"
+    },
+    {
+      "startSeconds": 860,
+      "title": "Malcolm Wellmaker vs. John Yannis Breakdown"
+    },
+    {
+      "startSeconds": 1026,
+      "title": "Jacqueline Cavalcanti vs. Michelle Montague Matchup"
+    },
+    {
+      "startSeconds": 1248,
+      "title": "Film Study: Michelle Montague Takedown & Cardio Flaws"
+    },
+    {
+      "startSeconds": 1786,
+      "title": "Junior Tafa Weight Issues vs. Quentin Pasley Debut"
+    },
+    {
+      "startSeconds": 1971,
+      "title": "Cody Haddon vs. Chris Gutiérrez Grappling Advantage"
+    },
+    {
+      "startSeconds": 2071,
+      "title": "Chris Padilla vs. Chase Hooper Pressure Style"
+    },
+    {
+      "startSeconds": 2189,
+      "title": "Kyler Phillips vs. Ethyn Ewing Pace & Cardio Mismatch"
+    },
+    {
+      "startSeconds": 2365,
+      "title": "Damian Pinas vs. Chris Ewert Power Gap"
+    },
+    {
+      "startSeconds": 2419,
+      "title": "Bobby Green vs. Jared Gordon 2 Takedown Defense"
+    },
+    {
+      "startSeconds": 2544,
+      "title": "Brandon Moreno vs. Charles Johnson Fight Spread"
+    },
+    {
+      "startSeconds": 2703,
+      "title": "Alex Pereira vs. Sergei Pavlovich Five-Round Heavyweight Bout"
+    },
+    {
+      "startSeconds": 2974,
+      "title": "Charles Oliveira vs. Diego Lopes BMF Title Analysis"
+    },
+    {
+      "startSeconds": 3298,
+      "title": "UFC Live Betting Community & Closing Thoughts"
+    }
+  ],
+  "generatedAt": "2026-12-12T08:16:17Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true
+}
