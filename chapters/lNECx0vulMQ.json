@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "videoId": "lNECx0vulMQ",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Reacting to The Game Awards Xbox Boycott Speech"
+    },
+    {
+      "startSeconds": 83,
+      "title": "Ricky Gervais Award Show Rule & Celebrity Lecturing"
+    },
+    {
+      "startSeconds": 160,
+      "title": "Putting Geoff Keighley & Xbox Sponsorships at Risk"
+    },
+    {
+      "startSeconds": 260,
+      "title": "BDS Movement & Why Activists Target Microsoft"
+    },
+    {
+      "startSeconds": 294,
+      "title": "The Viral Spyro Sheep Reaction Clip Explained"
+    },
+    {
+      "startSeconds": 375,
+      "title": "Defending the Sheep Girl Against Internet Doxing"
+    },
+    {
+      "startSeconds": 528,
+      "title": "How Boycotting Game Pass Actually Hurts Indie Devs"
+    },
+    {
+      "startSeconds": 620,
+      "title": "Double Standards Across Global Conflicts & Ukraine"
+    },
+    {
+      "startSeconds": 710,
+      "title": "Tech Industry Israeli Ties & Selective Outrage"
+    },
+    {
+      "startSeconds": 780,
+      "title": "Big Walk Devs IronSource Engine Irony"
+    },
+    {
+      "startSeconds": 838,
+      "title": "Insane Twitter Mob Calling to Dox the Sheep Girl"
+    },
+    {
+      "startSeconds": 905,
+      "title": "Anti-Western Posturing & Chasing Social Credit"
+    },
+    {
+      "startSeconds": 986,
+      "title": "Checking the Big Walk Steam Forum Backlash"
+    },
+    {
+      "startSeconds": 1055,
+      "title": "Sabotaging Geoff Keighley Production for Clout"
+    }
+  ],
+  "generatedAt": "2026-12-12T01:01:45Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true
+}
