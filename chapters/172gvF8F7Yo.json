@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "videoId": "172gvF8F7Yo",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Maurizio Grazioli Introduces the Technical Analysis Panel"
+    },
+    {
+      "startSeconds": 55,
+      "title": "Efe Kelemci on Bitcoin Breaking July Lows and Realized Price Resets"
+    },
+    {
+      "startSeconds": 224,
+      "title": "Evan Aldo on NASDAQ 20% Correction and Macro Dip Buying Opportunities"
+    },
+    {
+      "startSeconds": 417,
+      "title": "Tom Crown on Historical Bear Market Drawdowns and Extreme Fear"
+    },
+    {
+      "startSeconds": 600,
+      "title": "Efe Kelemci on Broken Fiat Currency and Generational Compounding"
+    },
+    {
+      "startSeconds": 741,
+      "title": "Evan Aldo on Charting Bitcoin Against the S&P 500, Gold, and Nvidia"
+    },
+    {
+      "startSeconds": 915,
+      "title": "Tom Crown on Deleting Portfolio Apps and Escaping the Fiat Hot Potato"
+    },
+    {
+      "startSeconds": 1046,
+      "title": "Efe Kelemci on Midterm Cycles, Global Hyperinflation, and Banking Failures"
+    },
+    {
+      "startSeconds": 1242,
+      "title": "Evan Aldo on the Phil Anderson Cycle, 2029 Targets, and a 2030s Lost Decade"
+    },
+    {
+      "startSeconds": 1410,
+      "title": "Tom Crown on the Four-Year Cycle Bottom and Post-Halving Highs"
+    },
+    {
+      "startSeconds": 1559,
+      "title": "Efe Kelemci on Central Bank Liquidity and What It Takes to Bring Retail Back"
+    },
+    {
+      "startSeconds": 1680,
+      "title": "Evan Aldo on Debt Cycles, Money Printing Timing, and World Power Hegemony"
+    },
+    {
+      "startSeconds": 1779,
+      "title": "Tom Crown on Why Bitcoin at $100K Failed to Spark Retail Euphoria"
+    }
+  ],
+  "generatedAt": "2026-12-12T03:45:54Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true
+}
