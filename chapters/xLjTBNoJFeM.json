@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "videoId": "xLjTBNoJFeM",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Anthony Joshua Defeats Tyson Fury and Bizarre Draw Scorecard"
+    },
+    {
+      "startSeconds": 92,
+      "title": "How Anthony Joshua Outboxed Tyson Fury"
+    },
+    {
+      "startSeconds": 201,
+      "title": "Ben Davison Game Plan and Joshua Overcoming Past Tragedy"
+    },
+    {
+      "startSeconds": 265,
+      "title": "Tyson Fury Pre-Fight Changing Room Video and Warning Signs"
+    },
+    {
+      "startSeconds": 312,
+      "title": "Heated Post-Fight Confrontation and AJ Oasis Singalong"
+    },
+    {
+      "startSeconds": 368,
+      "title": "Why an AJ vs Fury Rematch Will Never Happen"
+    },
+    {
+      "startSeconds": 392,
+      "title": "Hollow Atmosphere at Principality Stadium"
+    },
+    {
+      "startSeconds": 425,
+      "title": "Michael Asombo Upsets Damazian Van Houter in Disaster Showcase"
+    },
+    {
+      "startSeconds": 502,
+      "title": "Event Pacing and Moses Jolly Bout"
+    },
+    {
+      "startSeconds": 525,
+      "title": "Martin Bakole Knocks Out Deontay Wilder in Round Three"
+    },
+    {
+      "startSeconds": 604,
+      "title": "Front Row Stars, 95-Year-Old Bob Arum, and Dana White Leaving Early"
+    },
+    {
+      "startSeconds": 730,
+      "title": "Joe Cordina vs Mauricio Lara Belonged on the Main Card"
+    },
+    {
+      "startSeconds": 764,
+      "title": "Judge Michael Alexander Scorecard Breakdown"
+    },
+    {
+      "startSeconds": 814,
+      "title": "Huge Triumph for Eddie Hearn and Matchroom"
+    },
+    {
+      "startSeconds": 927,
+      "title": "Anthony Joshua Secures Lifetime Bragging Rights"
+    },
+    {
+      "startSeconds": 977,
+      "title": "What Is Next for Anthony Joshua and Tyson Fury"
+    },
+    {
+      "startSeconds": 1111,
+      "title": "Evaluating the Netflix Live Fight Broadcast"
+    },
+    {
+      "startSeconds": 1222,
+      "title": "Official Punch Stats and Joshua Championship Legacy"
+    },
+    {
+      "startSeconds": 1278,
+      "title": "Jake Paul Calls Out Tyson Fury"
+    },
+    {
+      "startSeconds": 1336,
+      "title": "Future of Riyadh Season Boxing and Final Thoughts"
+    }
+  ],
+  "generatedAt": "2026-12-12T04:31:16Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true
+}
