@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "videoId": "Uz12IkRYKO8",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Richard Dolan and Peter Skafish on the State of UAP Disclosure"
+    },
+    {
+      "startSeconds": 77,
+      "title": "Richard Dolan on Coexisting with Multiple Advanced Intelligences"
+    },
+    {
+      "startSeconds": 250,
+      "title": "Human Origins, Genetic Connections, and Why Disclosure Is Feared"
+    },
+    {
+      "startSeconds": 478,
+      "title": "Historic Document Dumps and the BAASS Files"
+    },
+    {
+      "startSeconds": 604,
+      "title": "Peter Skafish's 30-Year Disclosure Timeline"
+    },
+    {
+      "startSeconds": 771,
+      "title": "Secret Directive Making It Illegal to Confirm Extraterrestrial Life"
+    },
+    {
+      "startSeconds": 915,
+      "title": "Former DNI John Ratcliffe's Bizarre Fox and Friends Alien Response"
+    },
+    {
+      "startSeconds": 1115,
+      "title": "Reconciling the Secret Gag Order with David Grusch's Testimony"
+    }
+  ],
+  "generatedAt": "2026-12-12T22:36:16Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true
+}
