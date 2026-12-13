@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "videoId": "_UcfqwuTZYI",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Massive Boss Nerfs Prove Blizzard Cannot Calibrate Raids"
+    },
+    {
+      "startSeconds": 105,
+      "title": "Doing the Math on Bandelar's Health Reduction"
+    },
+    {
+      "startSeconds": 197,
+      "title": "Turning WoW Forever into Retail and Repeating Cataclysm's Mistake"
+    },
+    {
+      "startSeconds": 392,
+      "title": "Why Timeless Games Offer Optional Difficulty Over Forced Sweating"
+    },
+    {
+      "startSeconds": 485,
+      "title": "Viewer Argument: Raids Should Take Months to Clear"
+    },
+    {
+      "startSeconds": 627,
+      "title": "Complexity for Complexity's Sake and the Classic Hunter Debate"
+    },
+    {
+      "startSeconds": 749,
+      "title": "Stop Balancing WoW Around the Top One Percent"
+    },
+    {
+      "startSeconds": 924,
+      "title": "The Real Appeal of Classic Raiding vs Kel'Thuzad Mechanics"
+    },
+    {
+      "startSeconds": 1024,
+      "title": "Thousand Needles Hunter Bots and Reddit Suggestions"
+    },
+    {
+      "startSeconds": 1154,
+      "title": "Debating Chat on 2005 Vanilla Progression and Inflation"
+    },
+    {
+      "startSeconds": 1316,
+      "title": "The Old Ascent Guild Drama and Aldori Legacy Defender"
+    },
+    {
+      "startSeconds": 1443,
+      "title": "Why Speedruns and Prestige Do Not Require Ultra-Hard Raids"
+    }
+  ],
+  "generatedAt": "2026-12-13T13:20:00Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true
+}
