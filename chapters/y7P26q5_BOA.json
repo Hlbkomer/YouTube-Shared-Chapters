@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "videoId": "y7P26q5_BOA",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Boxerské zklamání Anthony Joshua vs. Tyson Fury"
+    },
+    {
+      "startSeconds": 138,
+      "title": "Martin Bakole tvrdě uspal Deontaye Wildera"
+    },
+    {
+      "startSeconds": 195,
+      "title": "Stomilionové výplaty a bodové prohry Kolaříka s Matějíčkem"
+    },
+    {
+      "startSeconds": 314,
+      "title": "Fight Night Challenge: Remíza Cverny a skvělý výkon Shaabana"
+    },
+    {
+      "startSeconds": 448,
+      "title": "Hnus a wrestling: Václav Sivák vs. Václav Mikulášek"
+    },
+    {
+      "startSeconds": 609,
+      "title": "Divočina po zápase: Sivákův promach a facka pro Mikuláška"
+    },
+    {
+      "startSeconds": 797,
+      "title": "Obrovské zklamání ze Siváka i Mikuláška"
+    },
+    {
+      "startSeconds": 922,
+      "title": "Fackující majitelé FNC a bizarní matchupy"
+    },
+    {
+      "startSeconds": 1157,
+      "title": "Zdlouhavý turnaj FNC a oznámení Rytmus vs. Majk Spirit"
+    },
+    {
+      "startSeconds": 1278,
+      "title": "UFC 335: Alex Pereira přežil oheň a brutálně vypnul Sergeje Pavloviče"
+    },
+    {
+      "startSeconds": 1449,
+      "title": "Kontroverzní oslava Nebuďte ho a omluva Pavlovičovi"
+    },
+    {
+      "startSeconds": 1606,
+      "title": "Může Pereira získat třetí titul v odvetě s Cirylem Ganem?"
+    },
+    {
+      "startSeconds": 1763,
+      "title": "UFC v Japonsku, Strickland vs. Imavov a Masvidal vs. Perry"
+    },
+    {
+      "startSeconds": 1821,
+      "title": "Diego Lopes za 58 vteřin zničil Charlese Oliveiru o BMF pás"
+    },
+    {
+      "startSeconds": 1890,
+      "title": "Krutá daň za váhu: Mimoň Oliveira škrtil v gardu rozhodčího Herzoga"
+    },
+    {
+      "startSeconds": 2029,
+      "title": "BMF šampion Lopes: Max Holloway, Ilia Topuria nebo Gaethje?"
+    },
+    {
+      "startSeconds": 2139,
+      "title": "Konec kariéry Oliveiry a přesun k UFC BJJ turnajům"
+    },
+    {
+      "startSeconds": 2208,
+      "title": "Závěrečné shrnutí a otázky pro diváky"
+    }
+  ],
+  "generatedAt": "2026-12-13T08:20:07Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true
+}
