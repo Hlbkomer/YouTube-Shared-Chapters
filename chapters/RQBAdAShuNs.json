@@ -1,0 +1,149 @@
+{
+  "schemaVersion": 1,
+  "videoId": "RQBAdAShuNs",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Úvod a přehled nabitého víkendu bojových sportů"
+    },
+    {
+      "startSeconds": 55,
+      "title": "Komentáře diváků: Expanze Oktagonu a propad kvality karet po Game Changeru"
+    },
+    {
+      "startSeconds": 404,
+      "title": "Bojí se Kerim Engizek Matěje Peňáze?"
+    },
+    {
+      "startSeconds": 549,
+      "title": "Tempo turnajů Oktagonu, reklamy a reakce předplatitelů"
+    },
+    {
+      "startSeconds": 609,
+      "title": "Heroes Gate: Filip Mařík, dars choke a amatérské naděje Reinders MMA"
+    },
+    {
+      "startSeconds": 815,
+      "title": "Heroes Gate: Budinského dominance na zemi a tvrdé koleno Podzemského"
+    },
+    {
+      "startSeconds": 948,
+      "title": "Heroes Gate: Melvin Mané na body a divoká přestřelka Sunny Stamidis vs. Vůová"
+    },
+    {
+      "startSeconds": 1108,
+      "title": "Heroes Gate: Kauza nasazení zraněného Kobayashiho a profi výhra Jiřího Havla"
+    },
+    {
+      "startSeconds": 1339,
+      "title": "Heroes Gate: Trápení Kořána se Satorou a boxerská exhibice Kryštofa Nováka"
+    },
+    {
+      "startSeconds": 1460,
+      "title": "Heroes Gate: Smolný konec titulového zápasu Garaev vs. Romanjuk"
+    },
+    {
+      "startSeconds": 1571,
+      "title": "RFA 36 Prešov: Samuel Pirát Krištofič bleskově ukončil trilogii s Naruszczkou"
+    },
+    {
+      "startSeconds": 1722,
+      "title": "RFA 36: Šimo a Viszlay před limitem i chystaná karta na Královce"
+    },
+    {
+      "startSeconds": 1999,
+      "title": "Fight Night Challenge: Lakatoš vs. Guláš a výzva pro Mikuláška"
+    },
+    {
+      "startSeconds": 2099,
+      "title": "Fight Night Challenge: Skvělý box Šajbena a zranění ruky Samira"
+    },
+    {
+      "startSeconds": 2196,
+      "title": "Fight Night Challenge: Výhra Vybavenka a Tomáš Križan"
+    },
+    {
+      "startSeconds": 2273,
+      "title": "Fight Night Challenge: Filip Sulík bodoval a v ringu vyzval Roba Pukače"
+    },
+    {
+      "startSeconds": 2373,
+      "title": "Fight Night Challenge: Sporná remíza White Gypsy vs. Tyson Škop"
+    },
+    {
+      "startSeconds": 2395,
+      "title": "Fight Night Challenge: Zápas 2 na 2, prohra Cverny a konec týmových bitev"
+    },
+    {
+      "startSeconds": 2516,
+      "title": "Fight Night Challenge: Tlkanec vs. Fabšo a bodová nespokojenost"
+    },
+    {
+      "startSeconds": 2549,
+      "title": "Fight Night Challenge: Prasácký zápas Sivák vs. Mikulášek, plivání a mela v ringu"
+    },
+    {
+      "startSeconds": 2956,
+      "title": "Box na Netflixu: Fury vs. Joshua a drtivé KO Wildera od Bakoleho"
+    },
+    {
+      "startSeconds": 3004,
+      "title": "Velká vánoční soutěž o ceny z Ego Combat a atmosféra galavečera v Rijádu"
+    },
+    {
+      "startSeconds": 3130,
+      "title": "IAF a Noc Válečníků na Kladně: Rychlé KO Roberta Kovaříka a zápas Crnace"
+    },
+    {
+      "startSeconds": 3198,
+      "title": "Měsíční pauza UFC a pohled na slabší lednovou číslovanou kartu"
+    },
+    {
+      "startSeconds": 3320,
+      "title": "UFC 335: Zápas večera Adrian Yanez vs. Malcolm Wellmaker a nestárnoucí Angela Hill"
+    },
+    {
+      "startSeconds": 3422,
+      "title": "UFC 335: Montaño vs. Cavalcanti a ošklivá zlomenina ruky z kimury"
+    },
+    {
+      "startSeconds": 3466,
+      "title": "UFC 335: Justin Tafa brutálně převážil a knockoutoval Peisleyho"
+    },
+    {
+      "startSeconds": 3612,
+      "title": "UFC 335: Hadden ukončil Gutierreze a Hooperův zničující faul do slabin Padilly"
+    },
+    {
+      "startSeconds": 3737,
+      "title": "UFC 335: Zpožděné KO Damiana Piñase a debata o nováčkovi roku"
+    },
+    {
+      "startSeconds": 3925,
+      "title": "UFC 335: Brandon Moreno předvedl profesorský výkon proti Charlesi Johnsonovi"
+    },
+    {
+      "startSeconds": 4036,
+      "title": "UFC 335: Alex Pereira přežil krizovku a chladnokrevně vypnul Sergeje Pavloviče"
+    },
+    {
+      "startSeconds": 4144,
+      "title": "Kdo vyzve Alexe Pereiru: Provokující Josh Hokit, Ciryl Gane nebo Tom Aspinall?"
+    },
+    {
+      "startSeconds": 4414,
+      "title": "UFC 335: Diego Lopes sestřelil Charlese Oliveiru za 58 vteřin a vzal BMF pás"
+    },
+    {
+      "startSeconds": 4566,
+      "title": "Šachy na špici lehké váhy UFC: Gaethje, Carukjan, Volkanovski a Paddy Pimblett"
+    },
+    {
+      "startSeconds": 4666,
+      "title": "Diego Lopes hodil sluchátka po Moicanovi, charitativní pás za 400 tisíc dolarů a závěr"
+    }
+  ],
+  "generatedAt": "2026-12-14T12:26:38Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true
+}
