@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "videoId": "gY4iO-xaTEk",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Hasan's Insane Escalation Over an Asmongold Mention"
+    },
+    {
+      "startSeconds": 134,
+      "title": "Hasan Denies the Kaya Dog Shock Collar Allegations"
+    },
+    {
+      "startSeconds": 235,
+      "title": "Hasan Rants About xQc and Brothel Drama"
+    },
+    {
+      "startSeconds": 324,
+      "title": "Asmongold Asks Grok AI Why Hasan Shocked His Dog"
+    },
+    {
+      "startSeconds": 425,
+      "title": "Grok Breaks Down the Hasan Dog Controversy"
+    },
+    {
+      "startSeconds": 535,
+      "title": "Hasan's Double Standards on Crime and Race"
+    },
+    {
+      "startSeconds": 644,
+      "title": "Hasan Glazing a Terrorist Manifesto"
+    },
+    {
+      "startSeconds": 755,
+      "title": "Hasan Calls the Attack a False Flag"
+    },
+    {
+      "startSeconds": 942,
+      "title": "Hasan Fights His Own Chat Over Making Everything About Himself"
+    },
+    {
+      "startSeconds": 1015,
+      "title": "Hasan Perma-Bans a 43-Month Subscriber Over Tucker Carlson"
+    }
+  ],
+  "generatedAt": "2026-12-14T16:55:58Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true
+}
