@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "videoId": "HchyMFXqvus",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Sam Altman Introduces OpenAI Skydive"
+    },
+    {
+      "startSeconds": 64,
+      "title": "Ari Weinstein, Ryan Hileman & Luke Miles on Skydive"
+    },
+    {
+      "startSeconds": 142,
+      "title": "Playing 2048 at Superhuman Speed"
+    },
+    {
+      "startSeconds": 199,
+      "title": "Drafting an Absurd Email in Gmail"
+    },
+    {
+      "startSeconds": 278,
+      "title": "Live Excalidraw & Video Scrubbing Demo"
+    },
+    {
+      "startSeconds": 422,
+      "title": "Playing Rock-Paper-Scissors in Photo Booth"
+    },
+    {
+      "startSeconds": 473,
+      "title": "Designing a Swiss Railway Clock in Adobe Illustrator"
+    },
+    {
+      "startSeconds": 655,
+      "title": "Ryan Hileman on Chronic Pain & AI Accessibility"
+    },
+    {
+      "startSeconds": 741,
+      "title": "Steve Way & Danny Kurtzman Edit Video Hands-Free"
+    },
+    {
+      "startSeconds": 1007,
+      "title": "Tomer & Hanson Wang on Real-Time AI Safety Probes"
+    },
+    {
+      "startSeconds": 1182,
+      "title": "OSWorld Benchmarks & 300 Clicks Per Minute"
+    },
+    {
+      "startSeconds": 1318,
+      "title": "macOS Pro Rollout & Access Schedule"
+    },
+    {
+      "startSeconds": 1374,
+      "title": "Asmongold Reacts: Is Skydive Actually a Breakthrough?"
+    },
+    {
+      "startSeconds": 1433,
+      "title": "Why OpenAI Leads with Disability PR"
+    },
+    {
+      "startSeconds": 1510,
+      "title": "Becoming a Cyborg & Replacing Broken Body Parts"
+    },
+    {
+      "startSeconds": 1668,
+      "title": "Checking Reddit & Community Reactions to Skydive"
+    }
+  ],
+  "generatedAt": "2026-12-14T21:59:43Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true
+}
