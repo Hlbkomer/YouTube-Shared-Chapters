@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "videoId": "1IrBAdvuzo4",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Comedian Mocks Hasan's Toxic Fanbase at NYC DSA Event"
+    },
+    {
+      "startSeconds": 159,
+      "title": "Pegasus on Being Targeted as Hasan's Villain of the Month"
+    },
+    {
+      "startSeconds": 280,
+      "title": "Heckler Matthew Miller Confronts Hasan Over His Mansion and Grift"
+    },
+    {
+      "startSeconds": 461,
+      "title": "xQc Prompts Claude AI on Hasan's Shock Collar Controversy"
+    },
+    {
+      "startSeconds": 637,
+      "title": "Hasan Claims He Never Changed His Story on Shocking His Dog"
+    },
+    {
+      "startSeconds": 774,
+      "title": "Hasan Claims xQc Treats Claude AI Like a Slave Owner"
+    },
+    {
+      "startSeconds": 960,
+      "title": "Hasan Gets Bitter Over xQc's Viral AI Coding Stream Success"
+    },
+    {
+      "startSeconds": 1139,
+      "title": "xQc Roasts Hasan's Fake Intellectualism and Endless Scrolling"
+    },
+    {
+      "startSeconds": 1198,
+      "title": "Hasan Projects Hard Psychoanalyzing Ethan Klein's Divorce"
+    },
+    {
+      "startSeconds": 1455,
+      "title": "Hasan Accuses Ethan Klein of Blaming His Own Children"
+    },
+    {
+      "startSeconds": 1529,
+      "title": "Asmongold Clashes With PeachJars Over Adult Content on Twitch"
+    },
+    {
+      "startSeconds": 1694,
+      "title": "PeachJars Drags Asmongold's Girlfriend Kaycy Into the Drama"
+    },
+    {
+      "startSeconds": 1813,
+      "title": "Asmongold Calls Out PeachJars for Getting Weirdly Personal"
+    },
+    {
+      "startSeconds": 1955,
+      "title": "Asmongold Exposes the Hypocrisy of OnlyFans Creators Insulting Men"
+    }
+  ],
+  "generatedAt": "2026-12-14T15:48:54Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true
+}
