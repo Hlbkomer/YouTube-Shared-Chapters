@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "videoId": "Zwmw0mgGGs8",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Reacting to woman discussing rising racial resentment online"
+    },
+    {
+      "startSeconds": 46,
+      "title": "Confrontation on the train during Black History Month"
+    },
+    {
+      "startSeconds": 126,
+      "title": "Why media narratives ignore racial animus"
+    },
+    {
+      "startSeconds": 193,
+      "title": "Locker room story and the danger of generalizing race"
+    },
+    {
+      "startSeconds": 326,
+      "title": "Racial tribalism and politicians defending bad behavior"
+    },
+    {
+      "startSeconds": 401,
+      "title": "Teaching the history of slavery across global civilizations"
+    },
+    {
+      "startSeconds": 478,
+      "title": "Park interview clip arguing against integration"
+    },
+    {
+      "startSeconds": 559,
+      "title": "The double standard in social consequences"
+    },
+    {
+      "startSeconds": 625,
+      "title": "The business behind perpetual victimhood narratives"
+    },
+    {
+      "startSeconds": 705,
+      "title": "Racial flashpoints from Rodney King to George Floyd"
+    },
+    {
+      "startSeconds": 772,
+      "title": "Kyle Rittenhouse and self-defense controversies"
+    },
+    {
+      "startSeconds": 861,
+      "title": "Stopping violence by locking up repeat offenders"
+    },
+    {
+      "startSeconds": 959,
+      "title": "Why funding the justice system is a society's best investment"
+    },
+    {
+      "startSeconds": 1030,
+      "title": "Debating collective guilt vs individual accountability"
+    },
+    {
+      "startSeconds": 1122,
+      "title": "Historical quotes on crime from MLK and Malcolm X"
+    },
+    {
+      "startSeconds": 1241,
+      "title": "How cultural blind spots fuel radicalization"
+    },
+    {
+      "startSeconds": 1336,
+      "title": "The Walmart walk of shame and retail anti-theft absurdity"
+    }
+  ],
+  "generatedAt": "2026-12-14T19:27:08Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true
+}
