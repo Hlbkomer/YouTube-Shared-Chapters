@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "videoId": "rL70pnGc0uA",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Guy Turner on the Looming Machine-First Internet"
+    },
+    {
+      "startSeconds": 146,
+      "title": "Web Traffic Flips: Bots Overtake Humans Ahead of Schedule"
+    },
+    {
+      "startSeconds": 252,
+      "title": "AI Agents Expand From Browsing to Executing Purchases"
+    },
+    {
+      "startSeconds": 361,
+      "title": "How Search Engines and SEO Historically Funded the Web"
+    },
+    {
+      "startSeconds": 490,
+      "title": "AI Overviews Destroy the Publisher Click-Through Bargain"
+    },
+    {
+      "startSeconds": 615,
+      "title": "Independent Blogs and Niche Forums Face Traffic Collapse"
+    },
+    {
+      "startSeconds": 748,
+      "title": "Ad Models Break Down: Bots Do Not Buy Cookware"
+    },
+    {
+      "startSeconds": 909,
+      "title": "Why Simple Bot Blocking Fails and the Rise of AEO"
+    },
+    {
+      "startSeconds": 995,
+      "title": "Relentless Scraping Scales and the Threat to Content Creation"
+    },
+    {
+      "startSeconds": 1175,
+      "title": "Rediscovering HTTP 402: The Web's Forgotten Payment Code"
+    },
+    {
+      "startSeconds": 1275,
+      "title": "The x402 Protocol: Backing Machine-to-Machine Payments"
+    },
+    {
+      "startSeconds": 1350,
+      "title": "How Stablecoin Micropayments Replace Broken Ad Economics"
+    },
+    {
+      "startSeconds": 1471,
+      "title": "Turnpike: An x402 Paywall That Charges Bots and Leaves Humans Free"
+    }
+  ],
+  "generatedAt": "2026-12-14T01:19:25Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true
+}
