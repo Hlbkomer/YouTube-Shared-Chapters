@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "videoId": "20yownEIOzs",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Úvod a atmosféra na tiskovce Clashe v Duplexu"
+    },
+    {
+      "startSeconds": 159,
+      "title": "Clash kráčí cestou polského Fame MMA a Pudzianowski vs Marcoń"
+    },
+    {
+      "startSeconds": 216,
+      "title": "Fenomén Snakes a pozvánka na rozlučku se svobodou"
+    },
+    {
+      "startSeconds": 262,
+      "title": "První část karty: Grizly proti dvěma soupeřům a Dužda"
+    },
+    {
+      "startSeconds": 323,
+      "title": "Standa Lukeš vs Snakes a sportovní bitka Dirda vs Mikulášek"
+    },
+    {
+      "startSeconds": 520,
+      "title": "Kultovní hlášky Snakese: VIP ring, přetaktizování a rozhoupání na šupu"
+    },
+    {
+      "startSeconds": 718,
+      "title": "Staredowny 1. bloku a Vláďův skvělý komentář"
+    },
+    {
+      "startSeconds": 826,
+      "title": "Druhá část karty: Jan Rybka vs Pablo Bartoš a Karička"
+    },
+    {
+      "startSeconds": 858,
+      "title": "Tadeáš Kuběnka vs Nespokojený občan a duel Lahira vs Talianová"
+    },
+    {
+      "startSeconds": 973,
+      "title": "Bizár u mikrofonu: Sebevědomý Rybka a hvězdy ze Šla House"
+    },
+    {
+      "startSeconds": 1068,
+      "title": "Rvačka na staredownu Rybky a klidný Vláďa Kadlec"
+    },
+    {
+      "startSeconds": 1175,
+      "title": "Titulový zápas v MMA: Michal Podhorný vs Ryf"
+    },
+    {
+      "startSeconds": 1220,
+      "title": "Kdo je Kavali: Insolvence, výhrůžky a napadení Novotného"
+    },
+    {
+      "startSeconds": 1357,
+      "title": "Derniéra Lucie Sedláčkové v profi boxu"
+    },
+    {
+      "startSeconds": 1426,
+      "title": "Vyhrocený trashtalk Benda vs Kavali a tahání rodiny"
+    },
+    {
+      "startSeconds": 1667,
+      "title": "Karlos Benda ztratil nervy na staredownu a vystartoval na Kavaliho"
+    },
+    {
+      "startSeconds": 1848,
+      "title": "Proč je s Kavalim nemožné racionálně argumentovat"
+    },
+    {
+      "startSeconds": 1920,
+      "title": "Odveta Datel vs Kotlár a rozlučkový zápas Filipa Grznára s Rendysem"
+    },
+    {
+      "startSeconds": 1980,
+      "title": "Přestupová bomba: David Zamba vyzve Vaška Siváka"
+    },
+    {
+      "startSeconds": 2095,
+      "title": "Pravidla Muay Thai s lokty a avízo rozhovoru se Zambou"
+    },
+    {
+      "startSeconds": 2174,
+      "title": "Zákulisní zpráva: Tomáš Le Sy zmlátil Aleše Bejra před Duplexem"
+    },
+    {
+      "startSeconds": 2207,
+      "title": "David Zamba o životním obratu a megazápase se Sivákem"
+    },
+    {
+      "startSeconds": 2349,
+      "title": "Jarda Kotlár a Datel o hranicích a osobním beefu"
+    },
+    {
+      "startSeconds": 2448,
+      "title": "Tomáš Le Sy oznamuje tiskovce: Bejrovi jsem vysypal tři na hubu"
+    },
+    {
+      "startSeconds": 2504,
+      "title": "Staredowny: Kotlár v baretu, Rendys vs Grznár a Zamba se Sivákem"
+    },
+    {
+      "startSeconds": 2626,
+      "title": "Detailní rozbor bitky: Jak Tomáš Le Sy trefil Aleše Bejra"
+    },
+    {
+      "startSeconds": 2698,
+      "title": "Zhodnocení startovky Clashe a rovnováha mezi bizárem a sportem"
+    }
+  ],
+  "generatedAt": "2026-12-15T08:03:23Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true
+}
