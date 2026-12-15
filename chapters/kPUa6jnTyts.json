@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "videoId": "kPUa6jnTyts",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Bitcoin Trading Below Realized Price"
+    },
+    {
+      "startSeconds": 58,
+      "title": "Historical Duration Below Realized Price"
+    },
+    {
+      "startSeconds": 118,
+      "title": "The 2020 Crash Comparison and S&P 500 Drawdown"
+    },
+    {
+      "startSeconds": 254,
+      "title": "High-Volume Capitulation Wicks vs. Actual Lows"
+    },
+    {
+      "startSeconds": 368,
+      "title": "S&P 500 and Nasdaq Mirroring 2018 Midterm Trends"
+    },
+    {
+      "startSeconds": 455,
+      "title": "Hawkish Fed, Stickier Inflation, and 2018 Analog"
+    },
+    {
+      "startSeconds": 527,
+      "title": "Midterm Q4 Weakness and The Fallacy of Market Narratives"
+    },
+    {
+      "startSeconds": 637,
+      "title": "Midterm Bands and On-Chain Risk Dropping Below 0.1"
+    },
+    {
+      "startSeconds": 720,
+      "title": "Historical Four-Year Cycle Low Window (Nov to Jan)"
+    },
+    {
+      "startSeconds": 802,
+      "title": "Balanced Price Metric and DCA Strategy Below 0.3 Risk"
+    },
+    {
+      "startSeconds": 855,
+      "title": "Ethereum Breaks Multi-Year Support and Bitcoin Dominance"
+    },
+    {
+      "startSeconds": 902,
+      "title": "Fed Rate Hike Odds and S&P 500 200-Week Moving Average"
+    },
+    {
+      "startSeconds": 985,
+      "title": "US Dollar Index (DXY) Nearing 106 to 107 Target"
+    }
+  ],
+  "generatedAt": "2026-12-15T11:55:57Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true
+}
