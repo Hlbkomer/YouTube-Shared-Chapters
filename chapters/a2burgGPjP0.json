@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "videoId": "a2burgGPjP0",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "The Unforced Error of 5% Window Tint With Drugs"
+    },
+    {
+      "startSeconds": 43,
+      "title": "147 MPH Highway Chase in a Dodge Challenger"
+    },
+    {
+      "startSeconds": 152,
+      "title": "PIT Maneuver Shuts Down the High-Speed Pursuit"
+    },
+    {
+      "startSeconds": 243,
+      "title": "Suspect Dumps the Car and Flees into the Woods"
+    },
+    {
+      "startSeconds": 366,
+      "title": "Officers Pursue Armed Driver into the Treeline"
+    },
+    {
+      "startSeconds": 450,
+      "title": "Officer Casually Walks Down the Exhausted Suspect"
+    },
+    {
+      "startSeconds": 551,
+      "title": "Suspect Explains Why He Ran From the Cops"
+    },
+    {
+      "startSeconds": 647,
+      "title": "Searching the Challenger for the Mystery Box"
+    },
+    {
+      "startSeconds": 733,
+      "title": "Deputies Cut Open Thousands of Ecstasy Pills"
+    },
+    {
+      "startSeconds": 827,
+      "title": "Asmongold Roasts Zero Drug Smuggling Opsec"
+    },
+    {
+      "startSeconds": 933,
+      "title": "Suspect Tries Arguing About the Window Tint Stop"
+    },
+    {
+      "startSeconds": 968,
+      "title": "Charges, 13 Pounds of Ecstasy, and Sentencing"
+    },
+    {
+      "startSeconds": 1036,
+      "title": "Attorney Breakdown: Challenge Cops in Court, Not a Dodge"
+    },
+    {
+      "startSeconds": 1132,
+      "title": "Never Commit a Misdemeanor While Committing a Felony"
+    }
+  ],
+  "generatedAt": "2026-12-15T03:19:50Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true
+}
