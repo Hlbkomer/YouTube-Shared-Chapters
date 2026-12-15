@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "videoId": "zzgYyfk-3xM",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Demetrious Johnson's Energy and Best MMA Podcasts"
+    },
+    {
+      "startSeconds": 64,
+      "title": "Unified Rules Debate: Knees on the Ground vs Oblique Kicks"
+    },
+    {
+      "startSeconds": 175,
+      "title": "Booking RAF 16 Against Marlon Moraes After Aldo Fell Through"
+    },
+    {
+      "startSeconds": 300,
+      "title": "High School Wrestling Regrets and Camp Preparation"
+    },
+    {
+      "startSeconds": 397,
+      "title": "Can Sean O'Malley Ball Better Than Ciryl Gane?"
+    },
+    {
+      "startSeconds": 439,
+      "title": "Kalshi Odds and Locking in the Marlon Moraes Match Date"
+    },
+    {
+      "startSeconds": 514,
+      "title": "Time Off Since Merab and Timeline for Petr Yan Rematch"
+    },
+    {
+      "startSeconds": 668,
+      "title": "Why Petr Yan Is the Bantamweight GOAT"
+    },
+    {
+      "startSeconds": 767,
+      "title": "When to Hang Up the Gloves: Charles Oliveira and Izzy"
+    },
+    {
+      "startSeconds": 846,
+      "title": "Ethan Ewing's Rise and Future Mega-Fight with Payton Talbott"
+    },
+    {
+      "startSeconds": 946,
+      "title": "Frustration Over Fury vs Joshua"
+    },
+    {
+      "startSeconds": 978,
+      "title": "Scoring Dana White vs Eddie Hearn on Piers Morgan"
+    },
+    {
+      "startSeconds": 1087,
+      "title": "Pitching Zuffa Boxing and David Benavidez Locker Room Circus"
+    },
+    {
+      "startSeconds": 1195,
+      "title": "Boxing Gervonta Davis and Why Ryan Garcia Is Off the Table"
+    },
+    {
+      "startSeconds": 1282,
+      "title": "Luchador Mask Backstory and Doing Well Sodium Formula"
+    },
+    {
+      "startSeconds": 1406,
+      "title": "Tommy McMillen's Scary Night and Partying After Big Fights"
+    },
+    {
+      "startSeconds": 1547,
+      "title": "RAF Singlet Debut and Ariel's Nassau Coliseum Blunder"
+    }
+  ],
+  "generatedAt": "2026-12-15T23:44:02Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true
+}
