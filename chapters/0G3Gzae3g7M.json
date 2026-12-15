@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "videoId": "0G3Gzae3g7M",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Reacting to Larian's Divinity Community Update"
+    },
+    {
+      "startSeconds": 135,
+      "title": "Adam and Swen Escape Baldursgata Prison"
+    },
+    {
+      "startSeconds": 210,
+      "title": "Asking the Witch for Game Direction"
+    },
+    {
+      "startSeconds": 289,
+      "title": "Why Gamers Love Larian's Elaborate Bits"
+    },
+    {
+      "startSeconds": 355,
+      "title": "European vs American Game Studios"
+    },
+    {
+      "startSeconds": 439,
+      "title": "Community Update 1 & Adult Comedy in Games"
+    },
+    {
+      "startSeconds": 542,
+      "title": "Saving Nick from Being a Sheep"
+    },
+    {
+      "startSeconds": 649,
+      "title": "Lizard Biology Debates & Finding Fang's Remains"
+    },
+    {
+      "startSeconds": 742,
+      "title": "The Low-Budget Dark Ritual"
+    },
+    {
+      "startSeconds": 836,
+      "title": "Icelandic Serpents & Packing Everyone on the Boat"
+    },
+    {
+      "startSeconds": 985,
+      "title": "Larian's Massive Studio Growth with Zero Layoffs"
+    },
+    {
+      "startSeconds": 1051,
+      "title": "Throwing Writers into the Cauldron"
+    },
+    {
+      "startSeconds": 1181,
+      "title": "Swen Vincke Delivers the Real Divinity Update"
+    },
+    {
+      "startSeconds": 1216,
+      "title": "How the New Divinity Will Dwarf Baldur's Gate 3"
+    },
+    {
+      "startSeconds": 1262,
+      "title": "One Hour of Uncut Gameplay at PAX East in Boston"
+    },
+    {
+      "startSeconds": 1335,
+      "title": "Asmongold on Finally Playing Divinity: Original Sin 2"
+    }
+  ],
+  "generatedAt": "2026-12-15T21:28:46Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true
+}
