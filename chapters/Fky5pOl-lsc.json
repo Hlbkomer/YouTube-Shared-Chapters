@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "videoId": "Fky5pOl-lsc",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Dana Howell Introduces Rob Wolff"
+    },
+    {
+      "startSeconds": 42,
+      "title": "It's Not How Much You Make, It's How Much You Keep"
+    },
+    {
+      "startSeconds": 163,
+      "title": "Reading Brutal Comments from NFA Live Viewers"
+    },
+    {
+      "startSeconds": 239,
+      "title": "The $3.2 Million Ledger Drain Horror Story"
+    },
+    {
+      "startSeconds": 323,
+      "title": "The Hidden Danger of Cloud-Synced Google Authenticator"
+    },
+    {
+      "startSeconds": 389,
+      "title": "Devastating Wallet Drain Stories and Rob's Own $17.5K Loss"
+    },
+    {
+      "startSeconds": 454,
+      "title": "Fake Captchas, Clipboard Exploits, and Sneaky Malware Traps"
+    },
+    {
+      "startSeconds": 518,
+      "title": "How Modern Hackers Target High-Income Crypto Wallets"
+    },
+    {
+      "startSeconds": 563,
+      "title": "Diversifying Storage Across Hardware, Custody, and ETFs"
+    },
+    {
+      "startSeconds": 648,
+      "title": "Tackling Capital Gains Taxes Through Legal Minimization"
+    },
+    {
+      "startSeconds": 706,
+      "title": "Real Estate Cost Segregation: 100% First-Year Write-Offs"
+    },
+    {
+      "startSeconds": 825,
+      "title": "How Cost Segregation Studies Split Property Value"
+    },
+    {
+      "startSeconds": 912,
+      "title": "The Nuclear Option: Moving to Puerto Rico Under Act 60"
+    },
+    {
+      "startSeconds": 967,
+      "title": "Puerto Rico's Insane 1957 Property Tax Valuation Rule"
+    },
+    {
+      "startSeconds": 1036,
+      "title": "Assembling Your Act 60 Team and Meeting Charity Requirements"
+    },
+    {
+      "startSeconds": 1088,
+      "title": "Diversify Your Cold Storage and Secure Your Gains"
+    }
+  ],
+  "generatedAt": "2026-12-15T21:11:40Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true
+}
