@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "videoId": "zWbahUuzMvU",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Prompting AI to Build a Roach Defense Game"
+    },
+    {
+      "startSeconds": 98,
+      "title": "AI Swarm Begins Coding Roach Raid"
+    },
+    {
+      "startSeconds": 343,
+      "title": "Unleashing 20 Parallel AI Agents"
+    },
+    {
+      "startSeconds": 523,
+      "title": "Fixing Title Screen Text and Outlines"
+    },
+    {
+      "startSeconds": 676,
+      "title": "Adding SNES 16-Bit Chiptune Soundtrack"
+    },
+    {
+      "startSeconds": 940,
+      "title": "Implementing Full-Screen and Controls"
+    },
+    {
+      "startSeconds": 1070,
+      "title": "First Roach Raid Gameplay Test"
+    },
+    {
+      "startSeconds": 1097,
+      "title": "Debugging Game Crashes and Window Closures"
+    },
+    {
+      "startSeconds": 1366,
+      "title": "Brainstorming Roach Souls Game Mechanics"
+    },
+    {
+      "startSeconds": 1722,
+      "title": "Ordering the AI Voice Assistant to Mute"
+    },
+    {
+      "startSeconds": 1844,
+      "title": "Testing Roach Raid with Upgrades and Dash"
+    },
+    {
+      "startSeconds": 1993,
+      "title": "Calculating How Much AI Game Dev Costs"
+    },
+    {
+      "startSeconds": 2145,
+      "title": "Pitching Streamer Vampire Survivors Character Abilities"
+    },
+    {
+      "startSeconds": 2535,
+      "title": "Browser Game Release Philosophy and Kai Cenat Rumors"
+    },
+    {
+      "startSeconds": 2715,
+      "title": "Defeating the Roach King Boss"
+    },
+    {
+      "startSeconds": 2930,
+      "title": "Setting Up a New Game Build with Image Prompts"
+    },
+    {
+      "startSeconds": 3137,
+      "title": "AI Assistant Goes Silent and Gets Reset"
+    },
+    {
+      "startSeconds": 3241,
+      "title": "Prompting the Save Kaya Hasan Parody Game"
+    },
+    {
+      "startSeconds": 3409,
+      "title": "20 Agents Constructing the Studio and Boss Fight"
+    },
+    {
+      "startSeconds": 3551,
+      "title": "Fixing Local Launch Issues and Button Links"
+    },
+    {
+      "startSeconds": 3692,
+      "title": "Playing the Save Kaya Button Slap Game"
+    },
+    {
+      "startSeconds": 3827,
+      "title": "Adding Custom Shock Animations and Sound Effects"
+    },
+    {
+      "startSeconds": 3962,
+      "title": "Testing the Final Save Kaya Build"
+    }
+  ],
+  "generatedAt": "2026-12-15T13:19:45Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true
+}
