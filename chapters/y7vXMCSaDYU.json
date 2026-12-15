@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "videoId": "y7vXMCSaDYU",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Dana White vs Eddie Hearn revives the classic MMA vs boxing debate"
+    },
+    {
+      "startSeconds": 189,
+      "title": "Ariel defends his boxing fandom and previews the weekend fallout"
+    },
+    {
+      "startSeconds": 301,
+      "title": "Anthony Joshua vs Tyson Fury completely falls below expectations"
+    },
+    {
+      "startSeconds": 433,
+      "title": "Turki Alalshikh spending 150 million dollars with zero ROI"
+    },
+    {
+      "startSeconds": 504,
+      "title": "UFC 335 delivers with Diego Lopes and Alex Pereira knockouts"
+    },
+    {
+      "startSeconds": 604,
+      "title": "Why Dana White walked away as the real winner of the weekend"
+    },
+    {
+      "startSeconds": 799,
+      "title": "Dana walking out early on the fight without facing backlash"
+    },
+    {
+      "startSeconds": 895,
+      "title": "Did Eddie Hearn or the boxing fan base take the biggest loss"
+    },
+    {
+      "startSeconds": 1105,
+      "title": "Tyson Fury admitting in the locker room he did not care"
+    },
+    {
+      "startSeconds": 1237,
+      "title": "Debating realistic expectations for washed heavyweight icons"
+    },
+    {
+      "startSeconds": 1505,
+      "title": "The lack of closure and empty atmosphere inside the stadium"
+    },
+    {
+      "startSeconds": 1727,
+      "title": "UFC full-card depth vs top-heavy boxing undercards"
+    }
+  ],
+  "generatedAt": "2026-12-15T01:05:07Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true
+}
