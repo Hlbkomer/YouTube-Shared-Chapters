@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "videoId": "EE1TzFApLnY",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Classic WoW players are going broke on raid consumables"
+    },
+    {
+      "startSeconds": 90,
+      "title": "Blizzard mass buffs item levels and jacks up repair costs"
+    },
+    {
+      "startSeconds": 136,
+      "title": "Why Classic raid mechanics were meant to be simple"
+    },
+    {
+      "startSeconds": 265,
+      "title": "40-man vs 20-man: Individual responsibility and boss runbacks"
+    },
+    {
+      "startSeconds": 470,
+      "title": "Top PvPers wiping on raid bosses is a huge red flag"
+    },
+    {
+      "startSeconds": 545,
+      "title": "Why hard content works in OSRS but failed in Lost Ark"
+    },
+    {
+      "startSeconds": 675,
+      "title": "Lost Ark's downfall: Extreme raid gatekeeping and pass/fail wipes"
+    },
+    {
+      "startSeconds": 750,
+      "title": "Cataclysm's fatal flaw: One player mistake wiping the entire raid"
+    },
+    {
+      "startSeconds": 930,
+      "title": "Good devs empower player agency, bad devs punish it"
+    },
+    {
+      "startSeconds": 998,
+      "title": "Stop trying to turn Classic WoW into Retail"
+    },
+    {
+      "startSeconds": 1055,
+      "title": "Hardcore raiders should create their own challenges"
+    },
+    {
+      "startSeconds": 1215,
+      "title": "Video games don't need to cater to the top 1%"
+    },
+    {
+      "startSeconds": 1300,
+      "title": "When raiding isn't fun, the player base quits"
+    },
+    {
+      "startSeconds": 1380,
+      "title": "Specific bonus damage stats repeat New World and Diablo 4 mistakes"
+    },
+    {
+      "startSeconds": 1505,
+      "title": "MMO players don't actually want horizontal progression"
+    }
+  ],
+  "generatedAt": "2026-12-15T16:26:28Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true
+}
