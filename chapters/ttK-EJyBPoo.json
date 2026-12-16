@@ -1,0 +1,181 @@
+{
+  "schemaVersion": 1,
+  "videoId": "ttK-EJyBPoo",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Roach Souls Design Document and Core Mechanics"
+    },
+    {
+      "startSeconds": 102,
+      "title": "Prompting AI for Roach Souls Visual Targets"
+    },
+    {
+      "startSeconds": 216,
+      "title": "Persistent Mode and Generating Style Prototypes"
+    },
+    {
+      "startSeconds": 422,
+      "title": "Lowering Graphical Fidelity and Morrowind UI Design"
+    },
+    {
+      "startSeconds": 644,
+      "title": "Dark Gothic Bloodborne Aesthetic Direction"
+    },
+    {
+      "startSeconds": 842,
+      "title": "Muted Earth Tones and Pantry Framing"
+    },
+    {
+      "startSeconds": 970,
+      "title": "Juxtaposing Low-Poly Models with Lumen Lighting"
+    },
+    {
+      "startSeconds": 1095,
+      "title": "Warm Golden Backlight and Carapace Shield Concept"
+    },
+    {
+      "startSeconds": 1237,
+      "title": "Roach Family Backstory and the Three Brothers"
+    },
+    {
+      "startSeconds": 1420,
+      "title": "Aura of Rot Boss and Attic Rat Mechanics"
+    },
+    {
+      "startSeconds": 1521,
+      "title": "Fraying the Carapace Shield and Needle Weapon"
+    },
+    {
+      "startSeconds": 1741,
+      "title": "Replacing the Scarf with Folded Roach Wings"
+    },
+    {
+      "startSeconds": 1947,
+      "title": "Comparing N64 to Twilight Princess Pixelation"
+    },
+    {
+      "startSeconds": 2150,
+      "title": "Tutorial Brother Fights and Brutal Mother Cutscene"
+    },
+    {
+      "startSeconds": 2549,
+      "title": "Refining Six-Legged Silhouette and Windblown Scarf"
+    },
+    {
+      "startSeconds": 2834,
+      "title": "Blender to Unreal Engine 5 Pipeline Plan"
+    },
+    {
+      "startSeconds": 3075,
+      "title": "Blueprints vs Visual Studio C++ Compiler Dilemma"
+    },
+    {
+      "startSeconds": 3291,
+      "title": "Unreal Engine Startup Hangs and Agent Status Updates"
+    },
+    {
+      "startSeconds": 3684,
+      "title": "AI Status Spam and Context Window Fatigue"
+    },
+    {
+      "startSeconds": 3834,
+      "title": "Boss Lineup: Grasshopper, Window Wasp, and Sink Spider"
+    },
+    {
+      "startSeconds": 4125,
+      "title": "Monitoring Token Usage and Shutting Down Backseaters"
+    },
+    {
+      "startSeconds": 4518,
+      "title": "First Playable Preview: Amber Scuttle in Engine"
+    },
+    {
+      "startSeconds": 4663,
+      "title": "Upscaling the Pantry Environment to Cathedral Scale"
+    },
+    {
+      "startSeconds": 4834,
+      "title": "Increasing Roach Movement Speed and Step Frequency"
+    },
+    {
+      "startSeconds": 4954,
+      "title": "Angling Kitchen Overhead Light into Cracked Door"
+    },
+    {
+      "startSeconds": 5297,
+      "title": "Removing the Scarf from the 3D Model"
+    },
+    {
+      "startSeconds": 5590,
+      "title": "Pulling Back the Camera and Refining Door Lighting"
+    },
+    {
+      "startSeconds": 5854,
+      "title": "Swarming Multiple Agents for Faster Builds"
+    },
+    {
+      "startSeconds": 5951,
+      "title": "Setting Default Sprint Speed and Floating Dust Moters"
+    },
+    {
+      "startSeconds": 6333,
+      "title": "Expanding the Lit Combat Arena Floor"
+    },
+    {
+      "startSeconds": 6595,
+      "title": "Aligning God Rays from Kitchen Door Crack"
+    },
+    {
+      "startSeconds": 7293,
+      "title": "Restarting Fresh AI Chat for Amber Scuttle Dev"
+    },
+    {
+      "startSeconds": 7505,
+      "title": "Clearing Up Excessive Fairy-Like Dust Particles"
+    },
+    {
+      "startSeconds": 7751,
+      "title": "Configuring Unarmed Spawn for the Protagonist"
+    },
+    {
+      "startSeconds": 8046,
+      "title": "Spawning the Burning Cigarette Butt Brother Roach"
+    },
+    {
+      "startSeconds": 8254,
+      "title": "Boss Damage Types and IRL Roach on Belly Final Boss"
+    },
+    {
+      "startSeconds": 8431,
+      "title": "Adjusting the Cigarette Butt to a WW1 Bayonet Stance"
+    },
+    {
+      "startSeconds": 8662,
+      "title": "Pigeon Ending Cutscene and New Game Plus Roach Cycle"
+    },
+    {
+      "startSeconds": 9190,
+      "title": "Switching Cigarette Grip to a Two-Handed Lance"
+    },
+    {
+      "startSeconds": 9569,
+      "title": "Implementing Basic Punch Attacks and Longer Cigarette"
+    },
+    {
+      "startSeconds": 9879,
+      "title": "Spawning Older Brother Roach and Hidden Shadow Roach"
+    },
+    {
+      "startSeconds": 10189,
+      "title": "Aligning Enemy Roach Angles and Shadow Depth"
+    },
+    {
+      "startSeconds": 10383,
+      "title": "Inspecting the Five-Roach Pantry Standoff and Renaming Project"
+    }
+  ],
+  "generatedAt": "2026-12-16T19:15:41Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true
+}
