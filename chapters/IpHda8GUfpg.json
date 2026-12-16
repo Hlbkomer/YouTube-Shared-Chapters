@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "videoId": "IpHda8GUfpg",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Kentucky State Police Pursuit of a Kia K5"
+    },
+    {
+      "startSeconds": 68,
+      "title": "Sovereign Citizen Driving vs Traveling Logic"
+    },
+    {
+      "startSeconds": 127,
+      "title": "Asmongold Confused by the Kia KN Logo"
+    },
+    {
+      "startSeconds": 165,
+      "title": "Drivers Failing to Pull Over for Emergency Sirens"
+    },
+    {
+      "startSeconds": 247,
+      "title": "Speeding 75 MPH Across Residential Lawns"
+    },
+    {
+      "startSeconds": 336,
+      "title": "The 2-Minute Window to Evade Police"
+    },
+    {
+      "startSeconds": 412,
+      "title": "Smashing Through the Farm Gate into a Stone Wall"
+    },
+    {
+      "startSeconds": 490,
+      "title": "Suspects Down in the Grass After High-Speed Wreck"
+    },
+    {
+      "startSeconds": 587,
+      "title": "Questioning Single-Lane Underpass Infrastructure"
+    },
+    {
+      "startSeconds": 612,
+      "title": "Car Begins Smoking as Injured Driver Cries Out"
+    },
+    {
+      "startSeconds": 778,
+      "title": "Patrol Car Catches Fire While Trooper Secures Rifle"
+    },
+    {
+      "startSeconds": 881,
+      "title": "Vehicle Engulfed in Flames and 70g of Meth Found"
+    },
+    {
+      "startSeconds": 964,
+      "title": "Poor Crash Test Ratings on the Kia K5"
+    },
+    {
+      "startSeconds": 1010,
+      "title": "Trooper Rescues Suspects Despite Crashing His Own Car"
+    }
+  ],
+  "generatedAt": "2026-12-16T22:00:56Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true
+}
