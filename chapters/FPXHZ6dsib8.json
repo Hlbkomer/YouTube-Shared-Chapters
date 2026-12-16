@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "videoId": "FPXHZ6dsib8",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Hasan Reacts to xQc Vibe Coding Meta"
+    },
+    {
+      "startSeconds": 110,
+      "title": "Sugar Glider vs Polar Bear: Why Developers Fear AI"
+    },
+    {
+      "startSeconds": 199,
+      "title": "Hasan on GTA 6 vs AI Slop and Studio Pre-Planning"
+    },
+    {
+      "startSeconds": 280,
+      "title": "Is xQc's AI Stream Just Rage-Prompting Robots?"
+    },
+    {
+      "startSeconds": 323,
+      "title": "The Dark Souls Analogy: Streamer Appeal vs The Game"
+    },
+    {
+      "startSeconds": 434,
+      "title": "The Extrapolation Argument: AI Acceleration & Astra"
+    },
+    {
+      "startSeconds": 514,
+      "title": "Prince of Persia Rotoscoping vs AI Motion Capture"
+    },
+    {
+      "startSeconds": 583,
+      "title": "Hasan Calls AI Games Dogshit (Azeroth Survivors)"
+    },
+    {
+      "startSeconds": 698,
+      "title": "Normalizing AI: Asmon's Fable Prediction"
+    },
+    {
+      "startSeconds": 833,
+      "title": "Hasan's Chat Debates GPU Burn and Streamer Metas"
+    },
+    {
+      "startSeconds": 888,
+      "title": "Arguing Against Ghosts: Nobody Thinks xQc Made GTA"
+    },
+    {
+      "startSeconds": 962,
+      "title": "The Gambo Accusation & Learning Macromedia Flash at 24 FPS"
+    },
+    {
+      "startSeconds": 1057,
+      "title": "Hasan Reacts to Asmongold Making a Game About Him"
+    },
+    {
+      "startSeconds": 1091,
+      "title": "The Shock Collar Meme and Internet Legacy"
+    }
+  ],
+  "generatedAt": "2026-12-16T14:30:32Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true
+}
