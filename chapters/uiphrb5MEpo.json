@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "videoId": "uiphrb5MEpo",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Fury vs. Joshua does 21M on Netflix: Ranking all combat sports events"
+    },
+    {
+      "startSeconds": 134,
+      "title": "Is Netflix happy with 21 million viewers compared to Jake Paul's numbers?"
+    },
+    {
+      "startSeconds": 254,
+      "title": "Predicting the viewership numbers for Jake Paul vs. Canelo Álvarez"
+    },
+    {
+      "startSeconds": 396,
+      "title": "Canelo's ringcraft vs. Jake Paul: Instant knockout or 10-round torture?"
+    },
+    {
+      "startSeconds": 494,
+      "title": "Why Jake Paul vs. Anthony Joshua was more entertaining than Fury vs. Joshua"
+    },
+    {
+      "startSeconds": 557,
+      "title": "Mastering the fight game: How Jake Paul elevates opponents and sells tension"
+    },
+    {
+      "startSeconds": 647,
+      "title": "Calling out Chael Sonnen: Friday fight nights work on Netflix"
+    },
+    {
+      "startSeconds": 699,
+      "title": "MVP's huge win with Ronda Rousey vs. Gina Carano drawing 17M viewers"
+    },
+    {
+      "startSeconds": 767,
+      "title": "Fury vs. Joshua viewership matches Netflix NFL Thanksgiving broadcast"
+    },
+    {
+      "startSeconds": 866,
+      "title": "Comparing boxing viewership to MLB Field of Dreams and the Home Run Derby"
+    },
+    {
+      "startSeconds": 933,
+      "title": "Can mega-fight economics survive without Saudi Arabian money?"
+    },
+    {
+      "startSeconds": 966,
+      "title": "Jake Paul and Nakisa Bidarian proving success without Saudi backing"
+    }
+  ],
+  "generatedAt": "2026-12-16T01:25:02Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true
+}
