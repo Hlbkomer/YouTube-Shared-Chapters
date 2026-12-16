@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "videoId": "QI2aWILuORk",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Konec kariéry po prohře s Crkoněm na PML"
+    },
+    {
+      "startSeconds": 124,
+      "title": "Emoce a dojemné reakce fanoušků po odchodu do důchodu"
+    },
+    {
+      "startSeconds": 185,
+      "title": "Zákulisní jednání a změna postoje ke Clash of the Stars"
+    },
+    {
+      "startSeconds": 270,
+      "title": "Vyhrocená tiskovka v Duplexu a produkce Clashe"
+    },
+    {
+      "startSeconds": 328,
+      "title": "Přijetí bitvy s Vaškem Sivákem bez váhání"
+    },
+    {
+      "startSeconds": 429,
+      "title": "Pravidla se Sivákem: Thajský box v desítkách a sázka na klinč"
+    },
+    {
+      "startSeconds": 488,
+      "title": "Další sportovní nabídky v Clashi a plány na MMA"
+    },
+    {
+      "startSeconds": 562,
+      "title": "Životní výplata v řádu stovek tisíc korun"
+    },
+    {
+      "startSeconds": 631,
+      "title": "Sezení u stolu s Kotlárem, Datlem, Rendysem a Grznárem"
+    },
+    {
+      "startSeconds": 735,
+      "title": "Od vyhazovače v Duplexu až po střed pozornosti na pódiu"
+    },
+    {
+      "startSeconds": 804,
+      "title": "Nárůst sledujících na Instagramu a obrovská podpora lidí"
+    },
+    {
+      "startSeconds": 874,
+      "title": "Příprava v Thajsku a tréninkový kemp v Dracula Gymu"
+    },
+    {
+      "startSeconds": 977,
+      "title": "Kontakt s Patrikem Záděrou a sparingy v Praze"
+    },
+    {
+      "startSeconds": 1042,
+      "title": "Paradox nejsportovnějšího zápasu v bizarní organizaci"
+    },
+    {
+      "startSeconds": 1092,
+      "title": "Dotazy Herohero: Kdo byl na tiskovce největší degeš"
+    },
+    {
+      "startSeconds": 1172,
+      "title": "Legendární převážení o 13 kg: Spontánní kouzlo okamžiku"
+    },
+    {
+      "startSeconds": 1255,
+      "title": "Červená kukla od Boy Scout Cookies a plot twist kult"
+    },
+    {
+      "startSeconds": 1327,
+      "title": "Shánění sponzorů a tvrdý režim bez Vánoc kvůli Sivákovi"
+    },
+    {
+      "startSeconds": 1435,
+      "title": "Práce stavbyvedoucího a Blízcí přátelé na Instagramu"
+    },
+    {
+      "startSeconds": 1515,
+      "title": "Zákulisí na koncertu Posse Click a bezprostřední přijetí"
+    },
+    {
+      "startSeconds": 1638,
+      "title": "Nahrávání rapového EP a předávání emocí skrz hudbu"
+    },
+    {
+      "startSeconds": 1723,
+      "title": "Předzápasový rituál: Mongolské válečné písně, The HU a Heilung"
+    },
+    {
+      "startSeconds": 1800,
+      "title": "Koučink Honzy Nováka a skládání nového trenérského týmu"
+    },
+    {
+      "startSeconds": 1860,
+      "title": "Osobní poděkování a vzkaz pro věrné fanoušky"
+    }
+  ],
+  "generatedAt": "2026-12-16T08:06:16Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true
+}
