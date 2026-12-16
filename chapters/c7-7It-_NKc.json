@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "videoId": "c7-7It-_NKc",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Sam Altman on Theo Von and Universal Basic Wealth"
+    },
+    {
+      "startSeconds": 67,
+      "title": "Asmongold Revisits His Past Predictions on UBI"
+    },
+    {
+      "startSeconds": 123,
+      "title": "Do Humans Want Future Agency or Just Daily Purpose?"
+    },
+    {
+      "startSeconds": 201,
+      "title": "Sam Altman Proposes Giving Everyone 1 Trillion AI Tokens"
+    },
+    {
+      "startSeconds": 277,
+      "title": "Why the AI Token Economy Thought Experiment Exposes Human Value"
+    },
+    {
+      "startSeconds": 368,
+      "title": "Twitter Meltdowns Over AI Data Centers vs Trees"
+    },
+    {
+      "startSeconds": 433,
+      "title": "Sam Altman's PR Strategy and OpenAI Becoming Closed"
+    },
+    {
+      "startSeconds": 528,
+      "title": "Explaining the AI Token Economy Through Path of Exile Bartering"
+    },
+    {
+      "startSeconds": 628,
+      "title": "Tech Billionaires vs BPD Artists Deciding Humanity's Future"
+    },
+    {
+      "startSeconds": 711,
+      "title": "1900s Anti-Electricity Propaganda and Neuralink CAD Breakthroughs"
+    },
+    {
+      "startSeconds": 764,
+      "title": "Challenging Chat: What Happens When AI Replaces All Human Work?"
+    },
+    {
+      "startSeconds": 858,
+      "title": "Debating Chat on Human Greed and Post-Labor Realities"
+    }
+  ],
+  "generatedAt": "2026-12-16T22:18:00Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true
+}
