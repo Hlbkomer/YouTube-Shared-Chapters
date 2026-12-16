@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "videoId": "rtaFFFncURA",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Tokyo Comic-Con Trip and Flow Machine Manga Debut"
+    },
+    {
+      "startSeconds": 147,
+      "title": "Japanese Fan Love and Dismissing Rizin Rumors"
+    },
+    {
+      "startSeconds": 248,
+      "title": "How Coaching His Son Led to Competing in RAF"
+    },
+    {
+      "startSeconds": 461,
+      "title": "Choosing Merab Dvalishvili Over TJ Dillashaw"
+    },
+    {
+      "startSeconds": 584,
+      "title": "Wrestling at Lightweight and Walk-Around Weight"
+    },
+    {
+      "startSeconds": 697,
+      "title": "Training Camp Routine and Balancing Family Priorities"
+    },
+    {
+      "startSeconds": 811,
+      "title": "Folkstyle vs Freestyle and Strategy Against Merab"
+    },
+    {
+      "startSeconds": 909,
+      "title": "Wrestling with His Son and Staying Committed to Grappling"
+    },
+    {
+      "startSeconds": 987,
+      "title": "RAF Contract Plans and Potential Henry Cejudo Rematch"
+    },
+    {
+      "startSeconds": 1102,
+      "title": "Breaking Down Merab Dvalishvili: Speed vs Relentless Pressure"
+    },
+    {
+      "startSeconds": 1177,
+      "title": "Surprise at RAF Success and Nonstop Fighter Matches"
+    },
+    {
+      "startSeconds": 1305,
+      "title": "Losing Fighter Mystique and How Stakes Have Changed"
+    },
+    {
+      "startSeconds": 1600,
+      "title": "Previewing Mike Perry vs Jorge Masvidal"
+    },
+    {
+      "startSeconds": 1634,
+      "title": "Oliveira vs Holloway Backlash and Charles Oliveira KO Concerns"
+    },
+    {
+      "startSeconds": 1951,
+      "title": "Should Israel Adesanya Keep Fighting After Roman Kopylov?"
+    },
+    {
+      "startSeconds": 2077,
+      "title": "Alex Pereira Surviving and Knocking Out Sergei Pavlovich"
+    },
+    {
+      "startSeconds": 2124,
+      "title": "Advice to Josh Hokit on Developing Fundamentals Before Title Fights"
+    },
+    {
+      "startSeconds": 2387,
+      "title": "Dana White vs Eddie Hearn Zuffa Boxing Debate Breakdown"
+    },
+    {
+      "startSeconds": 2647,
+      "title": "The Jensen Huang Nvidia Hearing Analogy"
+    },
+    {
+      "startSeconds": 2704,
+      "title": "Why Grounded Knees to the Head Should Be Legal in MMA"
+    },
+    {
+      "startSeconds": 2779,
+      "title": "Ariel Helwani on Mighty Mouse Return and Sean O'Malley Next"
+    }
+  ],
+  "generatedAt": "2026-12-16T00:51:25Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true
+}
