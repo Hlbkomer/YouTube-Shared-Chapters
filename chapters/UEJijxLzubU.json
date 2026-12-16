@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "videoId": "UEJijxLzubU",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Jake Paul and Cédric Doumbé face off ahead of Dubai showdown"
+    },
+    {
+      "startSeconds": 86,
+      "title": "Outdrawing Fury vs Joshua and Canelo super-fight aspirations"
+    },
+    {
+      "startSeconds": 152,
+      "title": "Cédric laughs off Jake vs Canelo and Anthony Joshua"
+    },
+    {
+      "startSeconds": 245,
+      "title": "Is Jake Paul a real fighter or a boxing circus?"
+    },
+    {
+      "startSeconds": 422,
+      "title": "Jake bets his purse and vows retirement if he loses to Doumbé"
+    },
+    {
+      "startSeconds": 613,
+      "title": "Cédric breaks down Jake's resume from Tommy Fury to Mike Tyson"
+    },
+    {
+      "startSeconds": 765,
+      "title": "Cédric admits he hasn't watched a single Jake Paul fight"
+    },
+    {
+      "startSeconds": 943,
+      "title": "Jake on tuning Doumbé out and planning highlight clips"
+    },
+    {
+      "startSeconds": 1011,
+      "title": "Kalshi prediction market breakdown"
+    },
+    {
+      "startSeconds": 1082,
+      "title": "Jake addresses Tyson Fury callout and future plans"
+    },
+    {
+      "startSeconds": 1118,
+      "title": "Jake and Cédric ask AI to predict who wins the fight"
+    },
+    {
+      "startSeconds": 1265,
+      "title": "Weight disparity, chin checks, and sparring partner Toton"
+    },
+    {
+      "startSeconds": 1424,
+      "title": "Recovering from broken jaw and the quest to become world champion"
+    },
+    {
+      "startSeconds": 1533,
+      "title": "Jake responds to Viddal Riley cruiserweight title callout"
+    },
+    {
+      "startSeconds": 1590,
+      "title": "Eddie Hearn vs Dana White and Ali Revival Act concerns"
+    },
+    {
+      "startSeconds": 1703,
+      "title": "Official fight predictions and retirement stakes"
+    },
+    {
+      "startSeconds": 1780,
+      "title": "Ariel analyzes Kalshi betting lines and massive weight difference"
+    }
+  ],
+  "generatedAt": "2026-12-16T00:17:44Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true
+}
