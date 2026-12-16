@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "videoId": "6Hs9vYTJVv8",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Chad Bronstein in Studio and RAF's Breakout Year"
+    },
+    {
+      "startSeconds": 64,
+      "title": "Addressing Mismatch Criticisms: Khamzat Chimaev vs. Rashad Evans"
+    },
+    {
+      "startSeconds": 216,
+      "title": "Sean O'Malley, Demetrious Johnson and RAF's Family-First Appeal"
+    },
+    {
+      "startSeconds": 327,
+      "title": "Nassau Coliseum Card Preview: Sadulaev vs. Hidlay and Hulk Hogan Lore"
+    },
+    {
+      "startSeconds": 438,
+      "title": "What Really Happened During the Abu Dhabi Hotel Brawl"
+    },
+    {
+      "startSeconds": 590,
+      "title": "Saba Bolkvadze's 5-Match Deal and Umar Nurmagomedov's Return"
+    },
+    {
+      "startSeconds": 677,
+      "title": "Responding to Dana White's Criticism Over Promotion Security"
+    },
+    {
+      "startSeconds": 767,
+      "title": "UFC Relationship and Swarms of Fighters Reaching Out to Compete"
+    },
+    {
+      "startSeconds": 887,
+      "title": "Dillon Danis' Future and Loyalty to Real American Freestyle"
+    },
+    {
+      "startSeconds": 920,
+      "title": "Etihad Arena Sellout and Scaling to 30 Events Per Year"
+    },
+    {
+      "startSeconds": 1000,
+      "title": "International Expansion: Canada Plans and Chasing GSP and Rory MacDonald"
+    },
+    {
+      "startSeconds": 1089,
+      "title": "Bo Nickal vs. Yoel Romero at 195 lbs"
+    },
+    {
+      "startSeconds": 1200,
+      "title": "Booking Cain Velasquez vs. Ciryl Gane in Fresno"
+    },
+    {
+      "startSeconds": 1331,
+      "title": "Merab Dvalishvili vs. Demetrious Johnson and Julianna Peña vs. Cris Cyborg"
+    },
+    {
+      "startSeconds": 1399,
+      "title": "Negotiating With Josh Hokit for Fresno"
+    },
+    {
+      "startSeconds": 1462,
+      "title": "Arman Tsarukyan, Colby Covington and Raul Rosas Jr. vs. Jimmie Rivera"
+    },
+    {
+      "startSeconds": 1528,
+      "title": "FOX Nation Partnership, Cable TV Expansion and World Cup Visibility"
+    },
+    {
+      "startSeconds": 1652,
+      "title": "Jacob Kasper, Chad Gable Talks and Cross-Promotion Flexibility"
+    },
+    {
+      "startSeconds": 1803,
+      "title": "The Bo Nickal Dilemma: Finding Crossover Competitors"
+    },
+    {
+      "startSeconds": 1868,
+      "title": "Taking RAF to Times Square With Beat the Streets"
+    }
+  ],
+  "generatedAt": "2026-12-16T23:26:05Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true
+}
