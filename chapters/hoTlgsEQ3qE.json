@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "videoId": "hoTlgsEQ3qE",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Chase DeMoor Misfits title fight preview"
+    },
+    {
+      "startSeconds": 77,
+      "title": "BKFC contract dispute and title stripping drama"
+    },
+    {
+      "startSeconds": 167,
+      "title": "BKFC delaying medical therapy checks"
+    },
+    {
+      "startSeconds": 200,
+      "title": "Stepping into Misfits Boxing after 11-month layoff"
+    },
+    {
+      "startSeconds": 266,
+      "title": "Face-off reaction to Chase DeMoor"
+    },
+    {
+      "startSeconds": 347,
+      "title": "Old-school fighter take on influencer boxing circus"
+    },
+    {
+      "startSeconds": 458,
+      "title": "Launching The Arlovski Method fitness program"
+    },
+    {
+      "startSeconds": 557,
+      "title": "Inspiring pediatric cancer patients"
+    },
+    {
+      "startSeconds": 611,
+      "title": "Backlash over Anthony Rumble Johnson interview"
+    },
+    {
+      "startSeconds": 735,
+      "title": "Clarifying Rumble Johnson comments and celebrating life"
+    },
+    {
+      "startSeconds": 814,
+      "title": "Surviving three cancer battles and kidney surgeries"
+    },
+    {
+      "startSeconds": 960,
+      "title": "Daily detox routine and oncology checkups"
+    },
+    {
+      "startSeconds": 1041,
+      "title": "UFC return hopes and texting Dana White"
+    },
+    {
+      "startSeconds": 1130,
+      "title": "Ariel relives his terrified 2008 interview with Andrei"
+    },
+    {
+      "startSeconds": 1232,
+      "title": "Tim Sylvia hunting invitation"
+    },
+    {
+      "startSeconds": 1287,
+      "title": "David Feldman and BKFC communication breakdown"
+    },
+    {
+      "startSeconds": 1332,
+      "title": "Addressing callout from Alex Pereira coach Plinio Cruz"
+    },
+    {
+      "startSeconds": 1364,
+      "title": "Ben Rothwell taking the BKFC title shot"
+    },
+    {
+      "startSeconds": 1458,
+      "title": "Ariel reflects on Andrei resilience and La Vita e Bella"
+    }
+  ],
+  "generatedAt": "2026-12-16T22:51:43Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true
+}
