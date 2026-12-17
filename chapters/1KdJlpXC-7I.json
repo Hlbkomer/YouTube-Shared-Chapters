@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "videoId": "1KdJlpXC-7I",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Ariel Welcomes Michelle Montague to The MMA Show"
+    },
+    {
+      "startSeconds": 100,
+      "title": "Florida Bass Fishing and Family Kayak Roots"
+    },
+    {
+      "startSeconds": 169,
+      "title": "Addressing the Backlash Over Jacqueline Cavalcanti UFC 335 Injury"
+    },
+    {
+      "startSeconds": 377,
+      "title": "Hearing the Gruesome Arm Snap and Joe Rogan Octagon Interview"
+    },
+    {
+      "startSeconds": 488,
+      "title": "Explaining the Cageside Celebration Shot with Kayla Harrison"
+    },
+    {
+      "startSeconds": 640,
+      "title": "Responding to Jacqueline Cavalcanti Calling for an Immediate Rematch"
+    },
+    {
+      "startSeconds": 765,
+      "title": "Breaking Down the Technique Behind the Kimura Sweep"
+    },
+    {
+      "startSeconds": 870,
+      "title": "Refusing to Fight ATT Teammates Bea Malecki and Kayla Harrison"
+    },
+    {
+      "startSeconds": 994,
+      "title": "Finding MMA at 20 After Seeing Ronda Rousey on YouTube"
+    },
+    {
+      "startSeconds": 1128,
+      "title": "Waikato Rugby Career and Snapping Her Leg Before the Black Ferns"
+    },
+    {
+      "startSeconds": 1284,
+      "title": "Growing Up on a 300-Cow Dairy Farm and Origin of The Wild One"
+    },
+    {
+      "startSeconds": 1430,
+      "title": "Headbutting a Drunk Man Who Refused to Let Go of Her Hand"
+    },
+    {
+      "startSeconds": 1487,
+      "title": "Getting Stranded in Russia During COVID and Moving to ATT"
+    },
+    {
+      "startSeconds": 1541,
+      "title": "Vigilant Lifeguard Duties at Disney World Water Parks"
+    },
+    {
+      "startSeconds": 1627,
+      "title": "Managing the Viking Kayaks Factory Before the Freak Fire"
+    },
+    {
+      "startSeconds": 1689,
+      "title": "Making the Drive to City Kickboxing for Sparring Rounds"
+    },
+    {
+      "startSeconds": 1727,
+      "title": "Bonding with Kayla Harrison over Weird Farmer Strength"
+    },
+    {
+      "startSeconds": 1875,
+      "title": "Kayla Harrison Fighting Future and Pitching a Bachelorette Dating Show"
+    },
+    {
+      "startSeconds": 2082,
+      "title": "Calling Out Julianna Peña or Luana Santos for Next Matchup"
+    },
+    {
+      "startSeconds": 2194,
+      "title": "Holding Zero Animosity in Fight Sport and Final Thoughts"
+    }
+  ],
+  "generatedAt": "2026-12-17T00:16:25Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true
+}
