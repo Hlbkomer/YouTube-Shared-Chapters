@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "videoId": "aUk_y-41bqs",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Ztichlé G MMA a sesazení Jakuba Jíry"
+    },
+    {
+      "startSeconds": 165,
+      "title": "Projekt Clash Rankings a sestavení karty Clash 18"
+    },
+    {
+      "startSeconds": 221,
+      "title": "Zrod zápasu Vašek Sivák vs. David Zambaqa"
+    },
+    {
+      "startSeconds": 289,
+      "title": "Dohra Sivák vs. Mikulášek a možná odveta v Clashi"
+    },
+    {
+      "startSeconds": 403,
+      "title": "Václav Mikulášek vs. Fero Dirda: trash talk a čistý box"
+    },
+    {
+      "startSeconds": 524,
+      "title": "František Dirda jako objev roku na bojové scéně"
+    },
+    {
+      "startSeconds": 579,
+      "title": "Spolupromotér Standa Lukeš vs. Snakes"
+    },
+    {
+      "startSeconds": 702,
+      "title": "Projekty z Like House: Lahíra vs. Taliánová a plány pro Apex"
+    },
+    {
+      "startSeconds": 780,
+      "title": "Vyjednávání s Nikolou Lauberovou o Apexu 2"
+    },
+    {
+      "startSeconds": 845,
+      "title": "Karlos Benda vyvedený z míry a vyhrocený staredown s Kavalim"
+    },
+    {
+      "startSeconds": 952,
+      "title": "Výhrůžky nožem a nevhodný obsah na mobilu Marca Cavaliho"
+    },
+    {
+      "startSeconds": 1064,
+      "title": "Rozlučka Lucky Sedláčkové s Ewou Brodnickou a chystaný dokument"
+    },
+    {
+      "startSeconds": 1281,
+      "title": "Derniéra Filipa Grznára: odveta o titul s Rendou Blahovským"
+    },
+    {
+      "startSeconds": 1519,
+      "title": "Komentátorský posun Vládi Kadlece na tiskovkách"
+    },
+    {
+      "startSeconds": 1575,
+      "title": "Jak virální převážení Davida Zambaqa vedlo ke smlouvě s Clashem"
+    },
+    {
+      "startSeconds": 1728,
+      "title": "Potyčka s Alešem Bejrem u výtahu v Duplexu bez živého přenosu"
+    },
+    {
+      "startSeconds": 1951,
+      "title": "Nastavení pravidel na Le Sy vs. Bejr a eliminace diskvalifikace"
+    },
+    {
+      "startSeconds": 2095,
+      "title": "Le Syho ambice na profi zápas po Bejrovi a náročný režim"
+    },
+    {
+      "startSeconds": 2266,
+      "title": "Váhový rozdíl v kleci: Le Syho 75 kg vs. Bejrova stovka"
+    },
+    {
+      "startSeconds": 2355,
+      "title": "Dotaz z Herohero: Jak vznikají soupeři pro Karlose Bendu"
+    },
+    {
+      "startSeconds": 2469,
+      "title": "Smluvní stopka na výplatu za okamžité odklepání po vzoru Veselého"
+    },
+    {
+      "startSeconds": 2503,
+      "title": "Potenciální přestup Dana Škvora po konci v Oktagonu"
+    },
+    {
+      "startSeconds": 2557,
+      "title": "Srovnání platů bojovníků v Clashi a v Oktagonu"
+    },
+    {
+      "startSeconds": 2721,
+      "title": "Otázka na tělo: Kdo dostal historicky nejvyšší výplatu v Clashi?"
+    },
+    {
+      "startSeconds": 2776,
+      "title": "Závěrečné slovo a pozvánka na turnaj Clash 18"
+    }
+  ],
+  "generatedAt": "2026-12-17T12:01:41Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true
+}
