@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "videoId": "X8SByEC57OA",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Trying Out Vibe Coding with GPT-6.3 Astra"
+    },
+    {
+      "startSeconds": 68,
+      "title": "The Uncanny Limits of Prompting AI Games"
+    },
+    {
+      "startSeconds": 125,
+      "title": "Why AI Won't Just Generate Elden Ring 2"
+    },
+    {
+      "startSeconds": 191,
+      "title": "Automating Junior Devs with Senior AI Agents"
+    },
+    {
+      "startSeconds": 235,
+      "title": "The Industry Crisis of Pulling Up the Career Ladder"
+    },
+    {
+      "startSeconds": 301,
+      "title": "Legacy Game Dev Vocabulary Is Still King"
+    },
+    {
+      "startSeconds": 393,
+      "title": "AI Is a Force Multiplier, Not a Magic Wand"
+    },
+    {
+      "startSeconds": 413,
+      "title": "Escanor vs Meliodas and Escaping the AI Slop Label"
+    },
+    {
+      "startSeconds": 458,
+      "title": "The Made in China Stigma Shift in Modern Gaming"
+    },
+    {
+      "startSeconds": 501,
+      "title": "Why Trying to Make a Game Made Me Less of a Doomer"
+    },
+    {
+      "startSeconds": 543,
+      "title": "Young Creators with Free Time Will Master AI Workflows"
+    },
+    {
+      "startSeconds": 579,
+      "title": "Killing Creative Gatekeeping for Solo Developers"
+    },
+    {
+      "startSeconds": 675,
+      "title": "Historical Tech Disruption: Blacksmiths and Painters"
+    },
+    {
+      "startSeconds": 753,
+      "title": "Bypassing Venture Capital and Publisher Gatekeepers"
+    },
+    {
+      "startSeconds": 790,
+      "title": "Prioritizing the Final Product Over the Process"
+    },
+    {
+      "startSeconds": 862,
+      "title": "Human-Made Art Becoming Boutique Performance"
+    },
+    {
+      "startSeconds": 916,
+      "title": "Democratizing Game Creation Across the World"
+    },
+    {
+      "startSeconds": 963,
+      "title": "Human Slop vs AI Slop and the Path to Mastery"
+    },
+    {
+      "startSeconds": 1030,
+      "title": "Why Lowering Barriers to Creation Changes Everything"
+    }
+  ],
+  "generatedAt": "2026-12-18T13:30:42Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true
+}
