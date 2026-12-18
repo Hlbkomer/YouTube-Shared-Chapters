@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "videoId": "4LYxqk8wX9Q",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Úvod a predstavenie témy"
+    },
+    {
+      "startSeconds": 37,
+      "title": "Vyriešila umelá inteligencia Riemannovu hypotézu?"
+    },
+    {
+      "startSeconds": 106,
+      "title": "Reakcia Richarda Kollára na bleskové tempo vedeckých prelomov"
+    },
+    {
+      "startSeconds": 139,
+      "title": "Prečo bola Riemannova hypotéza považovaná za najťažší problém"
+    },
+    {
+      "startSeconds": 236,
+      "title": "Tri šokujúce matematické prelomy v priebehu jediného dňa"
+    },
+    {
+      "startSeconds": 402,
+      "title": "Vysvetlenie Riemannovej hypotézy pre laikov cez zeta funkciu a nuly"
+    },
+    {
+      "startSeconds": 588,
+      "title": "Prečo je hypotéza kľúčová pre prvočísla a stovky ďalších viet"
+    },
+    {
+      "startSeconds": 653,
+      "title": "Kto je matematik Levent Alpöge a ako postupoval s modelom Claude"
+    },
+    {
+      "startSeconds": 755,
+      "title": "Programovací jazyk Lean a 17 miliónov riadkov formálneho dôkazu"
+    },
+    {
+      "startSeconds": 854,
+      "title": "Dekódovanie nečitateľného kódu a prvé mapy štruktúry dôkazu"
+    },
+    {
+      "startSeconds": 960,
+      "title": "Paralela s hekovaním: Syntéza poznania a hľadanie matematického exploitu"
+    },
+    {
+      "startSeconds": 1123,
+      "title": "Koniec ľudského overovania a nástup nekonečne dlhých dôkazov"
+    },
+    {
+      "startSeconds": 1235,
+      "title": "Matematika ako prírodná veda závislá od fyzických strojov"
+    },
+    {
+      "startSeconds": 1311,
+      "title": "Nová rola matematikov a otázka prideľovania vedeckých grantov"
+    },
+    {
+      "startSeconds": 1560,
+      "title": "Koniec čítania kódu a rýchly nástup AI do chémie či farmakológie"
+    },
+    {
+      "startSeconds": 1786,
+      "title": "Teoretický výskum v matematike a technológie neviditeľnosti"
+    },
+    {
+      "startSeconds": 1950,
+      "title": "Autonómny výskum umelej inteligencie bez ľudského autora"
+    },
+    {
+      "startSeconds": 2028,
+      "title": "Keď padnú veľké problémy: Presun benchmarkov k tvorbe nových hypotéz"
+    },
+    {
+      "startSeconds": 2207,
+      "title": "Civilizačné riziká: Poučenie zo zlyhania regulácie sociálnych sietí"
+    },
+    {
+      "startSeconds": 2327,
+      "title": "Metafora nálezu neznámych mimozemských technológií na Marse"
+    },
+    {
+      "startSeconds": 2499,
+      "title": "Nezadržateľné tempo zmien a obavy o svet ďalšej generácie"
+    },
+    {
+      "startSeconds": 2541,
+      "title": "Prečo AI nevyrieši tunel Branisko, hoci zvládne najťažšiu matematiku"
+    },
+    {
+      "startSeconds": 2612,
+      "title": "Kniha AI vaša nová superschopnosť a záver relácie"
+    }
+  ],
+  "generatedAt": "2026-12-18T01:21:29Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true
+}
