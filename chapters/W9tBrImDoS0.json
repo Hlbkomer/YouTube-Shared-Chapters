@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "videoId": "W9tBrImDoS0",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Preview: Anthony Joshua win & Peter Fury's first time in Lviv, Ukraine"
+    },
+    {
+      "startSeconds": 108,
+      "title": "Six-hour drive from Poland, Ukrainian churches & midnight curfew"
+    },
+    {
+      "startSeconds": 210,
+      "title": "Training Daniel Lapin & Team Usyk's hospitality"
+    },
+    {
+      "startSeconds": 349,
+      "title": "Why Peter still coaches at 58 for the love of boxing"
+    },
+    {
+      "startSeconds": 407,
+      "title": "Mutual respect with Oleksandr Usyk after coaching Rico"
+    },
+    {
+      "startSeconds": 505,
+      "title": "Breaking down Daniel Lapin's talent & areas to improve"
+    },
+    {
+      "startSeconds": 556,
+      "title": "Faith, politics & Peter's thoughts on the Russia-Ukraine war"
+    },
+    {
+      "startSeconds": 705,
+      "title": "Peter's unfiltered take on AI, Apple & losing our freedoms"
+    },
+    {
+      "startSeconds": 898,
+      "title": "Martin Bakole beating Deontay Wilder & Wilder's future at cruiserweight"
+    },
+    {
+      "startSeconds": 1084,
+      "title": "Anthony Joshua's win, Murat Gassiev next & AJ's twilight years"
+    },
+    {
+      "startSeconds": 1255,
+      "title": "Why Agit Kabayel will be the next undisputed heavyweight champion"
+    },
+    {
+      "startSeconds": 1345,
+      "title": "Lviv rooftop tour & attending 7 AM mass in Poland"
+    }
+  ],
+  "generatedAt": "2026-12-18T21:06:29Z",
+  "model": "gemini-helium",
+  "searchGrounded": true
+}
