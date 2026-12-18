@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "videoId": "OG0eYkKI7hY",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Opening Roach Souls in Unreal and organizing project files"
+    },
+    {
+      "startSeconds": 295,
+      "title": "Asking the AI to honestly rate his game (8 out of 10)"
+    },
+    {
+      "startSeconds": 450,
+      "title": "Designing the Blighttown-inspired kitchen level and quizzing the AI"
+    },
+    {
+      "startSeconds": 619,
+      "title": "Brainstorming enemy types: ants, flies, and roly polies"
+    },
+    {
+      "startSeconds": 956,
+      "title": "AI deploys 10 agents to build the kitchen floor"
+    },
+    {
+      "startSeconds": 1100,
+      "title": "Adding Dark Souls parry and 300-style lunge attacks"
+    },
+    {
+      "startSeconds": 1428,
+      "title": "Teaching the AI what aura means for the level design"
+    },
+    {
+      "startSeconds": 1619,
+      "title": "Roasting chat's daddy jokes and checking AI usage limits"
+    },
+    {
+      "startSeconds": 1908,
+      "title": "Unkillable pigeon boss, undead rat ideas, and 3D vs 2D"
+    },
+    {
+      "startSeconds": 2240,
+      "title": "Dreaming of a mech game and FromSoftware making Zelda or Berserk"
+    },
+    {
+      "startSeconds": 2645,
+      "title": "Restoring the roach's needle and cracked carapace shield"
+    },
+    {
+      "startSeconds": 2724,
+      "title": "Pitching a Berserk-style anime intro and roasting Demon Slayer"
+    },
+    {
+      "startSeconds": 3022,
+      "title": "First live playtest of the kitchen floor build in Unreal"
+    },
+    {
+      "startSeconds": 3283,
+      "title": "Brutal feedback: cutting double jump, adding a grasshopper boss, and darkening lights"
+    },
+    {
+      "startSeconds": 3602,
+      "title": "Cupboard door continuity and bumping the swarm to 50 AI agents"
+    },
+    {
+      "startSeconds": 3974,
+      "title": "Fixing kitchen prop scale and complaining about PoE2 Cyclone nerfs"
+    },
+    {
+      "startSeconds": 4209,
+      "title": "Explaining the entire unhinged Roach Souls story and pigeon epilogue"
+    },
+    {
+      "startSeconds": 4877,
+      "title": "Playtesting the darker kitchen build and beating the grasshopper boss"
+    },
+    {
+      "startSeconds": 5172,
+      "title": "Finding out the game used over 734 million AI tokens"
+    },
+    {
+      "startSeconds": 5321,
+      "title": "Planning a real-time debug panel and why AI will spark new game devs"
+    }
+  ],
+  "generatedAt": "2026-12-18T20:32:29Z",
+  "model": "gemini-helium",
+  "searchGrounded": true
+}
