@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "videoId": "wk7oDig41LY",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Eddie Hearn on His Wild Welcome & Press Conference in Accra, Ghana"
+    },
+    {
+      "startSeconds": 100,
+      "title": "Azumah Nelson's Legacy & Ghana's Massive Boxing Potential"
+    },
+    {
+      "startSeconds": 276,
+      "title": "Jarrell Miller vs. Tony Yoka & The WBA Heavyweight Title Picture"
+    },
+    {
+      "startSeconds": 404,
+      "title": "Spencer Brown Teasing Tyson Fury Rematch & AJ Not Getting Credit"
+    },
+    {
+      "startSeconds": 563,
+      "title": "Anthony Joshua's Options After Beating Fury & No Strings Attached"
+    },
+    {
+      "startSeconds": 755,
+      "title": "Dana White & Nick Khan Leaving AJ vs. Fury Early, Jason Statham Exchange"
+    },
+    {
+      "startSeconds": 866,
+      "title": "Eddie Hearn Explodes at 'Clueless' Dana White Over Monopoly Comments"
+    },
+    {
+      "startSeconds": 935,
+      "title": "Deontay Wilder's Loss & Why He Needs to Retire Now"
+    },
+    {
+      "startSeconds": 1061,
+      "title": "Facing Fury's Backers & Frank Warren After Cardiff"
+    },
+    {
+      "startSeconds": 1106,
+      "title": "Matchroom Sale Reports, KKR/CVC Interest & £2 Billion Valuation"
+    },
+    {
+      "startSeconds": 1368,
+      "title": "Did Eddie Hearn Reject TKO & Ari Emanuel's Offer to Buy Matchroom?"
+    },
+    {
+      "startSeconds": 1418,
+      "title": "Young Ghanaian Fan's Viral Message About Eddie Hearn & Dana White"
+    }
+  ],
+  "generatedAt": "2026-12-18T20:59:16Z",
+  "model": "gemini-helium",
+  "searchGrounded": true
+}
