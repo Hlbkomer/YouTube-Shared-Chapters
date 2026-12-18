@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "videoId": "KcWG7Mo1CuU",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Úvod a Pukačovy dojmy z turnaje Fight Night Challenge"
+    },
+    {
+      "startSeconds": 191,
+      "title": "Výhra Filipa Sulíka na FNC a jeho boxerská výzva Robovi"
+    },
+    {
+      "startSeconds": 441,
+      "title": "Sivák vs. Mikulášek a pozápasová potyčka na FNC"
+    },
+    {
+      "startSeconds": 552,
+      "title": "Pirátova výzva Sivákovi na RFA a kauza s titulkem Shorties"
+    },
+    {
+      "startSeconds": 881,
+      "title": "Alex Pereira knockoutoval Sergeje Pavloviče na UFC 335"
+    },
+    {
+      "startSeconds": 1004,
+      "title": "Robovy zkušenosti s váhou: Zápas s Kinclem a adaptace těla"
+    },
+    {
+      "startSeconds": 1341,
+      "title": "Diego Lopes bleskově zničil Charlese Oliveiru o BMF titul"
+    },
+    {
+      "startSeconds": 1542,
+      "title": "Rytmus vs. Majk Spirit na FNC a fenomén vyprodaných hal"
+    },
+    {
+      "startSeconds": 1700,
+      "title": "Bizarní snové zápasy: Leoš Mareš vs. Babiš a fotbalisté"
+    },
+    {
+      "startSeconds": 1792,
+      "title": "UFC spekulace: Turnaj na vyřazené letadlové lodi"
+    },
+    {
+      "startSeconds": 1893,
+      "title": "Šílená obvinění Deontaye Wildera a Robova bizarní historka"
+    },
+    {
+      "startSeconds": 2036,
+      "title": "Sivák v Clashi proti Zambovi a úpadek jeho kariéry"
+    },
+    {
+      "startSeconds": 2186,
+      "title": "Může UFC nacpat pět titulových zápasů na jednu kartu?"
+    },
+    {
+      "startSeconds": 2299,
+      "title": "Návrat legend: Jorge Masvidal vs. Mike Perry v UFC"
+    },
+    {
+      "startSeconds": 2509,
+      "title": "Titulová bitva na Oktagonu: Mochamed Machaev vs. Jonas Mågård"
+    },
+    {
+      "startSeconds": 2677,
+      "title": "Proč Robo Pukač vynechá turnaj Oktagonu v O2 areně"
+    },
+    {
+      "startSeconds": 2721,
+      "title": "Češi a Slováci v KSW: Štefan Vojčák a Josef Štummer o titul"
+    }
+  ],
+  "generatedAt": "2026-12-18T11:33:15Z",
+  "model": "gemini-3.8-flash",
+  "searchGrounded": true
+}
