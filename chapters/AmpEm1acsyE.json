@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "videoId": "AmpEm1acsyE",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Nux Taku Reacts to SmugAlana Enraging Twitter Adult Creators"
+    },
+    {
+      "startSeconds": 44,
+      "title": "TesterUp Sponsor Read"
+    },
+    {
+      "startSeconds": 94,
+      "title": "Rev says desu Breaks Down the SmugAlana Situation"
+    },
+    {
+      "startSeconds": 157,
+      "title": "Dan Clancy Resigns as Twitch CEO and PeachJars Reacts"
+    },
+    {
+      "startSeconds": 362,
+      "title": "Nux Rants on Twitch Selective Enforcement and Advertiser Boycotts"
+    },
+    {
+      "startSeconds": 484,
+      "title": "Adult Creators Attack SmugAlana and Compare VTubers to Sex Workers"
+    },
+    {
+      "startSeconds": 629,
+      "title": "Pulling Up Logged-Out Twitch and Calling Out Linktree Bios"
+    },
+    {
+      "startSeconds": 706,
+      "title": "Unhinged Replies Blaming Israel and Calling VTuber Fans Predators"
+    },
+    {
+      "startSeconds": 770,
+      "title": "Exposing the Hypocrisy of OnlyFans Creators Defending PeachJars"
+    },
+    {
+      "startSeconds": 934,
+      "title": "The Double Standard Over Hasan Shaming Asmongold's Girlfriend"
+    },
+    {
+      "startSeconds": 968,
+      "title": "SmugAlana's Critics Claim She Is Failing as a Streamer"
+    }
+  ],
+  "generatedAt": "2026-12-19T15:13:03Z",
+  "model": "gemini-helium",
+  "searchGrounded": true
+}
