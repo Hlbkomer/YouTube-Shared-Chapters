@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "videoId": "7Ji6DXvUjQc",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "A wild school bus chase begins"
+    },
+    {
+      "startSeconds": 74,
+      "title": "Taking the bus off-road into a cornfield"
+    },
+    {
+      "startSeconds": 146,
+      "title": "Back on the road and the stop sign checkmate"
+    },
+    {
+      "startSeconds": 201,
+      "title": "Miss Sunshine stories and dodging cops"
+    },
+    {
+      "startSeconds": 325,
+      "title": "First spike strips fail as air unit joins"
+    },
+    {
+      "startSeconds": 401,
+      "title": "Unbothered lawnmower guy and K9 unit talk"
+    },
+    {
+      "startSeconds": 506,
+      "title": "Cemetery close call and smoke screen tactics"
+    },
+    {
+      "startSeconds": 620,
+      "title": "Threading the needle between the trees"
+    },
+    {
+      "startSeconds": 674,
+      "title": "Mad Max aerial view through the fields"
+    },
+    {
+      "startSeconds": 705,
+      "title": "The Silver Bullet gets sacrificed"
+    },
+    {
+      "startSeconds": 860,
+      "title": "Cutting back onto the road with insane control"
+    },
+    {
+      "startSeconds": 955,
+      "title": "Dodging stop sticks and frustrating the police"
+    },
+    {
+      "startSeconds": 1140,
+      "title": "Cops start getting tilted at each other"
+    },
+    {
+      "startSeconds": 1271,
+      "title": "Lone pickup truck chases him into a ditch"
+    },
+    {
+      "startSeconds": 1415,
+      "title": "Dodging even more spike strips in the dust"
+    },
+    {
+      "startSeconds": 1559,
+      "title": "Air One tracks him through another field"
+    },
+    {
+      "startSeconds": 1628,
+      "title": "Missing the sticks and driving cops insane"
+    },
+    {
+      "startSeconds": 1788,
+      "title": "Hood latch fails and ends the legendary chase"
+    },
+    {
+      "startSeconds": 1865,
+      "title": "Surrendering peacefully at gunpoint"
+    },
+    {
+      "startSeconds": 1958,
+      "title": "Chad Murdock's identity, charges, and sentence"
+    },
+    {
+      "startSeconds": 2074,
+      "title": "Narrator breakdown of the school bus chase"
+    },
+    {
+      "startSeconds": 2111,
+      "title": "Reading the funniest YouTube comments"
+    }
+  ],
+  "generatedAt": "2026-12-19T13:32:49Z",
+  "model": "gemini-helium",
+  "searchGrounded": true
+}
