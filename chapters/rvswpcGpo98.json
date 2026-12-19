@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "videoId": "rvswpcGpo98",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Starting Silver Palace & Picking Asmon and Kai"
+    },
+    {
+      "startSeconds": 195,
+      "title": "The Evermore Airship Ceremony & Royal Award"
+    },
+    {
+      "startSeconds": 512,
+      "title": "Playing as the Sister & Investigating the Airship"
+    },
+    {
+      "startSeconds": 825,
+      "title": "Queen Agoria Assassination Attempt & Airship Attack"
+    },
+    {
+      "startSeconds": 1005,
+      "title": "First Combat Tutorial & Learning to Parry"
+    },
+    {
+      "startSeconds": 1301,
+      "title": "Airship Crash & Sister's Apparent Death"
+    },
+    {
+      "startSeconds": 1605,
+      "title": "Three Years Later: Arriving in Sylvania"
+    },
+    {
+      "startSeconds": 1864,
+      "title": "Memoir Bar & Meeting Chief Inspector Lauren"
+    },
+    {
+      "startSeconds": 2116,
+      "title": "Werewolf Fight & Unlocking Team Swaps"
+    },
+    {
+      "startSeconds": 2441,
+      "title": "The Nameless Ashes Case & Mind Palace"
+    },
+    {
+      "startSeconds": 2834,
+      "title": "Meeting Pixie & Fighting Street Gangsters"
+    },
+    {
+      "startSeconds": 3180,
+      "title": "Returning to the Office & Dream Sequence Chase"
+    },
+    {
+      "startSeconds": 3599,
+      "title": "Assistant Interviews: Miss 49, Red Rose & Ashley"
+    },
+    {
+      "startSeconds": 4265,
+      "title": "First Gacha Pulls & Character Previews"
+    },
+    {
+      "startSeconds": 4489,
+      "title": "Mail Rewards & Getting Goth Girl Cordelia"
+    },
+    {
+      "startSeconds": 4600,
+      "title": "Limited Banner Pulls & Redeeming Codes"
+    },
+    {
+      "startSeconds": 5107,
+      "title": "200-Spin Gacha Session Begins"
+    },
+    {
+      "startSeconds": 5461,
+      "title": "Pushing Pity & Winning the 50/50"
+    },
+    {
+      "startSeconds": 6167,
+      "title": "Pulling Gracia & Testing Her Combat"
+    },
+    {
+      "startSeconds": 6735,
+      "title": "Going Three for Three on the Limited Banner"
+    },
+    {
+      "startSeconds": 7280,
+      "title": "Leveling Up Duplicates & Checking Constellations"
+    },
+    {
+      "startSeconds": 7550,
+      "title": "Winning the Legendary Horse Mount"
+    },
+    {
+      "startSeconds": 7926,
+      "title": "Pulling the Wheelchair Girl & Completing the Roster"
+    },
+    {
+      "startSeconds": 8228,
+      "title": "Testing the Wheelchair Character in Combat"
+    },
+    {
+      "startSeconds": 8542,
+      "title": "Testing Cinderella & Checking Out the New Horse"
+    }
+  ],
+  "generatedAt": "2026-12-19T01:49:55Z",
+  "model": "gemini-helium",
+  "searchGrounded": true
+}
