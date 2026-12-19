@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "videoId": "eL15X6JSObE",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Reakce na kritiku Ondřeje Novotného z MMA Letem Světem"
+    },
+    {
+      "startSeconds": 54,
+      "title": "Rozdíl mezi projekty MMA Shorties a BD Breakdown"
+    },
+    {
+      "startSeconds": 250,
+      "title": "Vyjádření Novotného k promu Oktagonu a hodnocení Oktagonu 100"
+    },
+    {
+      "startSeconds": 667,
+      "title": "Obhajoba clickbaitů, reklam a fungování webu"
+    },
+    {
+      "startSeconds": 966,
+      "title": "Proč Shorties píšou o bizáru a Clashi"
+    },
+    {
+      "startSeconds": 1218,
+      "title": "Vyvolávání konfliktů, kauza Drákula a dvojí metr Oktagonu"
+    },
+    {
+      "startSeconds": 1448,
+      "title": "Jak to bylo se slibovaným rozhovorem s Ondřejem Novotným"
+    },
+    {
+      "startSeconds": 1723,
+      "title": "Running joke s Radimovými kartičkami a blokace na Instagramu"
+    },
+    {
+      "startSeconds": 1800,
+      "title": "Proč Novotný nechodí do podcastů jako k Mariánovi"
+    },
+    {
+      "startSeconds": 1906,
+      "title": "Narážky na Zajíčkovou, komentáře a proč obsah tvoří publikum"
+    },
+    {
+      "startSeconds": 2037,
+      "title": "Proč Bartoš natočil reakci sám a vztah k Novotnému"
+    },
+    {
+      "startSeconds": 2116,
+      "title": "Mazání komentářů, clickbaitová náhledovka a pozvánka na KSW"
+    }
+  ],
+  "generatedAt": "2026-12-19T08:14:56Z",
+  "model": "gemini-helium",
+  "searchGrounded": true
+}
