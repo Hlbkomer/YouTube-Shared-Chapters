@@ -1,0 +1,125 @@
+{
+  "schemaVersion": 1,
+  "videoId": "Ghu6Od2nCuA",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Introduction: Celebrating Engineers & the AI Era"
+    },
+    {
+      "startSeconds": 204,
+      "title": "Claude Code vs. Claude Platform Engineering"
+    },
+    {
+      "startSeconds": 288,
+      "title": "Claude Writing 100% of Claude Code's Code"
+    },
+    {
+      "startSeconds": 442,
+      "title": "Letting Go of Hand-Coding & the History of Abstraction"
+    },
+    {
+      "startSeconds": 1094,
+      "title": "Voice Mode, Projects, Tag & Duet Workflows"
+    },
+    {
+      "startSeconds": 1506,
+      "title": "Will AI Atrophy Human Skills? (Accelerando & Personal Life)"
+    },
+    {
+      "startSeconds": 1755,
+      "title": "A Day in the Life of an Anthropic Engineer"
+    },
+    {
+      "startSeconds": 2215,
+      "title": "Attention Fragmentation & Designing Claude Code Projects"
+    },
+    {
+      "startSeconds": 2682,
+      "title": "From Idea to Merged PR Without Touching the Keyboard"
+    },
+    {
+      "startSeconds": 2896,
+      "title": "When Non-Engineers Build More Software Than Engineers"
+    },
+    {
+      "startSeconds": 3290,
+      "title": "Multi-Agent Systems, Dynamic Workflows & Agent Topologies"
+    },
+    {
+      "startSeconds": 4049,
+      "title": "The Bitter Lesson & Unshipping Claude Code"
+    },
+    {
+      "startSeconds": 4245,
+      "title": "Why Engineers Stopped Reading the Code"
+    },
+    {
+      "startSeconds": 4766,
+      "title": "How Anthropic Hiring & Interviews Have Changed"
+    },
+    {
+      "startSeconds": 4822,
+      "title": "Career Advice for 18-Year-Olds in the Age of AI"
+    },
+    {
+      "startSeconds": 5125,
+      "title": "Competitors: Gemini 4 Neon, GPT 6.3 Astra & Desktop Apps"
+    },
+    {
+      "startSeconds": 5309,
+      "title": "Benchmarks, Loss Curves, Evals & Prompt Injection Defense"
+    },
+    {
+      "startSeconds": 5709,
+      "title": "Conspiracy Theories: Does Anthropic Nerf Models?"
+    },
+    {
+      "startSeconds": 5949,
+      "title": "What Makes a Model a Masterpiece: Vibes vs. Evals"
+    },
+    {
+      "startSeconds": 6209,
+      "title": "Safety, Refusals & Defense in Depth Against Rogue Swarms"
+    },
+    {
+      "startSeconds": 6772,
+      "title": "Automating Yourself Away & Why More Work Appears"
+    },
+    {
+      "startSeconds": 7183,
+      "title": "Advice for Software Engineers & Mathematicians Worried About AI"
+    },
+    {
+      "startSeconds": 7456,
+      "title": "Harness Engineering: Model vs. Harness & Memory"
+    },
+    {
+      "startSeconds": 7909,
+      "title": "Best Programming Language for AI: Rust, TypeScript & Lean"
+    },
+    {
+      "startSeconds": 8005,
+      "title": "Rewriting Claude's API in Rust & Zero-Cost Migrations"
+    },
+    {
+      "startSeconds": 8306,
+      "title": "Does Claude Understand Beautiful Code?"
+    },
+    {
+      "startSeconds": 8588,
+      "title": "Consciousness, Intelligence & Anthropomorphizing AI"
+    },
+    {
+      "startSeconds": 8698,
+      "title": "The Next 1,000 Years: Printing Press Analogy & Space"
+    },
+    {
+      "startSeconds": 9183,
+      "title": "Closing Thoughts & Donald Knuth Quote"
+    }
+  ],
+  "generatedAt": "2026-12-20T22:06:15Z",
+  "model": "gemini-helium",
+  "searchGrounded": true
+}
