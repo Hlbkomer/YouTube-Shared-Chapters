@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "videoId": "HId0toETv4E",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Video Overview: New Twitch CEO, Hasan & Ethan Klein Leaks"
+    },
+    {
+      "startSeconds": 75,
+      "title": "Twitch CEO Stephen Gillet Asked to Unban Destiny & Ban Hasan"
+    },
+    {
+      "startSeconds": 238,
+      "title": "Hasan Reacts to Kotaku Article & Ban Hammer Talk"
+    },
+    {
+      "startSeconds": 343,
+      "title": "Hasan Stops Himself From Laughing at CEO Tweet"
+    },
+    {
+      "startSeconds": 409,
+      "title": "Stephen Gillet Shows Off Burnt Peanut Christmas Plushie"
+    },
+    {
+      "startSeconds": 570,
+      "title": "Burnt Peanut Reacts to Plushie & Asks CEO About Slurs"
+    },
+    {
+      "startSeconds": 732,
+      "title": "Gillet Explains His Plans to Change Twitch Fast"
+    },
+    {
+      "startSeconds": 838,
+      "title": "Asmongold Reacts & Calls Stephen Gillet a Guy's Guy"
+    },
+    {
+      "startSeconds": 958,
+      "title": "CEO Dismisses Twitter Backlash With COD Lobby Comparison"
+    },
+    {
+      "startSeconds": 1009,
+      "title": "Gillet Addresses Anti-Libfem Claims & Praises Dan Clancy"
+    },
+    {
+      "startSeconds": 1200,
+      "title": "CEO Asked About Fixing Twitch Ads"
+    },
+    {
+      "startSeconds": 1252,
+      "title": "Gillet Gives His Take on AI Slop Taking Over Twitch"
+    },
+    {
+      "startSeconds": 1403,
+      "title": "Gillet Reaches Affiliate & Tests Streaming Firsthand"
+    },
+    {
+      "startSeconds": 1484,
+      "title": "Hasan Responds to Ethan Klein & Tamara Leaks"
+    },
+    {
+      "startSeconds": 1571,
+      "title": "Hasan Defends Tamara & Claims Ethan Has an Age Play Kink"
+    },
+    {
+      "startSeconds": 1701,
+      "title": "Hasan Says Ethan Has No Self-Control & Mentions Little Baby Texts"
+    },
+    {
+      "startSeconds": 1919,
+      "title": "Hasan Brings Up Israel & Gets Called Out on Audrey"
+    }
+  ],
+  "generatedAt": "2026-12-20T15:41:28Z",
+  "model": "gemini-helium",
+  "searchGrounded": true
+}
