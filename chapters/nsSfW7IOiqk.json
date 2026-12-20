@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "videoId": "nsSfW7IOiqk",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "New Twitch CEO Steven Gillett on unbanning Destiny"
+    },
+    {
+      "startSeconds": 120,
+      "title": "Political streamers panicking over potential Twitch changes"
+    },
+    {
+      "startSeconds": 461,
+      "title": "Unbanning Nick Fuentes and high-profile ban perception"
+    },
+    {
+      "startSeconds": 702,
+      "title": "Asmongold's two rules for Twitch: distracted driving and moderation bias"
+    },
+    {
+      "startSeconds": 962,
+      "title": "Steven Gillett says COD lobbies prepared him for Twitter hate"
+    },
+    {
+      "startSeconds": 1029,
+      "title": "Backlash over CEO not knowing you can gift subs to other channels"
+    },
+    {
+      "startSeconds": 1254,
+      "title": "Steven Gillett defends learning to stream hands-on like he did at Starbucks"
+    },
+    {
+      "startSeconds": 1853,
+      "title": "Weekly recap: getting raided by Lacy and hitting Twitch Affiliate"
+    },
+    {
+      "startSeconds": 2086,
+      "title": "Twitch's broken ad delivery system and Amazon's role"
+    },
+    {
+      "startSeconds": 2147,
+      "title": "Wife's haircut routine and free-for-life Chipotle card"
+    },
+    {
+      "startSeconds": 2235,
+      "title": "Brother's Ozempic Peanut Christmas gift and Burnt Peanut lore"
+    },
+    {
+      "startSeconds": 2353,
+      "title": "Playing football for the Oregon Ducks before the transfer portal era"
+    },
+    {
+      "startSeconds": 2561,
+      "title": "CEO on AI slop vs creator-helping algorithms on Twitch"
+    },
+    {
+      "startSeconds": 2708,
+      "title": "Hasan talks about Dan Clancy stepping down and Twitch's new CEO"
+    },
+    {
+      "startSeconds": 2946,
+      "title": "Asmongold responds to Hasan's private dinner claims with Dan Clancy"
+    },
+    {
+      "startSeconds": 3167,
+      "title": "Steven Gillett praises Olympus guild's WoW etiquette"
+    }
+  ],
+  "generatedAt": "2026-12-20T13:10:34Z",
+  "model": "gemini-helium",
+  "searchGrounded": true
+}
