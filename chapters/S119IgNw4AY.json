@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "videoId": "S119IgNw4AY",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Why people are warming up to AI"
+    },
+    {
+      "startSeconds": 13,
+      "title": "Watching the AI remake of Arthas vs Illidan"
+    },
+    {
+      "startSeconds": 182,
+      "title": "Comparing Blizzard's official Arthas vs Illidan cinematic"
+    },
+    {
+      "startSeconds": 409,
+      "title": "Why the AI version beats Blizzard's human-made CGI"
+    },
+    {
+      "startSeconds": 469,
+      "title": "AI solves Poseidon's kiss with toilet bowl fluid simulations"
+    },
+    {
+      "startSeconds": 542,
+      "title": "Reacting to Blizzard's recent WoW cinematic"
+    },
+    {
+      "startSeconds": 643,
+      "title": "AI Jiren vs Broly fight animation"
+    },
+    {
+      "startSeconds": 725,
+      "title": "AI slop vs human slop on YouTube"
+    },
+    {
+      "startSeconds": 753,
+      "title": "Watching an AI Horus animation"
+    },
+    {
+      "startSeconds": 808,
+      "title": "Streamer Brawl: AI-made fighting game with Asmongold & Hasan"
+    }
+  ],
+  "generatedAt": "2026-12-20T19:18:59Z",
+  "model": "gemini-helium",
+  "searchGrounded": true
+}
