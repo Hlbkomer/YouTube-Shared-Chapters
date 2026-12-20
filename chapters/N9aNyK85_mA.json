@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "videoId": "N9aNyK85_mA",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Ben Cowen introduces Michael Saylor"
+    },
+    {
+      "startSeconds": 23,
+      "title": "What surprised Saylor after six years of buying Bitcoin"
+    },
+    {
+      "startSeconds": 129,
+      "title": "How AI spending is reshaping global capital markets"
+    },
+    {
+      "startSeconds": 257,
+      "title": "Are Bitcoin price and time-based cycle models valid?"
+    },
+    {
+      "startSeconds": 366,
+      "title": "How regulators, credit, and ETFs drive Bitcoin integration"
+    },
+    {
+      "startSeconds": 481,
+      "title": "Winning over Basel rules and credit rating gatekeepers"
+    },
+    {
+      "startSeconds": 530,
+      "title": "Why mainstream adoption needs risk-free digital credit"
+    },
+    {
+      "startSeconds": 723,
+      "title": "Will Bitcoin hit $1 million? Risk management vs conviction"
+    },
+    {
+      "startSeconds": 802,
+      "title": "Building a $5 billion US dollar reserve to survive crypto winter"
+    },
+    {
+      "startSeconds": 1007,
+      "title": "Why Strategy avoids bonds, margin loans, and selling volatility"
+    }
+  ],
+  "generatedAt": "2026-12-20T13:44:26Z",
+  "model": "gemini-helium",
+  "searchGrounded": true
+}
