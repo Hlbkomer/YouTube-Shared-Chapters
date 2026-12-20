@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "videoId": "ShSNMDgxxzk",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Rychlá reakce na KSW: Vojčák vs. Špilka a epické nástupy"
+    },
+    {
+      "startSeconds": 226,
+      "title": "Špilka jako kat Čechoslováků a výhled na Phila De Friese"
+    },
+    {
+      "startSeconds": 328,
+      "title": "Pepa Štumer vs. Patrik Kaczmarczyk: Boj o titul KSW"
+    },
+    {
+      "startSeconds": 739,
+      "title": "Piotr Kuberski vs. Paweł Pawlak: Drtivé KO a budoucnost střední váhy"
+    },
+    {
+      "startSeconds": 920,
+      "title": "PFL v Lyonu: OKTAGON veteráni a krvavý konec Kartha"
+    },
+    {
+      "startSeconds": 1001,
+      "title": "Alex Lohoré vyhrává na split a další výsledky z PFL"
+    },
+    {
+      "startSeconds": 1149,
+      "title": "Bryan Battle a nový šampion bantamu Taylor Lapilus"
+    },
+    {
+      "startSeconds": 1243,
+      "title": "RAF 16: Chimaev zničil Rashada Evanse za půl minuty"
+    },
+    {
+      "startSeconds": 1333,
+      "title": "Arman Tsarukyan vs. Anthony Pettis a drama v duelu Moraes vs. O'Malley"
+    },
+    {
+      "startSeconds": 1408,
+      "title": "Bo Nickal vs. Yoel Romero a Chimaevova bilance s veterány"
+    },
+    {
+      "startSeconds": 1577,
+      "title": "Juan Archuleta vs. Aljamain Sterling a Raul Rosas Jr. na RAF"
+    },
+    {
+      "startSeconds": 1674,
+      "title": "Vánoční soutěž, živák na Herohero s Homolákem a rozloučení"
+    }
+  ],
+  "generatedAt": "2026-12-20T08:27:01Z",
+  "model": "gemini-helium",
+  "searchGrounded": true
+}
