@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "videoId": "Hm-Dgqga_jQ",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Roasting Hasan's New Bookshelf & CRT TV Setup"
+    },
+    {
+      "startSeconds": 170,
+      "title": "xQc Is 30+ Now"
+    },
+    {
+      "startSeconds": 213,
+      "title": "Asmongold Claims He Was Complimenting xQc's Vibe Coding"
+    },
+    {
+      "startSeconds": 399,
+      "title": "Is xQc Getting Free AI Tokens From Companies?"
+    },
+    {
+      "startSeconds": 620,
+      "title": "Reacting to Twitch Allowing Far-Right Streamers"
+    },
+    {
+      "startSeconds": 654,
+      "title": "Asmongold vs Chat Over AI Reskins & Being Audience Captured"
+    },
+    {
+      "startSeconds": 798,
+      "title": "Do Viewbots Actually Cost Twitch Millions in Bandwidth?"
+    },
+    {
+      "startSeconds": 885,
+      "title": "Hasan & Twitch's Luigi Mangione Glazing Problem"
+    },
+    {
+      "startSeconds": 1099,
+      "title": "xQc Roasts Hasan's Unfitted Suits & Backhanded Compliments"
+    },
+    {
+      "startSeconds": 1220,
+      "title": "xQc Demonstrates a Fake Backhanded Compliment"
+    }
+  ],
+  "generatedAt": "2026-12-20T21:50:01Z",
+  "model": "gemini-helium",
+  "searchGrounded": true
+}
