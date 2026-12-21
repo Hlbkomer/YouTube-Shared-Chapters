@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "videoId": "OIdfpJCQAaM",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Přivítání hosta Mariána Šustra a konec Oktagon Game Changeru"
+    },
+    {
+      "startSeconds": 202,
+      "title": "FNC sílí a komentáře diváků k FNC a Wilderovi"
+    },
+    {
+      "startSeconds": 297,
+      "title": "Kolik zápasů má mít ideální MMA karta a přesun Oktagonu na Primu"
+    },
+    {
+      "startSeconds": 544,
+      "title": "Jak napárovat těžkou váhu UFC (Pereira, Gane, Hokit, Volkov, Aspinall)"
+    },
+    {
+      "startSeconds": 717,
+      "title": "PFL Lyon: rvačka v publiku a úvodní zápasy večera"
+    },
+    {
+      "startSeconds": 918,
+      "title": "Brachetův knokaut kolenem a nejrychlejší finiš v historii PFL (8 vteřin)"
+    },
+    {
+      "startSeconds": 1068,
+      "title": "Těžká porážka Jacka Cartwrighta a submise Fabiana Edwardse"
+    },
+    {
+      "startSeconds": 1158,
+      "title": "Alex Lohoré, Lazy King Abdouraguimov a situace v titulu střední váhy PFL"
+    },
+    {
+      "startSeconds": 1327,
+      "title": "Bryan Battle utáhl Atanganu a Taylor Lapilus novým šampionem PFL"
+    },
+    {
+      "startSeconds": 1633,
+      "title": "Video z brutální potyčky v publiku na PFL v Lyonu"
+    },
+    {
+      "startSeconds": 1712,
+      "title": "KSW 124: celkové zhodnocení karty a zrušený zápas Soldaeva"
+    },
+    {
+      "startSeconds": 1966,
+      "title": "Prelims KSW 124: talentovaní Poláci a první kolo Tarchily s Dominem"
+    },
+    {
+      "startSeconds": 2129,
+      "title": "Adam Niedźwiedź a jeho kouzelný triangle na Kuczmarského"
+    },
+    {
+      "startSeconds": 2421,
+      "title": "Oleksii Polishchuk nečekaně vypnul favorita Kaucena"
+    },
+    {
+      "startSeconds": 2557,
+      "title": "Rafał Haratyk knokautoval Vrtačiće a míří za Kuberskim"
+    },
+    {
+      "startSeconds": 2838,
+      "title": "Jan Błachowicz v Síni slávy KSW a nejlepší polští bojovníci historie"
+    },
+    {
+      "startSeconds": 2979,
+      "title": "Štefan Vojčák vs Artur Szpilka: knokaut za 20 vteřin a epické nástupy"
+    },
+    {
+      "startSeconds": 3257,
+      "title": "Josef Štummer vs Patryk Kaczmarczyk: titulová bitva a taktika v klinči"
+    },
+    {
+      "startSeconds": 3591,
+      "title": "S kým by měl jít Josef Štummer příště?"
+    },
+    {
+      "startSeconds": 3732,
+      "title": "Piotr Kuberski zdemoloval Pawła Pawlaka a ovládl střední váhu KSW"
+    },
+    {
+      "startSeconds": 4045,
+      "title": "Budoucnost KSW: marketing, Kawulski a potenciální duel Szpilka vs Wrzosek"
+    },
+    {
+      "startSeconds": 4492,
+      "title": "Staredown Kaczmarczyka s Marcinem Heldem"
+    },
+    {
+      "startSeconds": 4549,
+      "title": "Vánoční soutěž na Herohero s Ego Combat a rozloučení"
+    }
+  ],
+  "generatedAt": "2026-12-21T10:21:02Z",
+  "model": "gemini-helium",
+  "searchGrounded": true
+}
