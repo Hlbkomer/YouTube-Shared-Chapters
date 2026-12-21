@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "videoId": "IdoFGvppORE",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Trying to pronounce Defilade and checking settings"
+    },
+    {
+      "startSeconds": 195,
+      "title": "First look at Defilade's camera and trench combat"
+    },
+    {
+      "startSeconds": 380,
+      "title": "Squad formations, individual AI, and the house assault"
+    },
+    {
+      "startSeconds": 572,
+      "title": "Fortifying houses and chaotic indoor firefights"
+    },
+    {
+      "startSeconds": 766,
+      "title": "Anti-tank rocket team vs enemy armor"
+    },
+    {
+      "startSeconds": 853,
+      "title": "Supply lorries, diggers, and building a barracks"
+    },
+    {
+      "startSeconds": 1173,
+      "title": "Deploying the first tank and building a helipad"
+    },
+    {
+      "startSeconds": 1284,
+      "title": "Special Forces airstrike plan goes horribly wrong"
+    },
+    {
+      "startSeconds": 1463,
+      "title": "Building a forward operating base and training snipers"
+    },
+    {
+      "startSeconds": 1723,
+      "title": "Enemy flank attack and the tank gets stuck"
+    },
+    {
+      "startSeconds": 1971,
+      "title": "Spamming tanks to push the enemy base"
+    },
+    {
+      "startSeconds": 2272,
+      "title": "Calling an airstrike and getting farmed by RPGs"
+    },
+    {
+      "startSeconds": 2610,
+      "title": "The Giga Tank push before getting air struck"
+    },
+    {
+      "startSeconds": 2898,
+      "title": "Last tank runs out of ammo and forfeiting the match"
+    },
+    {
+      "startSeconds": 3108,
+      "title": "Starting a real Conquest match with a new strategy"
+    },
+    {
+      "startSeconds": 3428,
+      "title": "Scaling the economy with lorries and forward bases"
+    },
+    {
+      "startSeconds": 3663,
+      "title": "Realizing the enemy controls two bases already"
+    },
+    {
+      "startSeconds": 3855,
+      "title": "Clearing the town and rushing the tank factory"
+    },
+    {
+      "startSeconds": 4163,
+      "title": "Rolling tanks into combat and capturing point B"
+    },
+    {
+      "startSeconds": 4668,
+      "title": "The triple tank pincer movement on the enemy base"
+    },
+    {
+      "startSeconds": 5056,
+      "title": "Testing anti-infantry tanks and winning the match"
+    },
+    {
+      "startSeconds": 5344,
+      "title": "Spectating an AI vs AI battle on Desert Storm"
+    },
+    {
+      "startSeconds": 5544,
+      "title": "Why spamming tanks always works (StarCraft story)"
+    },
+    {
+      "startSeconds": 5709,
+      "title": "Comparing Defilade to PUBG and helicopter trauma"
+    },
+    {
+      "startSeconds": 5915,
+      "title": "Honest thoughts on Defilade and RTS micromanagement"
+    },
+    {
+      "startSeconds": 6217,
+      "title": "AI helicopters wreak havoc and stream wrap up"
+    }
+  ],
+  "generatedAt": "2026-12-21T20:06:06Z",
+  "model": "gemini-helium",
+  "searchGrounded": true
+}
