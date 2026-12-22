@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "videoId": "3lPBuU1SEuk",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Letting ChatGPT Control the Computer"
+    },
+    {
+      "startSeconds": 120,
+      "title": "Asking ChatGPT to Draw Asmongold in MS Paint"
+    },
+    {
+      "startSeconds": 608,
+      "title": "Napoleon on Horseback Painting Prompt"
+    },
+    {
+      "startSeconds": 775,
+      "title": "The AI Cheats and Roasts Asmongold's Hairline"
+    },
+    {
+      "startSeconds": 971,
+      "title": "Reacting to the Finished AI Painting"
+    },
+    {
+      "startSeconds": 1196,
+      "title": "Interviewing the AI About Sam Altman and AI Purpose"
+    },
+    {
+      "startSeconds": 1408,
+      "title": "Testing AI Guardrails on Therapy and Hot Takes"
+    },
+    {
+      "startSeconds": 1705,
+      "title": "Asking About AI Replacing Jobs and the Matrix"
+    },
+    {
+      "startSeconds": 1938,
+      "title": "Using Skydive as a Translator for Codex"
+    },
+    {
+      "startSeconds": 2526,
+      "title": "Designing the Zelda and Core Keeper Style Game"
+    },
+    {
+      "startSeconds": 2961,
+      "title": "Deploying a Swarm of AI Agents on a 10-Minute Deadline"
+    },
+    {
+      "startSeconds": 3246,
+      "title": "Roasting the First Art Style Preview"
+    },
+    {
+      "startSeconds": 3524,
+      "title": "Playtesting the First Build and Demanding Dark Fantasy"
+    },
+    {
+      "startSeconds": 4165,
+      "title": "Picking Gameplay Mockup C for the Overworld"
+    },
+    {
+      "startSeconds": 5058,
+      "title": "Playtesting the Revised Meadow Build"
+    },
+    {
+      "startSeconds": 5205,
+      "title": "Designing the 1000-Slot Inventory and Skill Trees"
+    },
+    {
+      "startSeconds": 5391,
+      "title": "Planning the Two-Phase Mega Chicken Boss Fight"
+    },
+    {
+      "startSeconds": 6008,
+      "title": "Adding the KFC Bucket Egg Rocket Launcher"
+    },
+    {
+      "startSeconds": 6505,
+      "title": "Tripling the Chicken Flock and Renaming the Boss"
+    },
+    {
+      "startSeconds": 6782,
+      "title": "Fighting the Big Boss and Trying the Egg Launcher"
+    },
+    {
+      "startSeconds": 6871,
+      "title": "Demanding Harder Mechanics and a Faster Phase Two"
+    },
+    {
+      "startSeconds": 7428,
+      "title": "Hitting the Usage Limit While Building the Ultimate Boss"
+    },
+    {
+      "startSeconds": 7636,
+      "title": "Playtesting the Harder Boss Version"
+    },
+    {
+      "startSeconds": 7768,
+      "title": "Designing the Unbeatable Omega Boss Mode"
+    },
+    {
+      "startSeconds": 8392,
+      "title": "Fighting the Six-Phase Bullet Hell Omega Boss"
+    },
+    {
+      "startSeconds": 8660,
+      "title": "Challenging the AI to a No-Hit Run"
+    },
+    {
+      "startSeconds": 8899,
+      "title": "Thanking the AI Agents and Reviewing the Game"
+    }
+  ],
+  "generatedAt": "2026-12-22T23:27:33Z",
+  "model": "gemini-helium",
+  "searchGrounded": true
+}
