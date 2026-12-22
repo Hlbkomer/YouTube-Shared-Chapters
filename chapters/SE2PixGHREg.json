@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "videoId": "SE2PixGHREg",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Intro: Hasan, Frogan, Asmongold & Kayce"
+    },
+    {
+      "startSeconds": 80,
+      "title": "Hasan & Frogan Fantasize About Asmongold and Kayce Breaking Up"
+    },
+    {
+      "startSeconds": 303,
+      "title": "Frogan Admits Asmongold Is Nice IRL"
+    },
+    {
+      "startSeconds": 427,
+      "title": "Hasan Lies About Tectone's Court Case"
+    },
+    {
+      "startSeconds": 492,
+      "title": "Hasan Claims Asmongold's Clean House Is Relatability Bait"
+    },
+    {
+      "startSeconds": 700,
+      "title": "Tectone Warns Asmongold About Denims"
+    },
+    {
+      "startSeconds": 770,
+      "title": "Asmongold Responds to Hasan Going After Kayce"
+    },
+    {
+      "startSeconds": 850,
+      "title": "Asmongold Fires Back Over His Cleaned House"
+    },
+    {
+      "startSeconds": 924,
+      "title": "Asmongold Calls Out Hasan's 'Beta Cuck' Take & Kayce's Reaction"
+    },
+    {
+      "startSeconds": 1290,
+      "title": "Hasan Crashes Out Over xQc & Asmongold's AI Vibe Coding Views"
+    },
+    {
+      "startSeconds": 1477,
+      "title": "Hasan Tries to Bait Beef Between xQc & Asmongold"
+    },
+    {
+      "startSeconds": 1614,
+      "title": "Hasan Reacts to AI Doomsday & Shock Collars"
+    },
+    {
+      "startSeconds": 1769,
+      "title": "Asmongold Calls Out the New Twitch CEO on High-Profile Bans"
+    },
+    {
+      "startSeconds": 1979,
+      "title": "Top US/Canada Streamers Chart: Burnt Peanut Leads Hasan"
+    }
+  ],
+  "generatedAt": "2026-12-22T15:38:08Z",
+  "model": "gemini-helium",
+  "searchGrounded": true
+}
