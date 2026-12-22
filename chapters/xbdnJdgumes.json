@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "videoId": "xbdnJdgumes",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Doomsday's B CinemaScore and Mixed Reception"
+    },
+    {
+      "startSeconds": 124,
+      "title": "Financial Risk, Brand Damage and Secret Wars Delays"
+    },
+    {
+      "startSeconds": 211,
+      "title": "Shooting Without a Finished Script"
+    },
+    {
+      "startSeconds": 286,
+      "title": "Novium Hoverpen Sponsor"
+    },
+    {
+      "startSeconds": 379,
+      "title": "Isolated Green Screen Shoots and Plussing"
+    },
+    {
+      "startSeconds": 491,
+      "title": "Spring 2025 Production Pause and Spiraling Costs"
+    },
+    {
+      "startSeconds": 584,
+      "title": "Overstuffed Cast Fighting for Screen Time"
+    },
+    {
+      "startSeconds": 626,
+      "title": "Conflicting Notes from the Russo Brothers"
+    },
+    {
+      "startSeconds": 706,
+      "title": "Ignored MCU Setups and the Watch Guide"
+    },
+    {
+      "startSeconds": 747,
+      "title": "Why Doomsday Feels Rushed and Nostalgia-Driven"
+    },
+    {
+      "startSeconds": 878,
+      "title": "Can Marvel Bounce Back Like Star Trek and Bond?"
+    },
+    {
+      "startSeconds": 911,
+      "title": "Channel Memberships and Sign-Off"
+    }
+  ],
+  "generatedAt": "2026-12-22T14:47:34Z",
+  "model": "gemini-helium",
+  "searchGrounded": true
+}
