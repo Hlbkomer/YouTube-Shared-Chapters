@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "videoId": "6XL5RtYNyTc",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Preview: Data Protection, General Agents, and 2027 Predictions"
+    },
+    {
+      "startSeconds": 54,
+      "title": "What the Critics Got Right and Shipping Two Models in 28 Days"
+    },
+    {
+      "startSeconds": 254,
+      "title": "Why Google Ships Products Slower Than Startups"
+    },
+    {
+      "startSeconds": 383,
+      "title": "How Neon Nailed Writing Quality and Personality"
+    },
+    {
+      "startSeconds": 679,
+      "title": "First-Party vs. Third-Party: Antigravity, APIs, and Data Protection"
+    },
+    {
+      "startSeconds": 961,
+      "title": "The Gemini Agent, Proactivity, and Avoiding Productivity Maxing"
+    },
+    {
+      "startSeconds": 1398,
+      "title": "Specialized Personal Agents vs. One General Agent"
+    },
+    {
+      "startSeconds": 1667,
+      "title": "Agent Swarms, Cost-Quality-Latency Dials, and Negotiation"
+    },
+    {
+      "startSeconds": 2085,
+      "title": "Agentic Commerce, Trust, and Shopping Eval Ideas"
+    },
+    {
+      "startSeconds": 2246,
+      "title": "Alphabet's Business Model and Selling Full-Stack Intelligence"
+    },
+    {
+      "startSeconds": 2340,
+      "title": "DeepMind Science, Citizen Scientists, and Curing Cancer by 2027"
+    },
+    {
+      "startSeconds": 2729,
+      "title": "Lyria, Nano Banana, and AI as a Collaborative Instrument"
+    },
+    {
+      "startSeconds": 3049,
+      "title": "Gemini Wish List for the Year Ahead: Health and Staying on the Frontier"
+    }
+  ],
+  "generatedAt": "2026-12-22T22:34:12Z",
+  "model": "gemini-helium",
+  "searchGrounded": true
+}
