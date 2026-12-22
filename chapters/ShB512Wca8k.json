@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "videoId": "ShB512Wca8k",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Asking AI for the Best Robot Vacuum"
+    },
+    {
+      "startSeconds": 79,
+      "title": "Buying the Roborock Qrevo Edge 3 Pro"
+    },
+    {
+      "startSeconds": 134,
+      "title": "Unboxing the Robot Vacuum & Almost Cutting a Finger"
+    },
+    {
+      "startSeconds": 216,
+      "title": "Refusing to Read the Quick Start Guide"
+    },
+    {
+      "startSeconds": 337,
+      "title": "Assembling the Mop Pads & Docking Base"
+    },
+    {
+      "startSeconds": 581,
+      "title": "Plugging In the Dock & Seeing the Red Light"
+    },
+    {
+      "startSeconds": 750,
+      "title": "Calling AI Back for Setup Help"
+    },
+    {
+      "startSeconds": 907,
+      "title": "The Roborock Wakes Up & Tries to Dock"
+    },
+    {
+      "startSeconds": 1036,
+      "title": "Spinning in Circles & Venting About Chat"
+    },
+    {
+      "startSeconds": 1160,
+      "title": "Telling the AI to Stop Laughing at Jokes"
+    },
+    {
+      "startSeconds": 1286,
+      "title": "Realizing the Dock Ramp Is Missing"
+    },
+    {
+      "startSeconds": 1398,
+      "title": "Testing the 'Hello Rocky' Voice Commands"
+    },
+    {
+      "startSeconds": 1486,
+      "title": "Natural Selection: Heading for the Stairs"
+    },
+    {
+      "startSeconds": 1619,
+      "title": "Vacuuming Up the Mad Catz GameCube Controller"
+    },
+    {
+      "startSeconds": 1700,
+      "title": "It Finally Docks and Starts Charging"
+    },
+    {
+      "startSeconds": 1755,
+      "title": "Asking AI If It Can Suck Up a Roach"
+    },
+    {
+      "startSeconds": 1830,
+      "title": "Exhausted After Setup & Checking the Roomba"
+    }
+  ],
+  "generatedAt": "2026-12-22T13:23:59Z",
+  "model": "gemini-helium",
+  "searchGrounded": true
+}
