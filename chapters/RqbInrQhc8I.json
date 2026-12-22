@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 1,
+  "videoId": "RqbInrQhc8I",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Christmas Week & Intro"
+    },
+    {
+      "startSeconds": 43,
+      "title": "Marc Goddard & UFC Referees Behind the Scenes"
+    },
+    {
+      "startSeconds": 331,
+      "title": "Bo Nickal & Khamzat Chimaev at RAF"
+    },
+    {
+      "startSeconds": 592,
+      "title": "Bryan Battle's PFL Win & Weekend Fights"
+    },
+    {
+      "startSeconds": 618,
+      "title": "Jake Paul vs. Cedric Doumbe PPV on Christmas Eve"
+    },
+    {
+      "startSeconds": 737,
+      "title": "Christmas Day Traditions"
+    },
+    {
+      "startSeconds": 925,
+      "title": "2027 UFC Christmas Wish & Tom Aspinall's Recovery"
+    },
+    {
+      "startSeconds": 985,
+      "title": "Sean Strickland vs. Nassourdine Imavov & Jorge Masvidal vs. Mike Perry"
+    },
+    {
+      "startSeconds": 1543,
+      "title": "Khamzat Chimaev's RAF Matches & Title Shot Wait"
+    },
+    {
+      "startSeconds": 1984,
+      "title": "Joe Pyfer Joins: Thoughts on Khamzat Chimaev & 185 Landscape"
+    },
+    {
+      "startSeconds": 2167,
+      "title": "Joe Pyfer on Fighting Bo Nickal in Cleveland"
+    },
+    {
+      "startSeconds": 2541,
+      "title": "Joe Pyfer on Israel Adesanya's Loss to Roman Kopylov"
+    },
+    {
+      "startSeconds": 2637,
+      "title": "Finding Faith & Dealing with MMA Social Media Negativity"
+    },
+    {
+      "startSeconds": 2971,
+      "title": "Breaking Down Bo Nickal's Power & Five-Round Gameplan"
+    },
+    {
+      "startSeconds": 3132,
+      "title": "Joe Pyfer's Christmas Plans & Life Changes"
+    },
+    {
+      "startSeconds": 3369,
+      "title": "Marc Goddard Joins: Why Refs Rarely Talk to Media"
+    },
+    {
+      "startSeconds": 3960,
+      "title": "Marc Goddard Responds to Brendan Schaub's Ref Comments"
+    },
+    {
+      "startSeconds": 4501,
+      "title": "Main Event Nerves & The Difficulty of Refereeing"
+    },
+    {
+      "startSeconds": 4980,
+      "title": "How Refs Decide When to Stop a Fight"
+    },
+    {
+      "startSeconds": 5421,
+      "title": "Handling Knocked-Out Fighters & Post-Fight Safety"
+    },
+    {
+      "startSeconds": 5682,
+      "title": "What to Do About Eye Pokes & UFC Gloves"
+    },
+    {
+      "startSeconds": 6180,
+      "title": "Instant Replay Rules & Grounded Fighter Definition"
+    },
+    {
+      "startSeconds": 6449,
+      "title": "Grounded Knees Trial in California & Oblique Kicks"
+    },
+    {
+      "startSeconds": 6642,
+      "title": "Athletic Commission Pre- & Post-Fight Debriefs"
+    },
+    {
+      "startSeconds": 6945,
+      "title": "Marc Goddard on Ref Impartiality & Bisping's Illegal Knee"
+    },
+    {
+      "startSeconds": 7061,
+      "title": "Michael Bisping's One-Time Refereeing Stint at Cage Warriors"
+    },
+    {
+      "startSeconds": 7274,
+      "title": "Marc Goddard's Training Routine & Life Outside the Cage"
+    },
+    {
+      "startSeconds": 7454,
+      "title": "Fan Question: Jon Jones vs. 20 Amateurs & Merry Christmas"
+    }
+  ],
+  "generatedAt": "2026-12-22T05:53:21Z",
+  "model": "gemini-helium",
+  "searchGrounded": true
+}
