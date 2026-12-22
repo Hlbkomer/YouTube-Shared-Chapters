@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 1,
+  "videoId": "O7cQ5ikcki8",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Intro & Best Damn Band in the Land"
+    },
+    {
+      "startSeconds": 342,
+      "title": "Joey Diaz & Joe Rogan Join the Panel"
+    },
+    {
+      "startSeconds": 491,
+      "title": "Chris Celio (Blind Comedian)"
+    },
+    {
+      "startSeconds": 613,
+      "title": "Chris Celio Interview: Buying a Gun & Holding the Drugs"
+    },
+    {
+      "startSeconds": 865,
+      "title": "AD Hodge (Bucket Pull)"
+    },
+    {
+      "startSeconds": 952,
+      "title": "AD Hodge Interview: Fired for Stealing Scrap Aluminum"
+    },
+    {
+      "startSeconds": 1587,
+      "title": "Alex Tarno (Bucket Pull)"
+    },
+    {
+      "startSeconds": 1666,
+      "title": "Alex Tarno Interview: The Scale Weigh-In & Bath & Body Works Date"
+    },
+    {
+      "startSeconds": 2150,
+      "title": "Mario Bosco (Mothership Debut)"
+    },
+    {
+      "startSeconds": 2251,
+      "title": "Mario Bosco Interview: Cooking Pasta & Redban's Pinochle Fail"
+    },
+    {
+      "startSeconds": 2870,
+      "title": "Troy Conrad (Comedy Photographer)"
+    },
+    {
+      "startSeconds": 2971,
+      "title": "Troy Conrad Interview: Scientology's Billion-Year Contract"
+    },
+    {
+      "startSeconds": 3318,
+      "title": "Alex Elen (Bucket Pull)"
+    },
+    {
+      "startSeconds": 3426,
+      "title": "Alex Elen Interview & Golden Ticket Win"
+    },
+    {
+      "startSeconds": 3981,
+      "title": "John Henry (Bucket Pull)"
+    },
+    {
+      "startSeconds": 4053,
+      "title": "John Henry Interview: Culinary School & Iraq Service"
+    },
+    {
+      "startSeconds": 4404,
+      "title": "Myles Johnson (Regular)"
+    },
+    {
+      "startSeconds": 4490,
+      "title": "Myles Johnson Interview: Mothership Christmas Party & Molly Story"
+    },
+    {
+      "startSeconds": 4756,
+      "title": "Goliath (Bucket Pull)"
+    },
+    {
+      "startSeconds": 4832,
+      "title": "Goliath Interview: Redban Finds His Ex's Video Live"
+    },
+    {
+      "startSeconds": 5360,
+      "title": "Ethan Finder (Bucket Pull)"
+    },
+    {
+      "startSeconds": 5435,
+      "title": "Ethan Finder Interview: 29-Year-Old Virgin & ASMR Habits"
+    },
+    {
+      "startSeconds": 6235,
+      "title": "Pedro Garcia (Bucket Pull)"
+    },
+    {
+      "startSeconds": 6328,
+      "title": "Pedro Garcia Interview: North Bergen Roots & Joey Diaz Co-Sign"
+    },
+    {
+      "startSeconds": 6646,
+      "title": "Lo Rodriguez (Bucket Pull)"
+    },
+    {
+      "startSeconds": 6743,
+      "title": "Lo Rodriguez Interview: Chili's Triple Dipper Confession"
+    },
+    {
+      "startSeconds": 7045,
+      "title": "Maya Shimizu (Bucket Pull)"
+    },
+    {
+      "startSeconds": 7122,
+      "title": "Maya Shimizu Interview: Hiroshima Birth & Asian Buffet Tattoo"
+    },
+    {
+      "startSeconds": 7510,
+      "title": "Pat O'Neill (Regular)"
+    },
+    {
+      "startSeconds": 7618,
+      "title": "Pat O'Neill Interview: Redban's Dublin Flight Food Poisoning"
+    },
+    {
+      "startSeconds": 7800,
+      "title": "Show Outro & Tour Plugs"
+    }
+  ],
+  "generatedAt": "2026-12-22T04:29:39Z",
+  "model": "gemini-helium",
+  "searchGrounded": true
+}
