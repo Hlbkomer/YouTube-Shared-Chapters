@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "videoId": "e5YigsSYitA",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Vzpomínky na UFC Praha 2019 a předvánoční speciál"
+    },
+    {
+      "startSeconds": 55,
+      "title": "První spekulace o UFC v Praze a role Karlose Vémoly"
+    },
+    {
+      "startSeconds": 173,
+      "title": "Oficiální potvrzení a spolupráce s Fight Club News"
+    },
+    {
+      "startSeconds": 262,
+      "title": "Podmínka UFC: Založení webu MMA Shorties na vlastní pěst"
+    },
+    {
+      "startSeconds": 395,
+      "title": "Drama kolem akreditací a vytoužené potvrzení"
+    },
+    {
+      "startSeconds": 483,
+      "title": "Tisková konference na lodi s Lucií Pudilovou"
+    },
+    {
+      "startSeconds": 572,
+      "title": "Čekání na kartu a neuskutečněné nabídky pro Dvořáka či Vémolu"
+    },
+    {
+      "startSeconds": 656,
+      "title": "Veřejný trénink v OC Harfa a fiasko s prvním merchem"
+    },
+    {
+      "startSeconds": 873,
+      "title": "Mediální den, rozhovor s Błachowiczem a setkání s legendami"
+    },
+    {
+      "startSeconds": 1156,
+      "title": "Ohlédnutí za startovkou UFC Praha: Od Ankalajeva po Santose"
+    },
+    {
+      "startSeconds": 1243,
+      "title": "Zážitky z O2 areny: Přísná pravidla, sezení u klece a atmosféra"
+    },
+    {
+      "startSeconds": 1522,
+      "title": "Pozápasová tiskovka a proč se UFC do Prahy zatím nevrátilo"
+    },
+    {
+      "startSeconds": 1656,
+      "title": "Odbočka: Zákaz profesionálního MMA v Uzbekistánu a dopad na Muradova"
+    },
+    {
+      "startSeconds": 1825,
+      "title": "Suvenýry z turnaje a charitativní dražba podepsaných rukavic"
+    },
+    {
+      "startSeconds": 1979,
+      "title": "Snídaně se Seanem Shelbym a šance na další UFC v Česku"
+    },
+    {
+      "startSeconds": 2140,
+      "title": "Vánoční program kanálu a soutěž na Herohero"
+    }
+  ],
+  "generatedAt": "2026-12-22T10:53:41Z",
+  "model": "gemini-helium",
+  "searchGrounded": true
+}
