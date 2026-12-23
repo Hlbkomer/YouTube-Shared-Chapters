@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "videoId": "eI38Vj2m9NY",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Úvod a cesta OKTAGONu od Královky ke stovce"
+    },
+    {
+      "startSeconds": 122,
+      "title": "Proč je Buchinger vs. Aksu hlavním zápasem prelims a hodnocení karty"
+    },
+    {
+      "startSeconds": 453,
+      "title": "Žemla vs. Siller (souboj nováčků na OKTAGON 100)"
+    },
+    {
+      "startSeconds": 599,
+      "title": "Lamačová vs. Erdejová (amatérská odveta talentů)"
+    },
+    {
+      "startSeconds": 736,
+      "title": "Chaloupka vs. Holzer (šance z Cage Game proti německé hvězdě)"
+    },
+    {
+      "startSeconds": 858,
+      "title": "Doussis vs. Běnat (největší otazník karty)"
+    },
+    {
+      "startSeconds": 1038,
+      "title": "Buchinger vs. Aksu (prozatímní titul lehké váhy)"
+    },
+    {
+      "startSeconds": 1198,
+      "title": "Novák vs. Daud (start hlavní karty)"
+    },
+    {
+      "startSeconds": 1300,
+      "title": "Attila Végh vs. Luke Barnatt (Stand and Bang souboj veteránů)"
+    },
+    {
+      "startSeconds": 1525,
+      "title": "Will Fleury vs. Daniel Škvor (gentlemanská dohoda o postoji)"
+    },
+    {
+      "startSeconds": 1700,
+      "title": "Hála vs. Lengál (titulový Stand and Bang s lokty)"
+    },
+    {
+      "startSeconds": 1923,
+      "title": "Karlos Vémola vs. Tomasz Narkun (střet legend a kletba O2 areny)"
+    },
+    {
+      "startSeconds": 2237,
+      "title": "Krzysztof Jotko vs. Makhmud Muradov (sjednocení titulů a vrchol večera)"
+    },
+    {
+      "startSeconds": 2476,
+      "title": "Kerim Engizek, zrušený zápas v Oberhausenu a trilogie s Jotkem"
+    },
+    {
+      "startSeconds": 2698,
+      "title": "Německý stadion, Max Holzer a zrušený zápas s Lemberanským"
+    },
+    {
+      "startSeconds": 2817,
+      "title": "Zánik PFL, vstup MVP a postavení OKTAGONu v Evropě"
+    },
+    {
+      "startSeconds": 3154,
+      "title": "Konkurence FNC, KSW a kam bude OKTAGON dál expandovat"
+    },
+    {
+      "startSeconds": 3386,
+      "title": "Kdo převezme žezlo po Vémolovi a česko-slovenské talenty"
+    },
+    {
+      "startSeconds": 3522,
+      "title": "Vánoční přání a rozloučení"
+    }
+  ],
+  "generatedAt": "2026-12-23T16:11:05Z",
+  "model": "gemini-helium",
+  "searchGrounded": true
+}
