@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "videoId": "gbd8SMpF-qE",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Merry Christmas From Giant Bomb (And Mike Is Sick)"
+    },
+    {
+      "startSeconds": 47,
+      "title": "What Is Bad Influence? & The Knightmare Intro"
+    },
+    {
+      "startSeconds": 113,
+      "title": "Bad Influence Title Sequence & Violet Berlin"
+    },
+    {
+      "startSeconds": 160,
+      "title": "Atari Falcon & British Home Computer Hype"
+    },
+    {
+      "startSeconds": 201,
+      "title": "Atari Falcon Audio & Early MIDI Demo"
+    },
+    {
+      "startSeconds": 255,
+      "title": "Paint Packages & 90s 3D Graphics Demo"
+    },
+    {
+      "startSeconds": 334,
+      "title": "Super Mario Kart Review (Kids React)"
+    },
+    {
+      "startSeconds": 390,
+      "title": "The British Pee-wee Christmas Skit"
+    },
+    {
+      "startSeconds": 464,
+      "title": "Hyperboy & Weird 90s Gaming Tech"
+    },
+    {
+      "startSeconds": 520,
+      "title": "Visiting Sega & Sonic Team (No Napping Allowed)"
+    },
+    {
+      "startSeconds": 555,
+      "title": "Night Trap Controversy on UK TV"
+    },
+    {
+      "startSeconds": 590,
+      "title": "VR Boxing & 90s Arcade Rides"
+    },
+    {
+      "startSeconds": 640,
+      "title": "Googling Violet Berlin"
+    },
+    {
+      "startSeconds": 695,
+      "title": "The £20,000 Virtua Racing Arcade Cabinet"
+    },
+    {
+      "startSeconds": 749,
+      "title": "Robbie Williams Plays Virtua Racing"
+    },
+    {
+      "startSeconds": 855,
+      "title": "Amiga Stocking Fillers & Terminator Twister"
+    },
+    {
+      "startSeconds": 926,
+      "title": "Super Mario Land 2 & Dracula the Undead Reviews"
+    },
+    {
+      "startSeconds": 1049,
+      "title": "British Kids Play John Madden Football"
+    },
+    {
+      "startSeconds": 1137,
+      "title": "Cheat Codes, Eating a Hat & Stand By for Datablast"
+    },
+    {
+      "startSeconds": 1206,
+      "title": "Datablast & Merry Christmas Sign-Off"
+    }
+  ],
+  "generatedAt": "2026-12-23T16:11:18Z",
+  "model": "gemini-helium",
+  "searchGrounded": true
+}
