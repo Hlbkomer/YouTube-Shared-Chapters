@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "videoId": "y-0UdsZ5hi4",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "A $6 Overnight Internet Cafe in China"
+    },
+    {
+      "startSeconds": 56,
+      "title": "Checking Into the Private Room"
+    },
+    {
+      "startSeconds": 183,
+      "title": "Security Camera Pointed Directly at the Bed"
+    },
+    {
+      "startSeconds": 284,
+      "title": "Asmongold's Business Plan for Adult Daycare"
+    },
+    {
+      "startSeconds": 340,
+      "title": "Passcode Restrooms, Free Showers, and Laundry"
+    },
+    {
+      "startSeconds": 420,
+      "title": "Could America Have Places Like This?"
+    },
+    {
+      "startSeconds": 479,
+      "title": "Sleeping in the Room and Free Breakfast Delivery"
+    },
+    {
+      "startSeconds": 642,
+      "title": "Why This Would Never Work in the US"
+    },
+    {
+      "startSeconds": 767,
+      "title": "Responding to 'CCP Psyop' Comments"
+    },
+    {
+      "startSeconds": 860,
+      "title": "Arguing With Chat About Whether Americans Would Use It"
+    },
+    {
+      "startSeconds": 975,
+      "title": "Asmongold's Take on the Market and South Austin Story"
+    }
+  ],
+  "generatedAt": "2026-12-24T13:20:21Z",
+  "model": "gemini-helium",
+  "searchGrounded": true
+}
