@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "videoId": "nV7tjtX9bRE",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Bitcoin ROI Around Christmas (Dec 24 Overview)"
+    },
+    {
+      "startSeconds": 88,
+      "title": "Comparing Prior Midterm Years: 2014, 2018 & 2022"
+    },
+    {
+      "startSeconds": 172,
+      "title": "Historical 4-Year Cycle Low Window (Nov 21 to Jan 14)"
+    },
+    {
+      "startSeconds": 307,
+      "title": "Debunking 2025–2026 Bear Market Narratives (Super Cycle, M2 & Jane Street)"
+    },
+    {
+      "startSeconds": 532,
+      "title": "Why Summer DCA Beats FOMOing Q3 Rallies in Midterm Years"
+    },
+    {
+      "startSeconds": 709,
+      "title": "The Real Goal of Midterm Years: Surviving the Noise"
+    },
+    {
+      "startSeconds": 857,
+      "title": "What Bitcoin Does in Pre-Halving Years (2015, 2019 & 2023)"
+    },
+    {
+      "startSeconds": 960,
+      "title": "Navigating the Bottoming Process & Holiday Sign-Off"
+    }
+  ],
+  "generatedAt": "2026-12-24T20:17:11Z",
+  "model": "gemini-helium",
+  "searchGrounded": true
+}
