@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "videoId": "AA8JcSlA__I",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Store worker calls cops on her Napoleon Dynamite stalker"
+    },
+    {
+      "startSeconds": 89,
+      "title": "Another day of adult daycare outside Walgreens"
+    },
+    {
+      "startSeconds": 123,
+      "title": "Police confront Carl and demand his ID"
+    },
+    {
+      "startSeconds": 157,
+      "title": "How the Dollar General choker obsession started"
+    },
+    {
+      "startSeconds": 185,
+      "title": "Nirvana shirt, McDonald's arches, and refusing to ID"
+    },
+    {
+      "startSeconds": 220,
+      "title": "The 'I'm not detained' standoff and comic book reveal"
+    },
+    {
+      "startSeconds": 267,
+      "title": "Carl fights the cops and gets taken down"
+    },
+    {
+      "startSeconds": 337,
+      "title": "Tased in the rain for extra electricity damage"
+    },
+    {
+      "startSeconds": 390,
+      "title": "Carl finally gives his name while handcuffed"
+    },
+    {
+      "startSeconds": 475,
+      "title": "Inspecting Carl's 'I Yearned for You' stalker comics"
+    },
+    {
+      "startSeconds": 545,
+      "title": "EMS checks on Carl after getting tased twice"
+    },
+    {
+      "startSeconds": 595,
+      "title": "Worker explains the stuffed animal and traffic incident"
+    },
+    {
+      "startSeconds": 698,
+      "title": "The NPC spawn pattern between Dollar General and 7-Eleven"
+    },
+    {
+      "startSeconds": 775,
+      "title": "Carl's age, downgraded charges, and protective order"
+    },
+    {
+      "startSeconds": 869,
+      "title": "Chuds without boundaries and why women distrust men"
+    }
+  ],
+  "generatedAt": "2026-12-24T20:16:47Z",
+  "model": "gemini-helium",
+  "searchGrounded": true
+}
