@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "videoId": "skJYo1tNOFc",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Quiz That Guesses Your Race From 10 Questions"
+    },
+    {
+      "startSeconds": 147,
+      "title": "Shocking Result: Asmongold Is 43% Black"
+    },
+    {
+      "startSeconds": 211,
+      "title": "1995 Democrat or MAGA Quote Quiz"
+    },
+    {
+      "startSeconds": 392,
+      "title": "Final Score & Still Processing the Race Quiz"
+    },
+    {
+      "startSeconds": 449,
+      "title": "How Much Are You Worth? Quiz (Physical Stats & Looks Rating)"
+    },
+    {
+      "startSeconds": 518,
+      "title": "Education, Income, Lifestyle & Felony Questions"
+    },
+    {
+      "startSeconds": 632,
+      "title": "Asmongold Claims He Has an Excellent Sense of Style"
+    },
+    {
+      "startSeconds": 754,
+      "title": "Asking ChatGPT Voice to Rate His Style & Artistic Ability"
+    },
+    {
+      "startSeconds": 991,
+      "title": "Asking ChatGPT If Asmongold Has an Addictive Personality"
+    },
+    {
+      "startSeconds": 1084,
+      "title": "Final Net Worth Calculation: $2.3 Million"
+    }
+  ],
+  "generatedAt": "2026-12-25T13:23:31Z",
+  "model": "gemini-helium",
+  "searchGrounded": true
+}
