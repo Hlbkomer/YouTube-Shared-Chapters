@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "videoId": "2wwvoyutCMw",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Christmas Eve Reaction: Cédric Doumbé Knocks Out Jake Paul Cold"
+    },
+    {
+      "startSeconds": 47,
+      "title": "The Marathon 14-Fight Card and Doumbé's Stroller Walkout"
+    },
+    {
+      "startSeconds": 89,
+      "title": "Early Rounds Breakdown, Overturned Knockdown, and the Size Gap"
+    },
+    {
+      "startSeconds": 168,
+      "title": "Doumbé Finds His Rhythm and Delivers the Round 6 KO"
+    },
+    {
+      "startSeconds": 236,
+      "title": "MVP's Gamble on Doumbé and His Uncertain Future"
+    },
+    {
+      "startSeconds": 292,
+      "title": "KSI Crashes the Ring to Stone Cold Music for an Impromptu Face-Off"
+    },
+    {
+      "startSeconds": 371,
+      "title": "Why the KSI Stunt Was Ill-Timed and Robbed Doumbé's Moment"
+    },
+    {
+      "startSeconds": 483,
+      "title": "Dan Hardy Calls It Shameful & Undercard Recap (Cameron, Overeem)"
+    },
+    {
+      "startSeconds": 560,
+      "title": "Should Jake Paul Retire After Another Possible Broken Jaw?"
+    },
+    {
+      "startSeconds": 652,
+      "title": "Jake the Promoter vs. Jake the Boxer & More on the KSI Pitch"
+    },
+    {
+      "startSeconds": 762,
+      "title": "Stars in Dubai, Darren Till vs. KSI Idea, and Card Verdict"
+    },
+    {
+      "startSeconds": 831,
+      "title": "Merry Christmas, Uncrowned Plugs, and Jan 4 Awards Show Preview"
+    }
+  ],
+  "generatedAt": "2026-12-25T00:00:48Z",
+  "model": "gemini-helium",
+  "searchGrounded": true
+}
