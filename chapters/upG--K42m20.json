@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "videoId": "upG--K42m20",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Reakce na drtivé KO Jakea Paula od Cédrica Doumbého"
+    },
+    {
+      "startSeconds": 50,
+      "title": "Váhová nevýhoda Doumbého a Paulův slib o konci kariéry"
+    },
+    {
+      "startSeconds": 220,
+      "title": "Kdo je Cédric Doumbé a co dál s kariérou Jakea Paula"
+    },
+    {
+      "startSeconds": 350,
+      "title": "Nástup s kočárkem, trash talk a rozbor zápasu kolo po kole"
+    },
+    {
+      "startSeconds": 475,
+      "title": "Sporný knockdown v 1. kole a zaujatí komentátoři"
+    },
+    {
+      "startSeconds": 600,
+      "title": "Taktika klinče, dvojí metr a drtivé KO v šestém kole"
+    },
+    {
+      "startSeconds": 659,
+      "title": "Podcenil Paul přípravu? Paradox s MVP a léky na bolest"
+    },
+    {
+      "startSeconds": 900,
+      "title": "Doumbé vypnul šéfa: Proč Paulovi chybí boxerské zkušenosti"
+    },
+    {
+      "startSeconds": 1025,
+      "title": "Přínos Jakea Paula pro box a památné momenty Cédrica Doumbého"
+    },
+    {
+      "startSeconds": 1170,
+      "title": "Návrat legendy: Alistair Overeem porazil Errola Zimmermana"
+    },
+    {
+      "startSeconds": 1245,
+      "title": "Overeemův start v boxu, Rico Verhoeven a éra K-1 i UFC"
+    },
+    {
+      "startSeconds": 1488,
+      "title": "Výhled na turnaje ACA a Oktagon 100 a vánoční vzkaz"
+    }
+  ],
+  "generatedAt": "2026-12-25T10:02:07Z",
+  "model": "gemini-helium",
+  "searchGrounded": true
+}
