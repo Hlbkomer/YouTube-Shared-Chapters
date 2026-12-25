@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "videoId": "GOoiAmhNfZI",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Hitsmas 2026 Rules and Hitman Roulette Setup"
+    },
+    {
+      "startSeconds": 90,
+      "title": "Jeff Grubb's Sapienza Assignment: Dino Bosco"
+    },
+    {
+      "startSeconds": 252,
+      "title": "Jeff Grubb Begins the Hunt (Inverted Controls)"
+    },
+    {
+      "startSeconds": 442,
+      "title": "Stealing the Security Officer Disguise and Cleaver"
+    },
+    {
+      "startSeconds": 786,
+      "title": "Grubb Gets Caught Trespassing and Makes a Run for It"
+    },
+    {
+      "startSeconds": 1254,
+      "title": "Grubb Hides in Bosco's Trailer Waiting for the Kill"
+    },
+    {
+      "startSeconds": 1645,
+      "title": "Eliminating Dino Bosco and Escaping Sapienza"
+    },
+    {
+      "startSeconds": 1927,
+      "title": "Will's Haven Island Assignment: Carl Lewis and the Pirate Saber"
+    },
+    {
+      "startSeconds": 2033,
+      "title": "Will Goes Lifeguard Fishing for a Saber"
+    },
+    {
+      "startSeconds": 2380,
+      "title": "Will's Run Ends in a Shootout"
+    },
+    {
+      "startSeconds": 2442,
+      "title": "Dan's Hokkaido Assignment: Katashi Ito and the Katana"
+    },
+    {
+      "startSeconds": 2700,
+      "title": "Dan Gets the Chef Disguise and Searches for the Katana"
+    },
+    {
+      "startSeconds": 3330,
+      "title": "Dan Steals the Cowboy Outfit and Infiltrates for the Katana"
+    },
+    {
+      "startSeconds": 3670,
+      "title": "Dan Grabs the Katana and Heads to the Morgue"
+    },
+    {
+      "startSeconds": 4135,
+      "title": "Dan Marks Katashi Ito and Gets Into a Shootout"
+    },
+    {
+      "startSeconds": 4280,
+      "title": "Mike's Paris Holiday Assignment: Become Santa Claus"
+    },
+    {
+      "startSeconds": 4675,
+      "title": "Mike Hunts for Santa in the Palace Basement"
+    },
+    {
+      "startSeconds": 5370,
+      "title": "Mike Misses Santa and Keeps Waiting"
+    },
+    {
+      "startSeconds": 5925,
+      "title": "Mike Kills Santa and Steals the Suit"
+    },
+    {
+      "startSeconds": 6085,
+      "title": "Santa 47 Eliminates the Target with a Christmas Present"
+    },
+    {
+      "startSeconds": 6235,
+      "title": "Escape by Chimney and Hitsmas 2026 Wrap-Up"
+    }
+  ],
+  "generatedAt": "2026-12-25T14:30:57Z",
+  "model": "gemini-helium",
+  "searchGrounded": true
+}
