@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "videoId": "NHNqmnATCJM",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Starting Look Outside on Survivor mode"
+    },
+    {
+      "startSeconds": 151,
+      "title": "Immediately looking outside for an instant game over"
+    },
+    {
+      "startSeconds": 194,
+      "title": "Starting over, meeting Sybil, and naming Reggie"
+    },
+    {
+      "startSeconds": 326,
+      "title": "Exploring Reggie's apartment and watering the plant"
+    },
+    {
+      "startSeconds": 527,
+      "title": "Stepping into the hallway and finding a baseball bat"
+    },
+    {
+      "startSeconds": 690,
+      "title": "First fight: Wounded neighbor with an eye in his chest"
+    },
+    {
+      "startSeconds": 887,
+      "title": "Fighting an onlooker and looting the safe"
+    },
+    {
+      "startSeconds": 1109,
+      "title": "Weapon durability and learning the apartment save mechanic"
+    },
+    {
+      "startSeconds": 1216,
+      "title": "Saving with Sybil and playing Mad Wheels 97"
+    },
+    {
+      "startSeconds": 1319,
+      "title": "Trading sports gear with the umpire at the door"
+    },
+    {
+      "startSeconds": 1591,
+      "title": "Hallway battles and what level we'd be in real life"
+    },
+    {
+      "startSeconds": 1745,
+      "title": "Meeting Aster the astronomer on Floor 2"
+    },
+    {
+      "startSeconds": 1920,
+      "title": "Jeanne's laundry quest and raiding her kitchen"
+    },
+    {
+      "startSeconds": 2088,
+      "title": "Getting the Room 21 key, fleeing a monster, and finding a gun"
+    },
+    {
+      "startSeconds": 2343,
+      "title": "Meeting Lyle and trading a kiss for photo paper"
+    },
+    {
+      "startSeconds": 2627,
+      "title": "Shooting the mold dog and dodging a shadow monster"
+    },
+    {
+      "startSeconds": 2808,
+      "title": "Rat ambush and getting infected"
+    },
+    {
+      "startSeconds": 2882,
+      "title": "Talking to Rafta trapped inside the blood pipe"
+    },
+    {
+      "startSeconds": 2996,
+      "title": "Reading Jasper's letter and surviving the giant rat"
+    },
+    {
+      "startSeconds": 3152,
+      "title": "Finding the fountain pen and ignoring the crying baby"
+    },
+    {
+      "startSeconds": 3245,
+      "title": "Kneeling to the Rat King and getting a brutal game over"
+    },
+    {
+      "startSeconds": 3380,
+      "title": "Jeff and Chuck wrap up their thoughts on Look Outside"
+    }
+  ],
+  "generatedAt": "2026-12-26T14:11:27Z",
+  "model": "gemini-helium",
+  "searchGrounded": true
+}
