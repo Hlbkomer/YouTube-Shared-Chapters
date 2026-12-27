@@ -1,0 +1,137 @@
+{
+  "schemaVersion": 1,
+  "videoId": "4YPVtgiSeGI",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Suzanne Collins's Inspirations and Adapting The Hunger Games"
+    },
+    {
+      "startSeconds": 210,
+      "title": "Casting Katniss Everdeen and Peeta Mellark"
+    },
+    {
+      "startSeconds": 268,
+      "title": "The Treaty of Treason and Panem's Backstory"
+    },
+    {
+      "startSeconds": 341,
+      "title": "Seneca Crane's Interview and Capitol Costuming"
+    },
+    {
+      "startSeconds": 425,
+      "title": "Prim's Nightmare and Katniss's Song"
+    },
+    {
+      "startSeconds": 543,
+      "title": "District 12, Illegal Hunting, and Meeting Gale"
+    },
+    {
+      "startSeconds": 670,
+      "title": "Effie Trinket and Gale's Political Talk"
+    },
+    {
+      "startSeconds": 878,
+      "title": "The Hob and the Mockingjay Pin Origins"
+    },
+    {
+      "startSeconds": 1013,
+      "title": "The Reaping Square and Haymitch's Missing Scene"
+    },
+    {
+      "startSeconds": 1195,
+      "title": "President Snow's Narration and Casting Donald Sutherland"
+    },
+    {
+      "startSeconds": 1309,
+      "title": "Prim Is Reaped and Katniss Volunteers"
+    },
+    {
+      "startSeconds": 1393,
+      "title": "Peeta Is Chosen and the Bread Flashback"
+    },
+    {
+      "startSeconds": 1523,
+      "title": "Boarding the Train and Meeting Haymitch"
+    },
+    {
+      "startSeconds": 1780,
+      "title": "Arriving at the Capitol and Meeting Cinna"
+    },
+    {
+      "startSeconds": 1841,
+      "title": "The Tribute Parade and the Girl on Fire"
+    },
+    {
+      "startSeconds": 1945,
+      "title": "The Penthouse and the Avox Servants"
+    },
+    {
+      "startSeconds": 2016,
+      "title": "The Training Center, Foxface, and Peeta's Camouflage"
+    },
+    {
+      "startSeconds": 2311,
+      "title": "Katniss's Private Session and Shooting the Apple"
+    },
+    {
+      "startSeconds": 2450,
+      "title": "Training Scores and President Snow's Warning"
+    },
+    {
+      "startSeconds": 2540,
+      "title": "Caesar Flickerman's Interviews and the Star-Crossed Lovers"
+    },
+    {
+      "startSeconds": 2730,
+      "title": "The Cornucopia and Entering the Arena"
+    },
+    {
+      "startSeconds": 2915,
+      "title": "The Bloodbath, Water, and the Fallen Tributes"
+    },
+    {
+      "startSeconds": 3077,
+      "title": "Peeta Joins the Careers and the Wall of Fire"
+    },
+    {
+      "startSeconds": 3226,
+      "title": "Rue, Tracker Jackers, and Katniss's Hallucinations"
+    },
+    {
+      "startSeconds": 3434,
+      "title": "Destroying the Supplies and Rue's Death"
+    },
+    {
+      "startSeconds": 3575,
+      "title": "District 11's Riot and the Two-Victor Rule Change"
+    },
+    {
+      "startSeconds": 3712,
+      "title": "Peeta's Wound, the Cave, and the First Kiss"
+    },
+    {
+      "startSeconds": 3828,
+      "title": "The Feast, Thresh vs Clove, and Exclusive Trivia"
+    },
+    {
+      "startSeconds": 4019,
+      "title": "Foxface's Death and the Nightlock Berries"
+    },
+    {
+      "startSeconds": 4054,
+      "title": "The Mutts and the Cornucopia Showdown with Cato"
+    },
+    {
+      "startSeconds": 4274,
+      "title": "The Rule Reversal and Nightlock Standoff"
+    },
+    {
+      "startSeconds": 4324,
+      "title": "Seneca Crane's Fate, Ending Explained, and Box Office"
+    }
+  ],
+  "generatedAt": "2026-12-27T17:03:51Z",
+  "model": "gemini-helium",
+  "searchGrounded": true
+}
