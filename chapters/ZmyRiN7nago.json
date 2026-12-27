@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "videoId": "ZmyRiN7nago",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "What a Lost Decade Actually Means"
+    },
+    {
+      "startSeconds": 196,
+      "title": "S&P 500 1970s Lost Decade & the 4-Year Cycle"
+    },
+    {
+      "startSeconds": 446,
+      "title": "Why Lost Decades Happen (Inflation & Unemployment)"
+    },
+    {
+      "startSeconds": 650,
+      "title": "Mapping Bitcoin's Path Through 2027–2030"
+    },
+    {
+      "startSeconds": 935,
+      "title": "Fed Balance Sheet & Quantitative Tightening"
+    },
+    {
+      "startSeconds": 1078,
+      "title": "Bitcoin vs. S&P 500 & Tight Liquidity Risk"
+    },
+    {
+      "startSeconds": 1303,
+      "title": "Bitcoin vs. Nvidia: 13 Years of Valuation"
+    },
+    {
+      "startSeconds": 1419,
+      "title": "Why Nobody Recognizes a Lost Decade Until It Ends"
+    },
+    {
+      "startSeconds": 1543,
+      "title": "2030s Price Outlook & Why You Can Still Make Money"
+    }
+  ],
+  "generatedAt": "2026-12-27T23:15:14Z",
+  "model": "gemini-helium",
+  "searchGrounded": true
+}
