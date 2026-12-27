@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "videoId": "QcEEmAawdRA",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "ALF 1: velký rozpočet a jména na kartě"
+    },
+    {
+      "startSeconds": 72,
+      "title": "Incident s Paulem Costou na tiskovce a náhradník Lutterbach"
+    },
+    {
+      "startSeconds": 195,
+      "title": "Frederic Vosgröne vs. Zhangorazov a jeho návrat do Oktagonu"
+    },
+    {
+      "startSeconds": 339,
+      "title": "Vagaev vs. Pereira, Kutateladze vs. Lobov a další zápasy ALF 1"
+    },
+    {
+      "startSeconds": 424,
+      "title": "Roman Dolidze ukončil Lyota Machidu a remíza Mokaeva"
+    },
+    {
+      "startSeconds": 489,
+      "title": "Hlavní zápas: Khamzat Chimaev dominoval nad Michaelem Pagem"
+    },
+    {
+      "startSeconds": 559,
+      "title": "Přesun na ACA 211: Kunchenko a byznys model bez reklam"
+    },
+    {
+      "startSeconds": 795,
+      "title": "Dipchikov doručil KO, Brazilec Moisés a nestárnoucí Galiev vs. Ramos"
+    },
+    {
+      "startSeconds": 985,
+      "title": "Shamil Basaev vs. Alexander Grozny a neoblíbený Amir Aliakbari"
+    },
+    {
+      "startSeconds": 1138,
+      "title": "Štípaná Zaur Gadzhiev vs. Artem Reznikov"
+    },
+    {
+      "startSeconds": 1179,
+      "title": "Titulák muší váhy: šílený opožděný knockout"
+    },
+    {
+      "startSeconds": 1260,
+      "title": "Alexander Shlemenko vs. Ramazan Emeev a neuvěřitelná 70. výhra"
+    },
+    {
+      "startSeconds": 1378,
+      "title": "Eduard Vartanyan porazil Alberta Tumenova a míří za status GOATa ACA"
+    },
+    {
+      "startSeconds": 1468,
+      "title": "Plány na konec roku: Oktagon 100, Lucerna a box"
+    }
+  ],
+  "generatedAt": "2026-12-27T10:19:10Z",
+  "model": "gemini-helium",
+  "searchGrounded": true
+}
