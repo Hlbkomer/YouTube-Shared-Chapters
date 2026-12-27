@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "videoId": "gVcl1Oo6Dtw",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Densha de Go! Nostalgia & Retro Rail Japan"
+    },
+    {
+      "startSeconds": 100,
+      "title": "Speed Limits, Horn Zones & First Run on the Okitama Line"
+    },
+    {
+      "startSeconds": 215,
+      "title": "Blowing Straight Through Tsukinosato Station"
+    },
+    {
+      "startSeconds": 287,
+      "title": "Trying Again & Dialing in the Brakes"
+    },
+    {
+      "startSeconds": 546,
+      "title": "Nailing the Approach to Hogu Station"
+    },
+    {
+      "startSeconds": 663,
+      "title": "Trolley Problems, Disney Monorail & Shirokawa Stop"
+    },
+    {
+      "startSeconds": 807,
+      "title": "1990s Japan Vibes & American Nostalgia for Madden 95"
+    },
+    {
+      "startSeconds": 893,
+      "title": "Overshooting Musashi-Narimasu & Game Over"
+    },
+    {
+      "startSeconds": 959,
+      "title": "Switching to the Underground Metro Line"
+    },
+    {
+      "startSeconds": 1012,
+      "title": "TMNT Subway Layers & Feeling Bad for the Driver in Speed"
+    },
+    {
+      "startSeconds": 1110,
+      "title": "Chasing the Sub-Meter Stop"
+    },
+    {
+      "startSeconds": 1246,
+      "title": "Retro Rail Japan Price, Steam Deck & Verdict"
+    },
+    {
+      "startSeconds": 1306,
+      "title": "One Last Horn-Blasting Stop at Togoshi"
+    }
+  ],
+  "generatedAt": "2026-12-27T14:16:14Z",
+  "model": "gemini-helium",
+  "searchGrounded": true
+}
