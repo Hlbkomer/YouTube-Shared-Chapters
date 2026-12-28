@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "videoId": "pzL4nlQIgOo",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Trump Stops Donating Free Military Protection"
+    },
+    {
+      "startSeconds": 115,
+      "title": "Explaining Why the Iran Blockade Isn't a War"
+    },
+    {
+      "startSeconds": 236,
+      "title": "US Military Amasses Forces Near Cuba"
+    },
+    {
+      "startSeconds": 329,
+      "title": "Mexican President Claudia Sheinbaum Warns Against Cuba Action"
+    },
+    {
+      "startSeconds": 359,
+      "title": "Trump Cuts Off US Aid to Israel After Gadi Eisenkot Visit"
+    },
+    {
+      "startSeconds": 511,
+      "title": "Tucker Carlson Claims Pete Hegseth Wants to Escalate With Iran"
+    },
+    {
+      "startSeconds": 670,
+      "title": "How Tucker Carlson Targets Hegseth and Marco Rubio"
+    },
+    {
+      "startSeconds": 756,
+      "title": "KashKick Sponsor Read"
+    },
+    {
+      "startSeconds": 820,
+      "title": "Iraq War vs Iran War & Hegseth's Wife Allegations"
+    },
+    {
+      "startSeconds": 1066,
+      "title": "Questioning Tucker Carlson's Anonymous Leaks"
+    },
+    {
+      "startSeconds": 1118,
+      "title": "Pete Hegseth Responds and Ratios Tucker Carlson"
+    },
+    {
+      "startSeconds": 1291,
+      "title": "Tucker Carlson Interviews Mother Agapia on Palestine"
+    },
+    {
+      "startSeconds": 1397,
+      "title": "Buckley Carlson Defends Tyler Robinson on Christmas"
+    },
+    {
+      "startSeconds": 1480,
+      "title": "Defending Hegseth & Support on Locals"
+    }
+  ],
+  "generatedAt": "2026-12-28T21:18:12Z",
+  "model": "gemini-helium",
+  "searchGrounded": true
+}
