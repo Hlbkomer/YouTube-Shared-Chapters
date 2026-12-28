@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "videoId": "z_O4cqnNHv0",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Bitcoin bounces off $40k low and enters the realized price zone"
+    },
+    {
+      "startSeconds": 104,
+      "title": "Comparing time spent below the realized price in 2014, 2018, and 2022"
+    },
+    {
+      "startSeconds": 308,
+      "title": "The 2020 pandemic exception and the need for a Fed policy response"
+    },
+    {
+      "startSeconds": 456,
+      "title": "Why this cycle looks like a larger version of 2019"
+    },
+    {
+      "startSeconds": 603,
+      "title": "S&P 500 200-week moving average and the 2018 vs. 2026 candle pattern"
+    },
+    {
+      "startSeconds": 693,
+      "title": "Bitcoin's step-down lows from $80k to $60k to $40k"
+    },
+    {
+      "startSeconds": 857,
+      "title": "Dubious speculation on the Q4 2026 to Q1 2027 bottoming window"
+    },
+    {
+      "startSeconds": 989,
+      "title": "Rate hikes in January and March as the main risk for a spring recovery"
+    },
+    {
+      "startSeconds": 1072,
+      "title": "On-chain risk drops to 0.103 and why exact bottoms don't matter"
+    },
+    {
+      "startSeconds": 1174,
+      "title": "Bitcoin performance after the first rate hike and elevated liquidity risk"
+    },
+    {
+      "startSeconds": 1304,
+      "title": "Benjamin's risk-averse DCA strategy and protecting your gains"
+    },
+    {
+      "startSeconds": 1371,
+      "title": "Bitcoin vs. gold ratio heading back toward range lows around 9"
+    }
+  ],
+  "generatedAt": "2026-12-28T21:01:40Z",
+  "model": "gemini-helium",
+  "searchGrounded": true
+}
