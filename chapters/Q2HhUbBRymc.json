@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "videoId": "Q2HhUbBRymc",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "xQc's AI Brain Rot Tweet & Frying His PC"
+    },
+    {
+      "startSeconds": 44,
+      "title": "xQc's AI-Generated Mouse Game (Claude Version)"
+    },
+    {
+      "startSeconds": 145,
+      "title": "Comparing Astra's Version of the Mouse Game"
+    },
+    {
+      "startSeconds": 218,
+      "title": "Vibe-Coded Oil Digging Game: Black Gold"
+    },
+    {
+      "startSeconds": 286,
+      "title": "The Mouse Game Cutscene & Rat King"
+    },
+    {
+      "startSeconds": 356,
+      "title": "ChatGPT's Trolley Problem: 5 Robots vs. 1 Human"
+    },
+    {
+      "startSeconds": 441,
+      "title": "xQc vs. His Own AI Agents: \"I Am HR\""
+    },
+    {
+      "startSeconds": 509,
+      "title": "Indie Dev Accuses xQc of Cloning Basement to the Sky"
+    },
+    {
+      "startSeconds": 631,
+      "title": "IGN's Hit Piece on xQc & AI Backlash"
+    },
+    {
+      "startSeconds": 709,
+      "title": "xQc Responds & Why Game Cloning Is Inevitable"
+    },
+    {
+      "startSeconds": 816,
+      "title": "Why IGN Wants to Control the Culture Around AI"
+    },
+    {
+      "startSeconds": 859,
+      "title": "Basement to the Sky Copied Kerbal Space Program Too"
+    }
+  ],
+  "generatedAt": "2026-12-28T02:36:21Z",
+  "model": "gemini-helium",
+  "searchGrounded": true
+}
