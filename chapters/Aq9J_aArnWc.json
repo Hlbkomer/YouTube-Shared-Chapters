@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "videoId": "Aq9J_aArnWc",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Pitching the biblical purgatory lore and game structure"
+    },
+    {
+      "startSeconds": 414,
+      "title": "Setting up Skydive AI to relay notes to Codex"
+    },
+    {
+      "startSeconds": 616,
+      "title": "Explaining the three realms, Nephilim goddesses, and divine dagger story"
+    },
+    {
+      "startSeconds": 1054,
+      "title": "Skydive hijacks and freezes Asmongold's mouse cursor"
+    },
+    {
+      "startSeconds": 1480,
+      "title": "Admitting he focused too much on lore instead of gameplay"
+    },
+    {
+      "startSeconds": 1577,
+      "title": "Showing off the Meadows zone, loot tiers, and weapons"
+    },
+    {
+      "startSeconds": 1769,
+      "title": "Ditching Skydive to talk directly to Codex"
+    },
+    {
+      "startSeconds": 1953,
+      "title": "Ordering Codex to build a 17-slot classic RPG inventory"
+    },
+    {
+      "startSeconds": 2135,
+      "title": "Fighting the first Meadows boss and unlocking the egg launcher"
+    },
+    {
+      "startSeconds": 2362,
+      "title": "Prompting the Thornwood forest maze and giant tree boss"
+    },
+    {
+      "startSeconds": 2595,
+      "title": "Complete PC freeze forces a stream restart"
+    },
+    {
+      "startSeconds": 2942,
+      "title": "Testing the brutal hard-mode Omega boss fight"
+    },
+    {
+      "startSeconds": 3242,
+      "title": "Trying out the new Hollow Heart giant tree boss"
+    },
+    {
+      "startSeconds": 3566,
+      "title": "Chat tells him to switch to Claude AI"
+    },
+    {
+      "startSeconds": 3741,
+      "title": "Realizing AI vibe coding is way harder than it looks"
+    },
+    {
+      "startSeconds": 3956,
+      "title": "Admitting he's not a creative person and is getting overwhelmed"
+    },
+    {
+      "startSeconds": 4301,
+      "title": "Giving it one last shot with Claude tomorrow"
+    }
+  ],
+  "generatedAt": "2026-12-28T21:43:09Z",
+  "model": "gemini-helium",
+  "searchGrounded": true
+}
