@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "videoId": "bk9tLQ82ETs",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "OKTAGON 100: Představení zápasu Hála vs. Lengál a hosta Aleše Seiferta"
+    },
+    {
+      "startSeconds": 60,
+      "title": "Proč je Stand and Bang pro OKTAGON geniální tah"
+    },
+    {
+      "startSeconds": 216,
+      "title": "Jak se na zápas dívá boxing expert: Flow Hály vs. boxerská minulost Lengála"
+    },
+    {
+      "startSeconds": 388,
+      "title": "Lengálova neporažená bilance v boxu, výhra nad Balážem a duel se Sivákem"
+    },
+    {
+      "startSeconds": 599,
+      "title": "Sázkové kurzy a jak kartami zamíchá povolení loktů"
+    },
+    {
+      "startSeconds": 653,
+      "title": "Hálův kemp v Uzbekistánu a příprava na Lengálovu rychlost"
+    },
+    {
+      "startSeconds": 777,
+      "title": "Rozdíl mezi boxem v ringu a v kulaté kleci OKTAGONu"
+    },
+    {
+      "startSeconds": 1032,
+      "title": "Údery na tělo: Zbraně Pepy Hály a riziko pro Lengála"
+    },
+    {
+      "startSeconds": 1244,
+      "title": "Váha jako faktor: 75 kg, shazování přes Vánoce a skutečný rozdíl"
+    },
+    {
+      "startSeconds": 1502,
+      "title": "Závěrečné predikce: Kdo si odnese první titul Stand and Bang?"
+    }
+  ],
+  "generatedAt": "2026-12-28T07:53:06Z",
+  "model": "gemini-helium",
+  "searchGrounded": true
+}
