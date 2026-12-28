@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "videoId": "dy6t99wnEb0",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "The New Harry Potter TV Show and J.K. Rowling's Viral Christmas Tweet"
+    },
+    {
+      "startSeconds": 128,
+      "title": "Sponsor: Testerup"
+    },
+    {
+      "startSeconds": 182,
+      "title": "Reacting to Akkad Daily's Take on the HBO Reboot and Black Snape"
+    },
+    {
+      "startSeconds": 391,
+      "title": "How J.K. Rowling Got Radicalized by Reality"
+    },
+    {
+      "startSeconds": 491,
+      "title": "The All-British Cast Rule and Why Robin Williams Lost Dumbledore"
+    },
+    {
+      "startSeconds": 612,
+      "title": "Viral Black Snape Memes and the Parody Twitter Account"
+    },
+    {
+      "startSeconds": 755,
+      "title": "Debating \"This Time We Did It Right\" and the Original Movies"
+    },
+    {
+      "startSeconds": 1030,
+      "title": "Rowling Defends Paapa Essiedu's Casting and \"Melanin Is Irrelevant\""
+    },
+    {
+      "startSeconds": 1277,
+      "title": "Fact-Checking Book Descriptions and Retroactive Diversity Tweets"
+    },
+    {
+      "startSeconds": 1689,
+      "title": "Hollywood Decline, Classic Feminism, and Why Nux Isn't Surprised"
+    },
+    {
+      "startSeconds": 2046,
+      "title": "Watching the Show With His Wife & Locals Plug"
+    }
+  ],
+  "generatedAt": "2026-12-28T18:29:01Z",
+  "model": "gemini-helium",
+  "searchGrounded": true
+}
