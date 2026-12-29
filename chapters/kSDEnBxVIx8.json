@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "videoId": "kSDEnBxVIx8",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Why Asmongold celebrated US strikes on Cuba"
+    },
+    {
+      "startSeconds": 100,
+      "title": "Hasan calls Asmongold's audience inconsistent and reactionary"
+    },
+    {
+      "startSeconds": 152,
+      "title": "Trump, Kamala Harris, and being pro-war for US interests"
+    },
+    {
+      "startSeconds": 197,
+      "title": "Responding to Hasan's \"sadistic violence\" and European MAGA claims"
+    },
+    {
+      "startSeconds": 288,
+      "title": "Reacting to Hasan's \"failed endeavor\" and nuclear power analogy"
+    },
+    {
+      "startSeconds": 423,
+      "title": "Conditions in Cuba and Hasan's PhD frustration rant"
+    },
+    {
+      "startSeconds": 546,
+      "title": "\"Main spec vs side quest\": Hasan's Dunning-Kruger accusation"
+    },
+    {
+      "startSeconds": 656,
+      "title": "Comparing Cuba to Turkey, Saudi Arabia, UAE, and Ukraine"
+    },
+    {
+      "startSeconds": 727,
+      "title": "Why proximity matters more than brutality with Cuba"
+    },
+    {
+      "startSeconds": 837,
+      "title": "Addressing the \"grifter\" accusation and reacting to Hasan's Crimea clip"
+    }
+  ],
+  "generatedAt": "2026-12-29T18:45:59Z",
+  "model": "gemini-helium",
+  "searchGrounded": true
+}
