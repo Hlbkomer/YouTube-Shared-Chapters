@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "videoId": "xf7Fei3Tql8",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Crypto Social Risk Drops to Historic Lows"
+    },
+    {
+      "startSeconds": 124,
+      "title": "How Social Risk Is Measured (Coinbase App, Google Trends, YouTube)"
+    },
+    {
+      "startSeconds": 212,
+      "title": "Comparing Today's Social Interest to 2018–2023 Cycles"
+    },
+    {
+      "startSeconds": 294,
+      "title": "Why Retail Left: Memecoin Scams and Rising Bitcoin Dominance"
+    },
+    {
+      "startSeconds": 354,
+      "title": "Fed Balance Sheet, Net Liquidity, and Capitulation on Apathy"
+    },
+    {
+      "startSeconds": 520,
+      "title": "Why Apathetic Tops Lead to Fakeouts and Smaller Drops"
+    },
+    {
+      "startSeconds": 666,
+      "title": "Bitcoin Dominance and the Top 100 Advance Decline Index"
+    },
+    {
+      "startSeconds": 756,
+      "title": "Crypto's Lack of Market Experience and Get-Rich-Quick Traps"
+    },
+    {
+      "startSeconds": 867,
+      "title": "Presidential Memecoins, ETFs, and Tight Monetary Policy"
+    },
+    {
+      "startSeconds": 945,
+      "title": "Flushing Out Grifters and Waiting for Higher Highs in Social Risk"
+    }
+  ],
+  "generatedAt": "2026-12-29T17:38:33Z",
+  "model": "gemini-helium",
+  "searchGrounded": true
+}
