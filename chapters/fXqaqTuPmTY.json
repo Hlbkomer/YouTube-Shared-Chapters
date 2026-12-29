@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "videoId": "fXqaqTuPmTY",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Switching to Claude after yesterday's crash out"
+    },
+    {
+      "startSeconds": 168,
+      "title": "Asking Claude about overnight progress and adding a boss rush menu"
+    },
+    {
+      "startSeconds": 404,
+      "title": "First look at the new game: combat, weapons, and random events"
+    },
+    {
+      "startSeconds": 731,
+      "title": "Exploring the talent tree Claude built overnight"
+    },
+    {
+      "startSeconds": 910,
+      "title": "Fighting mini-bosses, goblins, and exploring the bigger map"
+    },
+    {
+      "startSeconds": 1150,
+      "title": "Requesting a leprechaun rainbow event and screen shake slider"
+    },
+    {
+      "startSeconds": 1206,
+      "title": "First boss fight against the giant chicken"
+    },
+    {
+      "startSeconds": 1411,
+      "title": "Testing the new weapon, Bushwood mini-boss, and honey jar event"
+    },
+    {
+      "startSeconds": 1775,
+      "title": "Using the Boss Fights menu to test the Elder Tree boss"
+    },
+    {
+      "startSeconds": 1922,
+      "title": "Exploring the Earth Temple, puzzles, and Beetle boss fight"
+    },
+    {
+      "startSeconds": 2478,
+      "title": "Water Temple and the Serpent boss fight"
+    },
+    {
+      "startSeconds": 2894,
+      "title": "Temple of Fire and the Cerberus boss fight"
+    },
+    {
+      "startSeconds": 3390,
+      "title": "Sharing the game's full story outline and AI cinematic plans"
+    },
+    {
+      "startSeconds": 3607,
+      "title": "Having Claude parse chat feedback for new weapons and features"
+    },
+    {
+      "startSeconds": 3776,
+      "title": "Explaining the Astral Realm, Nephilim goddesses, and true ending lore"
+    },
+    {
+      "startSeconds": 4261,
+      "title": "Plans for releasing on Steam for free, boss tier sets, and level cap"
+    },
+    {
+      "startSeconds": 4562,
+      "title": "Brainstorming new spells, staves, and why he'd never add mounts"
+    },
+    {
+      "startSeconds": 4745,
+      "title": "Why making a gacha game with Rich would be easy money"
+    },
+    {
+      "startSeconds": 4862,
+      "title": "Post-game weapon tiers, kiss-curse items, and multiplayer concerns"
+    },
+    {
+      "startSeconds": 5225,
+      "title": "Fixing textures, color saturation, and learning game dev vocabulary"
+    },
+    {
+      "startSeconds": 5469,
+      "title": "How much the Claude subscription actually cost to build the game"
+    }
+  ],
+  "generatedAt": "2026-12-29T13:25:34Z",
+  "model": "gemini-helium",
+  "searchGrounded": true
+}
