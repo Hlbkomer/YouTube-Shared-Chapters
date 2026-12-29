@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "videoId": "-9RCA8r0ukg",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Jotkovo dramatické vážení a nedostatek vody na hotelu"
+    },
+    {
+      "startSeconds": 53,
+      "title": "Kauza Yzomandias vs. Ektor: Novotného omluva a zájem o Calina"
+    },
+    {
+      "startSeconds": 264,
+      "title": "Rýpanec Borise Marhanského z RFA do kauzy s rappery"
+    },
+    {
+      "startSeconds": 351,
+      "title": "OKTAGON Time: Attila s Karlosem a noví bojovníci z Cage Game"
+    },
+    {
+      "startSeconds": 544,
+      "title": "Nový titulový opasek OKTAGONu a stříbrný Stand & Bang pás"
+    },
+    {
+      "startSeconds": 681,
+      "title": "Nové rukavice Hayabusa: bezpečnější design a sporná výstelka"
+    },
+    {
+      "startSeconds": 905,
+      "title": "Nová klec s LED prvky a lepšími úhly pro kamery"
+    },
+    {
+      "startSeconds": 961,
+      "title": "Josef Hála v reality show Asia Express a spolupráce s Primou"
+    },
+    {
+      "startSeconds": 1086,
+      "title": "Road to 2027: plán turnajů na další půlrok a otazník nad Polskem"
+    },
+    {
+      "startSeconds": 1219,
+      "title": "Zákulisí tiskovky bojovníků a první ohlasy před OKTAGON 100"
+    },
+    {
+      "startSeconds": 1384,
+      "title": "Navýšení bonusu na 10 000 € a soutěž o milion"
+    },
+    {
+      "startSeconds": 1547,
+      "title": "Končí Tipsport jako hlavní sponzor OKTAGONu?"
+    },
+    {
+      "startSeconds": 1614,
+      "title": "Přestřelka Fleury vs. Muradov a názor na Jotkovo vážení"
+    },
+    {
+      "startSeconds": 1738,
+      "title": "Tip: Žemla vs. náhradník v debutu na OKTAGON 100"
+    },
+    {
+      "startSeconds": 1905,
+      "title": "Tip: Eva Erdélyiová vs. Jana Lamačová"
+    },
+    {
+      "startSeconds": 2004,
+      "title": "Tip: Max Holzer vs. Robin Chaloupka"
+    },
+    {
+      "startSeconds": 2120,
+      "title": "Tip: Dusis vs. Benát"
+    },
+    {
+      "startSeconds": 2222,
+      "title": "Tip: Ivan Buchinger vs. Aksu"
+    },
+    {
+      "startSeconds": 2311,
+      "title": "Tip: Daud vs. Marko Novák"
+    },
+    {
+      "startSeconds": 2380,
+      "title": "Tip: Attila Végh vs. Luke Barnatt (Stand & Bang)"
+    },
+    {
+      "startSeconds": 2461,
+      "title": "Tip: Will Fleury vs. Daniel Škvor"
+    },
+    {
+      "startSeconds": 2594,
+      "title": "Tip: Josef Hála vs. Vladimír Lengál o pás Stand & Bang"
+    },
+    {
+      "startSeconds": 2793,
+      "title": "Tip: Karlos Vémola vs. Tomasz Narkun"
+    },
+    {
+      "startSeconds": 2852,
+      "title": "Tip: Makhmud Muradov vs. Krzysztof Jotko"
+    },
+    {
+      "startSeconds": 2956,
+      "title": "Celkový tiket na OKTAGON 100 za 100 Kč"
+    }
+  ],
+  "generatedAt": "2026-12-29T08:56:13Z",
+  "model": "gemini-helium",
+  "searchGrounded": true
+}
