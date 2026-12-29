@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "videoId": "4lRHQ-nHu_M",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Joe Russo's Chaotic Avengers Doomsday Press Tour"
+    },
+    {
+      "startSeconds": 42,
+      "title": "Claiming Avengers Doomsday Isn't a Safe Movie"
+    },
+    {
+      "startSeconds": 106,
+      "title": "The 'Made for 10-Year-Olds' Excuse & Conflicting Quotes"
+    },
+    {
+      "startSeconds": 261,
+      "title": "No Extended Cut & Letitia Wright's Cut Scenes"
+    },
+    {
+      "startSeconds": 323,
+      "title": "Dismissing Backlash & The CinemaScore B Controversy"
+    },
+    {
+      "startSeconds": 475,
+      "title": "Important Plot Details Left Offscreen (God Emperor Doom & LEGO Lore)"
+    },
+    {
+      "startSeconds": 560,
+      "title": "Loki's Wiped Arc & The Fantastic Four Sue Storm Contradiction"
+    },
+    {
+      "startSeconds": 654,
+      "title": "Why Relying on Director Interviews Hurts Doomsday Long-Term"
+    },
+    {
+      "startSeconds": 707,
+      "title": "Secret Wars Filming Schedule, AI Concerns & Comic Accuracy"
+    },
+    {
+      "startSeconds": 782,
+      "title": "Joe Russo's 'Sameness Fatigue' Irony"
+    },
+    {
+      "startSeconds": 824,
+      "title": "Breaking Down Doomsday's Second Weekend Box Office Drop"
+    },
+    {
+      "startSeconds": 914,
+      "title": "Please Stop Joe Russo From Talking"
+    }
+  ],
+  "generatedAt": "2026-12-29T15:06:05Z",
+  "model": "gemini-helium",
+  "searchGrounded": true
+}
