@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "videoId": "GVaZ8KE_Qd4",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Miami Cuban Americans Celebrate US Strikes on Cuba"
+    },
+    {
+      "startSeconds": 57,
+      "title": "Warning Cubans Watching to Stay Safe From the Regime"
+    },
+    {
+      "startSeconds": 212,
+      "title": "Reading Trump's Official Statement on the Havana Military Strikes"
+    },
+    {
+      "startSeconds": 247,
+      "title": "Breaking Down Why the US Is Targeting Cuba"
+    },
+    {
+      "startSeconds": 405,
+      "title": "Reacting to Hasan Piker and the State Department Cuba Claims"
+    },
+    {
+      "startSeconds": 643,
+      "title": "73% of Miami Cubans Support US Military Action"
+    },
+    {
+      "startSeconds": 755,
+      "title": "Nick Shirley Interviews Cubans About US Intervention"
+    },
+    {
+      "startSeconds": 836,
+      "title": "Ana Navarro Condemns the Castro Regime on Cuba Strikes"
+    },
+    {
+      "startSeconds": 958,
+      "title": "Denims Calls Celebrating Cuban Americans 'Cattle'"
+    },
+    {
+      "startSeconds": 1208,
+      "title": "Asking Grok About the 'Gusano' Slur and Twitch Moderation"
+    }
+  ],
+  "generatedAt": "2026-12-29T03:54:25Z",
+  "model": "gemini-helium",
+  "searchGrounded": true
+}
