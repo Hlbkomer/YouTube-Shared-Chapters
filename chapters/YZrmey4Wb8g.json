@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "videoId": "YZrmey4Wb8g",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "NYE Livestream Promo and Redban on Mushrooms"
+    },
+    {
+      "startSeconds": 168,
+      "title": "Kill Tony Band Intro and Front Row Roast"
+    },
+    {
+      "startSeconds": 301,
+      "title": "Ad Reads: Kill Tony Plus and Shopify"
+    },
+    {
+      "startSeconds": 462,
+      "title": "Guests Jesus Trejo and Ehsan Ahmad Take the Panel"
+    },
+    {
+      "startSeconds": 668,
+      "title": "JJ Alexander (Golden Ticket): Mom's Torchy's Tacos Texts and Lake Charles Kiss"
+    },
+    {
+      "startSeconds": 1065,
+      "title": "Richard Weiss: Mothership Architect, Tiny Bucket and Starkitect Song"
+    },
+    {
+      "startSeconds": 1859,
+      "title": "Ad Read: PrizePicks"
+    },
+    {
+      "startSeconds": 1922,
+      "title": "Ted Patterson: Little Person Jokes, Freestyle Rap and 80-Pound Weight Loss"
+    },
+    {
+      "startSeconds": 2472,
+      "title": "Prince Elias: Mothership Door Guy, Spelling Bee Story and Golden Ticket Win"
+    },
+    {
+      "startSeconds": 3370,
+      "title": "Ad Read: Ethos"
+    },
+    {
+      "startSeconds": 3447,
+      "title": "Joe Rice: Lime Scooters, Army Chemical Warfare and Anemic Shakespeare's Date"
+    },
+    {
+      "startSeconds": 4131,
+      "title": "Myles Johnson (Regular): School Shootings and Joey Chestnut's Hype Intro"
+    },
+    {
+      "startSeconds": 4665,
+      "title": "Todd Baysinger: Bob Saget Tattoo and First Austin Kiss"
+    },
+    {
+      "startSeconds": 5184,
+      "title": "Revie Wonder: Getting Stabbed on Cesar Chavez and Secret Show Invite"
+    },
+    {
+      "startSeconds": 5809,
+      "title": "Sarah Sloan: Grinding on the Apps and Obsessing Over Her Therapist"
+    },
+    {
+      "startSeconds": 6180,
+      "title": "Keith Orlando Harris: Comedy Classes, Mystery Age and Second Minute Redemption"
+    },
+    {
+      "startSeconds": 7192,
+      "title": "Tommy Tickles: Strong Set and Bringing Twin Baby Goats on Stage"
+    },
+    {
+      "startSeconds": 7645,
+      "title": "Pat O'Neill (Closer): Brand New Minute and Dinosaur Shirt"
+    },
+    {
+      "startSeconds": 7856,
+      "title": "Guest Plugs, Chris Rogers' Drawing and Redban's AI Mushroom Song"
+    }
+  ],
+  "generatedAt": "2026-12-29T04:28:43Z",
+  "model": "gemini-helium",
+  "searchGrounded": true
+}
