@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "videoId": "ln06QvfrGnA",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Tamara Joseph Car Fire Overview & Drama Recap"
+    },
+    {
+      "startSeconds": 81,
+      "title": "Tamara's Jeep Bursts Into Flames on Christmas Night"
+    },
+    {
+      "startSeconds": 218,
+      "title": "Unhinged Twitter Theories Blaming Hila Klein & the IDF"
+    },
+    {
+      "startSeconds": 391,
+      "title": "2026 Jeep Fire Recalls vs. Self-Sabotage Claims"
+    },
+    {
+      "startSeconds": 603,
+      "title": "Ethan Klein Announces New Studio, Returning Crew Member & Keemstar Collab"
+    },
+    {
+      "startSeconds": 781,
+      "title": "Girl With a Microphone Blames Ethan's Downfall on Fatphobia"
+    },
+    {
+      "startSeconds": 1018,
+      "title": "Ethan Calls Out Hasan, Trisha Paytas & Moses Over Hypocrisy"
+    },
+    {
+      "startSeconds": 1205,
+      "title": "Ethan Rehashes Allegations Against Moses"
+    },
+    {
+      "startSeconds": 1323,
+      "title": "Ethan Addresses the Thing 1 & Thing 2 Cat in the Hat Clips"
+    },
+    {
+      "startSeconds": 1484,
+      "title": "AB Upset He Didn't Get Partial Ownership of H3 Podcast"
+    },
+    {
+      "startSeconds": 1647,
+      "title": "Asmongold Celebrates AI Taking Game Developer Jobs"
+    },
+    {
+      "startSeconds": 1916,
+      "title": "Asmongold Announces $100K Vibe Coding Tournament"
+    }
+  ],
+  "generatedAt": "2026-12-30T15:31:34Z",
+  "model": "gemini-helium",
+  "searchGrounded": true
+}
