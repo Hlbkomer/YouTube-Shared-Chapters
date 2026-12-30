@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "videoId": "eTaz5UVRJ5o",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "ICE's Christmas Deportation Video"
+    },
+    {
+      "startSeconds": 110,
+      "title": "AOC's Kwanzaa Post vs Netanyahu's Christmas Message"
+    },
+    {
+      "startSeconds": 230,
+      "title": "Hasan Piker's Stream 'Hacking' Clip With Netanyahu"
+    },
+    {
+      "startSeconds": 494,
+      "title": "Denims Turns on Hasan Over His Harvard Friend"
+    },
+    {
+      "startSeconds": 831,
+      "title": "Asmongold Breaks Down Hasan's Lose-Lose Situation"
+    },
+    {
+      "startSeconds": 1031,
+      "title": "John MacAtee's Matching Pajamas Christmas Video"
+    },
+    {
+      "startSeconds": 1138,
+      "title": "Elon Musk Claps Back Over Starlink in Ukraine"
+    },
+    {
+      "startSeconds": 1258,
+      "title": "YouGov Poll: Democrats Oppose Free SpaceX Stock"
+    },
+    {
+      "startSeconds": 1363,
+      "title": "Viral Twitter Thread About Nux Taku"
+    },
+    {
+      "startSeconds": 1443,
+      "title": "Support on Locals"
+    }
+  ],
+  "generatedAt": "2026-12-30T18:19:15Z",
+  "model": "gemini-helium",
+  "searchGrounded": true
+}
