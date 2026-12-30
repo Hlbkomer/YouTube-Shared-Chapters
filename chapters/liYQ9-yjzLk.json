@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "videoId": "liYQ9-yjzLk",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Harry Potter and the Cauldron of Controversy"
+    },
+    {
+      "startSeconds": 55,
+      "title": "How the TV Format Expands the Lore and Characters"
+    },
+    {
+      "startSeconds": 132,
+      "title": "Growing Up With Harry Potter and J.K. Rowling's Magic Rules"
+    },
+    {
+      "startSeconds": 212,
+      "title": "Why 90s Escapism Hit Different Than Today"
+    },
+    {
+      "startSeconds": 333,
+      "title": "Appreciating the First Movie's Tight Pacing vs. the Show"
+    },
+    {
+      "startSeconds": 480,
+      "title": "2026 CGI vs. Practical Sets and Costumes"
+    },
+    {
+      "startSeconds": 636,
+      "title": "Why the Original British Cast Is Impossible to Replace"
+    },
+    {
+      "startSeconds": 718,
+      "title": "Asmongold Realizes Nick Frost Plays Hagrid"
+    },
+    {
+      "startSeconds": 780,
+      "title": "The New Trio vs. Daniel, Emma, and Rupert"
+    },
+    {
+      "startSeconds": 791,
+      "title": "The Goblin Redesign Controversy"
+    },
+    {
+      "startSeconds": 860,
+      "title": "Paapa Essiedu as Snape and the Black Snape Memes"
+    },
+    {
+      "startSeconds": 992,
+      "title": "Why Lightning Can't Strike Twice for Cultural Phenomena"
+    },
+    {
+      "startSeconds": 1072,
+      "title": "Final Verdict: Why HBO's Harry Potter Will Be a Massive Hit"
+    },
+    {
+      "startSeconds": 1143,
+      "title": "How Millennial Parents Passing the Torch Guarantees Success"
+    }
+  ],
+  "generatedAt": "2026-12-30T18:53:35Z",
+  "model": "gemini-helium",
+  "searchGrounded": true
+}
