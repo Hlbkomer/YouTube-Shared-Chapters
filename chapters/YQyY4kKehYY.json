@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "videoId": "YQyY4kKehYY",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Kering CEO Luca de Meo calls luxury spenders cows"
+    },
+    {
+      "startSeconds": 104,
+      "title": "Asmongold reacts: Every CEO and gacha dev milks customers"
+    },
+    {
+      "startSeconds": 180,
+      "title": "Luca de Meo's English apology video for Gucci"
+    },
+    {
+      "startSeconds": 351,
+      "title": "Rating the CEO's apology a 10 out of 10"
+    },
+    {
+      "startSeconds": 412,
+      "title": "Gucci's image problem vs Hermes and Balenciaga"
+    },
+    {
+      "startSeconds": 535,
+      "title": "Confusing Van Cleef jewelry with WoW's Edwin VanCleef"
+    },
+    {
+      "startSeconds": 622,
+      "title": "Proving his Halo shirt is from 2004 using AI"
+    },
+    {
+      "startSeconds": 896,
+      "title": "ChatGPT confirms the 22-year-old vintage Halo shirt"
+    }
+  ],
+  "generatedAt": "2026-12-30T21:57:51Z",
+  "model": "gemini-helium",
+  "searchGrounded": true
+}
