@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "videoId": "nMQqPZt-Rmo",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Black TikTok Tries to Debunk Per Capita"
+    },
+    {
+      "startSeconds": 66,
+      "title": "Piers Morgan Debates Crime Stats with Nick Winters"
+    },
+    {
+      "startSeconds": 211,
+      "title": "Piers Morgan's Analogy on Islam and Crime Rates"
+    },
+    {
+      "startSeconds": 411,
+      "title": "First TikToker's 20 Black vs 100 White Hypothetical"
+    },
+    {
+      "startSeconds": 756,
+      "title": "Why You Can't Just Use Raw Numbers Alone"
+    },
+    {
+      "startSeconds": 909,
+      "title": "Polymarket Sponsor Read"
+    },
+    {
+      "startSeconds": 986,
+      "title": "The Mosquito vs Crocodile Per Capita Analogy"
+    },
+    {
+      "startSeconds": 1245,
+      "title": "Lord Kamar and the TikTok Comment Section"
+    },
+    {
+      "startSeconds": 1369,
+      "title": "Viral Logic Fail on Muhammad and Basic Definitions"
+    },
+    {
+      "startSeconds": 1430,
+      "title": "Piers Morgan Clip on Avoiding Violence in Cities"
+    },
+    {
+      "startSeconds": 1563,
+      "title": "Piers Morgan Debates School Shooting Proportions"
+    },
+    {
+      "startSeconds": 1806,
+      "title": "Gavin McInnes Confronts Piers Morgan on Mass Shootings"
+    },
+    {
+      "startSeconds": 1957,
+      "title": "Piers Morgan Dodges Per Capita on UK Crime"
+    },
+    {
+      "startSeconds": 2026,
+      "title": "Locals by Rumble Outro and Tiers"
+    }
+  ],
+  "generatedAt": "2026-12-30T21:07:14Z",
+  "model": "gemini-helium",
+  "searchGrounded": true
+}
