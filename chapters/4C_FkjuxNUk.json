@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "videoId": "4C_FkjuxNUk",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Starting a New Game and Claude Refusing to Sexualize Goddesses"
+    },
+    {
+      "startSeconds": 135,
+      "title": "Art Style, Color Contrast, and Early Game Tutorial"
+    },
+    {
+      "startSeconds": 254,
+      "title": "Shop, Gambling, New Rain Sounds, and Omnidirectional Parry"
+    },
+    {
+      "startSeconds": 366,
+      "title": "Talent Trees, Mini Missions, and Fighting Elites"
+    },
+    {
+      "startSeconds": 527,
+      "title": "Discovering the New Leprechaun Event and Testing Parry Debuffs"
+    },
+    {
+      "startSeconds": 769,
+      "title": "First Boss Fight and Broken Early-Game Lifesteal"
+    },
+    {
+      "startSeconds": 900,
+      "title": "Monster Hunter-Inspired Greatsword Moveset and Combos"
+    },
+    {
+      "startSeconds": 1049,
+      "title": "Greatsword Talent Tree and Stamina Balance Thoughts"
+    },
+    {
+      "startSeconds": 1370,
+      "title": "Second Boss Attempt, Laser Beams, and Bazooka Zone Transition"
+    },
+    {
+      "startSeconds": 1669,
+      "title": "World Map Storyboard and Exploring the Town Houses"
+    },
+    {
+      "startSeconds": 1829,
+      "title": "Testing the Gamba Chests, Blacksmith Salvaging, and Boss Gear"
+    },
+    {
+      "startSeconds": 2171,
+      "title": "Zero Respec Costs, Ranged vs Melee Bosses, and Planned Weapons"
+    },
+    {
+      "startSeconds": 2445,
+      "title": "Endgame Power Fantasy, Engine Talk, and Why He Skipped Housing"
+    },
+    {
+      "startSeconds": 2805,
+      "title": "The McConnell Mushroom House and Secret Basement Dungeon"
+    },
+    {
+      "startSeconds": 2920,
+      "title": "Revealing Kycy the Succubus Queen Hardest Boss Fight"
+    },
+    {
+      "startSeconds": 3337,
+      "title": "Crafting the Kycy Goddess of Cruelty Armor Set"
+    },
+    {
+      "startSeconds": 3437,
+      "title": "Fighting the Armored Boss and Shell-Breaking Mechanics"
+    },
+    {
+      "startSeconds": 3859,
+      "title": "Post-Game Dark World Lore and Environmental Storytelling"
+    },
+    {
+      "startSeconds": 3994,
+      "title": "Asking Claude About Parsing 124,000 Chat Messages and Art Censorship"
+    },
+    {
+      "startSeconds": 4151,
+      "title": "Using Grok to Design a Better Succubus Sprite"
+    },
+    {
+      "startSeconds": 4276,
+      "title": "Asking Claude to Animate the New Succubus Sprite"
+    },
+    {
+      "startSeconds": 4739,
+      "title": "Claude Blocks Chest Jiggle Physics Request"
+    },
+    {
+      "startSeconds": 5060,
+      "title": "First Berserker Khazan Greatsword Inspiration and Frost Area Ideas"
+    },
+    {
+      "startSeconds": 5279,
+      "title": "Free Steam Release Plans, Roach Souls, and MMO Talk"
+    },
+    {
+      "startSeconds": 5495,
+      "title": "Tricking Claude Into Animating Breathing Physics"
+    },
+    {
+      "startSeconds": 5667,
+      "title": "Revealing the 772 Million Token Count and Final Animation"
+    }
+  ],
+  "generatedAt": "2026-12-31T04:03:01Z",
+  "model": "gemini-helium",
+  "searchGrounded": true
+}
