@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "videoId": "5VocahAMU60",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Asmongold Announces the $100,000 AI Game Jam"
+    },
+    {
+      "startSeconds": 120,
+      "title": "Creator Category, xQc & Prize Breakdown"
+    },
+    {
+      "startSeconds": 288,
+      "title": "Security, Discord Setup & Event Timeline"
+    },
+    {
+      "startSeconds": 599,
+      "title": "Going Through the Rules & FAQ on joinaigamejam.com"
+    },
+    {
+      "startSeconds": 931,
+      "title": "You Own Your Game & Judging Criteria"
+    },
+    {
+      "startSeconds": 1130,
+      "title": "Sponsors, Future Jams & Answering Chat Questions"
+    },
+    {
+      "startSeconds": 1412,
+      "title": "Why Streamers Are Replacing Traditional Publishers"
+    },
+    {
+      "startSeconds": 1544,
+      "title": "Potential Stretch Goal Awards & Best Stolen Idea"
+    },
+    {
+      "startSeconds": 1736,
+      "title": "From Pixel Pitch & Roach Review to the AI Game Jam"
+    },
+    {
+      "startSeconds": 1938,
+      "title": "Do You Need Lots of Money to Win? (Concord & Vampire Survivors debate...)"
+    },
+    {
+      "startSeconds": 2104,
+      "title": "Anti-Botting, Fan Voting & Shouting Out the Team"
+    },
+    {
+      "startSeconds": 2306,
+      "title": "Asmongold's Multi-AI Workflow & Sprite Redesigns"
+    },
+    {
+      "startSeconds": 2540,
+      "title": "Reacting to a 7-Hour AI Zombie Shooter"
+    },
+    {
+      "startSeconds": 2670,
+      "title": "Open Eligibility, No Inclusivity Awards & Bias Concerns"
+    },
+    {
+      "startSeconds": 2911,
+      "title": "Breaking the Stigma Around AI Game Dev"
+    },
+    {
+      "startSeconds": 3255,
+      "title": "Kingdom Come: Deliverance 2 Director Daniel Vavra Using AI"
+    },
+    {
+      "startSeconds": 3566,
+      "title": "Reacting to a 3-Week AI Medieval Game"
+    },
+    {
+      "startSeconds": 3675,
+      "title": "Reading Initial Reactions & Critics on X"
+    },
+    {
+      "startSeconds": 4007,
+      "title": "Using Astra AI to Write the Announcement Tweet"
+    },
+    {
+      "startSeconds": 4442,
+      "title": "Asmongold Writes & Edits His Tweet Live"
+    },
+    {
+      "startSeconds": 5030,
+      "title": "Posting the Tweet & Linking the Site"
+    },
+    {
+      "startSeconds": 5343,
+      "title": "Discord Hits 1,000 Members & Closing Thoughts"
+    }
+  ],
+  "generatedAt": "2026-12-31T13:58:58Z",
+  "model": "gemini-helium",
+  "searchGrounded": true
+}
