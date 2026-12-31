@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "videoId": "RBcy8rMaoUU",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Marques Brownlee gets a Tesla Cybercab"
+    },
+    {
+      "startSeconds": 54,
+      "title": "Roasting the Cybercab wheel covers"
+    },
+    {
+      "startSeconds": 124,
+      "title": "$31,000 price tag and self-delivery fee"
+    },
+    {
+      "startSeconds": 180,
+      "title": "Butterfly doors and interior walkthrough"
+    },
+    {
+      "startSeconds": 250,
+      "title": "Joking about removing the seatbelts"
+    },
+    {
+      "startSeconds": 310,
+      "title": "Geofenced Austin map and Barton Springs stories"
+    },
+    {
+      "startSeconds": 389,
+      "title": "Manual driving mode through the Tesla app"
+    },
+    {
+      "startSeconds": 524,
+      "title": "Starting the autonomous ride to the library"
+    },
+    {
+      "startSeconds": 566,
+      "title": "Trying to get Kaya to ride a Cybercab"
+    },
+    {
+      "startSeconds": 626,
+      "title": "Why robotaxis will replace Uber drivers"
+    },
+    {
+      "startSeconds": 717,
+      "title": "Cybercab reality view camera stitching"
+    },
+    {
+      "startSeconds": 775,
+      "title": "Austin regulations and bullying self-driving cars"
+    },
+    {
+      "startSeconds": 826,
+      "title": "Asmongold's tourism mode idea with Grok"
+    },
+    {
+      "startSeconds": 968,
+      "title": "Verdict on the Cybercab and reacting to Hasan's take"
+    },
+    {
+      "startSeconds": 1054,
+      "title": "MKBHD's Elon Musk bet and speeding controversy"
+    }
+  ],
+  "generatedAt": "2026-12-31T00:28:09Z",
+  "model": "gemini-helium",
+  "searchGrounded": true
+}
