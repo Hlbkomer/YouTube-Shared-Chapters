@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "videoId": "LGcT228mV1Y",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Foundational Weekly Fitness Protocol Overview"
+    },
+    {
+      "startSeconds": 123,
+      "title": "Sunday: Long Endurance & Zone 2 Cardio"
+    },
+    {
+      "startSeconds": 258,
+      "title": "Sponsor: LMNT"
+    },
+    {
+      "startSeconds": 349,
+      "title": "Monday: Leg Resistance Training (Quads, Hamstrings, Calves)"
+    },
+    {
+      "startSeconds": 577,
+      "title": "Monthly Periodization: Heavy vs. Moderate Reps & Rest"
+    },
+    {
+      "startSeconds": 695,
+      "title": "Tuesday: Heat & Cold Contrast for Recovery"
+    },
+    {
+      "startSeconds": 852,
+      "title": "Sponsor: AG1"
+    },
+    {
+      "startSeconds": 924,
+      "title": "Wednesday: Torso Push-Pull Resistance Training"
+    },
+    {
+      "startSeconds": 1049,
+      "title": "Why & How to Safely Train Your Neck"
+    },
+    {
+      "startSeconds": 1179,
+      "title": "Thursday: Moderate-Intensity Cardio (75–80% Effort)"
+    },
+    {
+      "startSeconds": 1331,
+      "title": "Sponsor: David"
+    },
+    {
+      "startSeconds": 1399,
+      "title": "Friday: High-Intensity Interval Training (HIIT)"
+    },
+    {
+      "startSeconds": 1626,
+      "title": "Saturday: Arms, Calves, Neck & Indirect Torso Work"
+    },
+    {
+      "startSeconds": 1831,
+      "title": "Full Week Summary & Adapting Workout Spacing"
+    },
+    {
+      "startSeconds": 1969,
+      "title": "Post-Workout Slow Breathing for Recovery (Dr. Andy Galpin)"
+    }
+  ],
+  "generatedAt": "2026-12-31T13:08:41Z",
+  "model": "gemini-helium",
+  "searchGrounded": true
+}
