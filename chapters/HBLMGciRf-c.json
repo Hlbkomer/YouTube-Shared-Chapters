@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "videoId": "HBLMGciRf-c",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "The Original Kang Dynasty Plan vs. Avengers: Doomsday"
+    },
+    {
+      "startSeconds": 230,
+      "title": "Sponsor: Invokers: Titan Legacy"
+    },
+    {
+      "startSeconds": 256,
+      "title": "How Phase 4 & Quantumania Set Up Kang the Conqueror"
+    },
+    {
+      "startSeconds": 356,
+      "title": "Destin Daniel Cretton, Jeff Loveness & Michael Waldron"
+    },
+    {
+      "startSeconds": 410,
+      "title": "How It Differed from the Kang Dynasty Comic"
+    },
+    {
+      "startSeconds": 515,
+      "title": "The Young Avengers vs. Lizard Kang Scene (Michael Waldron AMA)"
+    },
+    {
+      "startSeconds": 567,
+      "title": "Quantumania's Alternate Ending & The Young Avengers Roster"
+    },
+    {
+      "startSeconds": 627,
+      "title": "Shang-Chi, Doctor Strange, Nathaniel Richards & Battleworld"
+    },
+    {
+      "startSeconds": 717,
+      "title": "Quantumania's Reception & The Bait-and-Switch to Doctor Doom"
+    },
+    {
+      "startSeconds": 782,
+      "title": "Jonathan Majors' Firing & Comparing to the Final Doomsday Film"
+    },
+    {
+      "startSeconds": 847,
+      "title": "Final Question & Channel Outro"
+    }
+  ],
+  "generatedAt": "2026-12-31T16:14:46Z",
+  "model": "gemini-helium",
+  "searchGrounded": true
+}
