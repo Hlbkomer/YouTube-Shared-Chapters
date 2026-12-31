@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "videoId": "MByL5PVq2b8",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Astra's New Art Pack Broke the Sprites"
+    },
+    {
+      "startSeconds": 211,
+      "title": "Reporting the Scrambled Models to the AI"
+    },
+    {
+      "startSeconds": 540,
+      "title": "Trying Out Suno AI for Game Music"
+    },
+    {
+      "startSeconds": 736,
+      "title": "Listening to Claude's Terrible Music Picks"
+    },
+    {
+      "startSeconds": 960,
+      "title": "Generating Tavern & Braveheart Style Tracks"
+    },
+    {
+      "startSeconds": 1243,
+      "title": "Making Giant Turkey Cave Boss Music"
+    },
+    {
+      "startSeconds": 1504,
+      "title": "AI Actually Fixes the Firefox Sprite Bug"
+    },
+    {
+      "startSeconds": 1569,
+      "title": "Showing Off Poultry Precipice & New Greatsword Combos"
+    },
+    {
+      "startSeconds": 1845,
+      "title": "Entering the Turkey Cave & Level 45 Boss Fight"
+    },
+    {
+      "startSeconds": 2169,
+      "title": "Updated Main City, Gear & Random Flying Chickens"
+    },
+    {
+      "startSeconds": 2300,
+      "title": "Adding the Necromancer Staff via AI"
+    },
+    {
+      "startSeconds": 2436,
+      "title": "Testing the Updated House Boss & Roach Models"
+    },
+    {
+      "startSeconds": 2610,
+      "title": "Testing the New Grave Caller Necromancer Staff"
+    },
+    {
+      "startSeconds": 2847,
+      "title": "Temple of Divinity & Grand Seraph Concept Art"
+    },
+    {
+      "startSeconds": 3144,
+      "title": "Fighting Mr. Krabs & Balancing Boss Damage"
+    },
+    {
+      "startSeconds": 3241,
+      "title": "Multi-Phase Hard Mode Quetzalcoatl Chicken Fight"
+    },
+    {
+      "startSeconds": 3591,
+      "title": "Testing Army of the Dead on the First Boss"
+    },
+    {
+      "startSeconds": 3791,
+      "title": "Revealing the Game's Written Story"
+    },
+    {
+      "startSeconds": 3845,
+      "title": "Chat Submits Suno Prompts (And People Get Banned)"
+    },
+    {
+      "startSeconds": 4088,
+      "title": "Update on the Roach Souls Idea"
+    },
+    {
+      "startSeconds": 4207,
+      "title": "Testing Chat's Sandworm & Dune-Style Boss Themes"
+    },
+    {
+      "startSeconds": 4531,
+      "title": "Composer in Chat Submits Boss Music Prompts"
+    },
+    {
+      "startSeconds": 5009,
+      "title": "New Armor Sets, Undead Weapons & Weapon Ideas"
+    },
+    {
+      "startSeconds": 5267,
+      "title": "Plans for Goddesses, Early Dungeons & Textures"
+    }
+  ],
+  "generatedAt": "2026-12-31T21:16:06Z",
+  "model": "gemini-helium",
+  "searchGrounded": true
+}
