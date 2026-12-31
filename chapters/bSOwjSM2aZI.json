@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "videoId": "bSOwjSM2aZI",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "The AI Race and Democratizing Media"
+    },
+    {
+      "startSeconds": 97,
+      "title": "Sony Takes Down the $2,000 AI Demon Slayer Finale Movie"
+    },
+    {
+      "startSeconds": 279,
+      "title": "PlayStation Updates Privacy Policy to Train AI Models"
+    },
+    {
+      "startSeconds": 313,
+      "title": "One Punch Man Artist Yusuke Murata Endorses AI and Goes Off"
+    },
+    {
+      "startSeconds": 435,
+      "title": "AI Exposes Scientific Fraud Across MIT, Harvard, and Medical Journals"
+    },
+    {
+      "startSeconds": 603,
+      "title": "Tech Executives Reportedly Hiring Witches, Astrologers, and Psychics"
+    },
+    {
+      "startSeconds": 640,
+      "title": "Asmongold's Viral Take on AI Replacing Game Developers"
+    },
+    {
+      "startSeconds": 784,
+      "title": "Nux Responds to Asmongold and the Culture War in Gaming"
+    },
+    {
+      "startSeconds": 1130,
+      "title": "Sponsor: Meta and YouTube Social Media Lawsuit"
+    },
+    {
+      "startSeconds": 1210,
+      "title": "Anthropic Bans Being Mean to Claude and Compares AI to a Dog"
+    },
+    {
+      "startSeconds": 1500,
+      "title": "Atheism, Free Will, and Anthropic's View on AI Superintelligence"
+    }
+  ],
+  "generatedAt": "2026-12-31T18:12:21Z",
+  "model": "gemini-helium",
+  "searchGrounded": true
+}
