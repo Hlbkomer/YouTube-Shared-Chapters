@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "videoId": "wYTufPnRi3I",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Reacting to Tesla Optimus Gen 3 Playing Soccer"
+    },
+    {
+      "startSeconds": 87,
+      "title": "Optimus Picking Objects Off the Floor & Shelves"
+    },
+    {
+      "startSeconds": 142,
+      "title": "Asmongold's Real Theory Behind AI & Robotics"
+    },
+    {
+      "startSeconds": 178,
+      "title": "Why Today's Tech Feels Like 1998"
+    },
+    {
+      "startSeconds": 266,
+      "title": "Nostalgia Trip: Super Mario RPG & 90s Graphics Leaps"
+    },
+    {
+      "startSeconds": 355,
+      "title": "N64, Pikmin & Diminishing Returns in Gaming"
+    },
+    {
+      "startSeconds": 449,
+      "title": "Growing Up With Monochrome IBM vs. Color PCs"
+    },
+    {
+      "startSeconds": 514,
+      "title": "Why Soccer Is the Ultimate Test for Humanoid Robots"
+    },
+    {
+      "startSeconds": 684,
+      "title": "Meme Clips & Optimus Gen 3's Humanlike Hands"
+    },
+    {
+      "startSeconds": 762,
+      "title": "The AI Company \"Mexican Standoff\" & Release Lulls"
+    },
+    {
+      "startSeconds": 842,
+      "title": "Specialized Badminton Robot vs. Humanoid Design"
+    },
+    {
+      "startSeconds": 937,
+      "title": "The Robotic Sixth Finger & Next Step of Transhumanism"
+    },
+    {
+      "startSeconds": 1099,
+      "title": "AI Robot Catgirls & Want vs. Need"
+    },
+    {
+      "startSeconds": 1144,
+      "title": "How Soon Until We Go Full Cyberpunk?"
+    }
+  ],
+  "generatedAt": "2027-01-01T21:16:20Z",
+  "model": "gemini-helium",
+  "searchGrounded": true
+}
