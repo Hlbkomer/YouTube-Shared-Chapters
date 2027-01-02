@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "videoId": "JSh7fLAz4J0",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "911 Call Reports Shooting at Starts Right Here"
+    },
+    {
+      "startSeconds": 44,
+      "title": "Officers Arrive on Scene as Will Keeps Bleeds Out"
+    },
+    {
+      "startSeconds": 106,
+      "title": "Police Spot a Suspect Sedan With No License Plates"
+    },
+    {
+      "startSeconds": 197,
+      "title": "Victims Found Down Inside the School"
+    },
+    {
+      "startSeconds": 259,
+      "title": "Witness Identifies the Shooter as 18-Year-Old Preston"
+    },
+    {
+      "startSeconds": 363,
+      "title": "Police Corner the Getaway Car and Suspects Flee"
+    },
+    {
+      "startSeconds": 525,
+      "title": "K9 Unit Tracks the Shooter's Footprints in the Snow"
+    },
+    {
+      "startSeconds": 604,
+      "title": "Preston Walls Arrested With a Dropped Handgun"
+    },
+    {
+      "startSeconds": 649,
+      "title": "Case Breakdown: Preston Walls, Bravon Tooks, and Will Keeps"
+    },
+    {
+      "startSeconds": 724,
+      "title": "Two Prior Deaths Linked to the Retaliation"
+    },
+    {
+      "startSeconds": 780,
+      "title": "The Diss Track That Sparked the Shooting"
+    },
+    {
+      "startSeconds": 822,
+      "title": "Bravon Tooks Acquitted After Preston's Testimony"
+    },
+    {
+      "startSeconds": 855,
+      "title": "Will Keeps Confronts Preston in Court"
+    },
+    {
+      "startSeconds": 888,
+      "title": "Preston Walls Sentenced to 65 Years"
+    },
+    {
+      "startSeconds": 910,
+      "title": "Will Keeps Remembers Rashad and Giani and Continues His Mission"
+    },
+    {
+      "startSeconds": 977,
+      "title": "Asmongold Reacts to Will Keeps' Resilience"
+    }
+  ],
+  "generatedAt": "2027-01-02T13:16:19Z",
+  "model": "gemini-helium",
+  "searchGrounded": true
+}
