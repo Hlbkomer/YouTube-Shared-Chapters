@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "videoId": "wTlGwSSb6vs",
+  "chapters": [
+    {
+      "startSeconds": 0,
+      "title": "Officer Confronts Hotel Vandalism Suspect"
+    },
+    {
+      "startSeconds": 79,
+      "title": "Fake Names and Giving the Runaround"
+    },
+    {
+      "startSeconds": 178,
+      "title": "Asmongold on Handling Unhinged People"
+    },
+    {
+      "startSeconds": 254,
+      "title": "Calling Her a Witcher Crone"
+    },
+    {
+      "startSeconds": 300,
+      "title": "Locked Out of Her Own Room"
+    },
+    {
+      "startSeconds": 343,
+      "title": "Cop Instantly Sees Through the Fake Name"
+    },
+    {
+      "startSeconds": 403,
+      "title": "Refusing to Pack Up and Leave"
+    },
+    {
+      "startSeconds": 481,
+      "title": "Final Warning Before the Arrest"
+    },
+    {
+      "startSeconds": 524,
+      "title": "Resisting Arrest and Getting Tased"
+    },
+    {
+      "startSeconds": 644,
+      "title": "Finally Handcuffed and Pat Down"
+    },
+    {
+      "startSeconds": 740,
+      "title": "Placed in the Tiny Patrol Car Box"
+    },
+    {
+      "startSeconds": 779,
+      "title": "Searching the Trashed Room for Evidence"
+    },
+    {
+      "startSeconds": 823,
+      "title": "Medic Checks Her Out at the Car"
+    },
+    {
+      "startSeconds": 919,
+      "title": "Anne's Real Identity, Meth Charge, and Sentencing"
+    },
+    {
+      "startSeconds": 1007,
+      "title": "Repeat Offenders and Driving on Meth"
+    },
+    {
+      "startSeconds": 1051,
+      "title": "Addiction Reality Check and Closing Thoughts"
+    }
+  ],
+  "generatedAt": "2027-01-02T16:16:57Z",
+  "model": "gemini-helium",
+  "searchGrounded": true
+}
